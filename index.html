@@ -1967,8 +1967,31 @@ function drawLoot(){
  $('card').innerHTML=h
 }
 let eyes=false,revX=1,revY=1,outside=false
-try{revX=+localStorage.railX||1;revY=+localStorage.railY||1}catch{}
+let gyroEnabled9=false,gyroBase9=null,gyroLast9=null,gyroPermission9='unknown'
+try{revX=+localStorage.railX||1;revY=+localStorage.railY||1;gyroEnabled9=localStorage.railGyro==='1'}catch{}
 function invert(a){if(a)revX*=-1;else revY*=-1;try{localStorage.railX=revX;localStorage.railY=revY}catch{}guide()}
+function gyroNorm9(v){while(v>180)v-=360;while(v< -180)v+=360;return v}
+function gyroRead9(e){
+ if(!gyroEnabled9||device9==='pc'||!active||!$('modal').hidden||editing||cinema||world.dead)return
+ const beta=e.beta,gamma=e.gamma
+ if(beta==null||gamma==null)return
+ if(!gyroBase9){gyroBase9={beta,gamma};gyroLast9={beta,gamma};return}
+ const db=gyroNorm9(beta-gyroLast9.beta),dg=gyroNorm9(gamma-gyroLast9.gamma)
+ gyroLast9={beta,gamma}
+ if(Math.abs(db)<.12&&Math.abs(dg)<.12)return
+ // Relative device tilt: tilt right/left to look horizontally; tilt forward/back to look vertically.
+ yaw+=dg*.018*revX
+ tilt=clamp(tilt-db*.014*revY,eyes?-.56:.14,1.16)
+}
+function gyroToggle9(){
+ if(device9==='pc')return note('陀螺仪仅支持手机和 iPad')
+ if(gyroEnabled9){gyroEnabled9=false;gyroBase9=gyroLast9=null;window.removeEventListener('deviceorientation',gyroRead9);try{localStorage.railGyro='0'}catch{}note('陀螺仪已关闭');menuM();return}
+ const enable=()=>{gyroEnabled9=true;gyroBase9=gyroLast9=null;window.addEventListener('deviceorientation',gyroRead9);try{localStorage.railGyro='1'}catch{}note('陀螺仪已开启 · 缓慢转动设备调整视角');menuM()}
+ if(typeof DeviceOrientationEvent==='undefined')return note('此设备或浏览器不支持陀螺仪')
+ if(typeof DeviceOrientationEvent.requestPermission==='function'){
+  DeviceOrientationEvent.requestPermission().then(v=>{if(v==='granted')enable();else note('未获得陀螺仪权限，请在浏览器设置中允许')}).catch(()=>note('无法启用陀螺仪，请确认使用 HTTPS 并允许传感器权限'))
+ }else enable()
+}
 function guide(){if(device9==='pc'){modal('<div class="row between"><h2>键盘生存手册</h2><button onclick="closeBox()">返回</button></div><p>拖动鼠标或双指滑动转向，Shift + 滚轮缩放。Esc 打开菜单，创造模式中单击选择家具，再单击放置，右键取消。</p><p>下车探索亮标箱，返回橙色列车旁上车自动入库。到车头选择路线并发车。单人改键时暂停，联机时尸潮继续前进。</p><button class="red" onclick="customize9()">查看或修改全部键位</button> <button onclick="invert(1)">水平反转</button> <button onclick="invert(0)">垂直反转</button>');return}modal('<div class="row between"><h2>触屏生存手册</h2><button onclick="closeBox()">返回</button></div><p>左手摇杆移动，推到外圈跑步。右手在场景上滑动转向，跟随或外景视角可双指捏合缩放。坐下后推动摇杆起身。</p><p>点下车探索，每站 23 箱。走近金色标记点搜箱。沿小地图橙色列车返回站台，点上车自动入库。家具直接存入共享仓库。</p><p>菜单内可制作家具、升级列车或进入创造模式。选家具，拖动到绿色位置，点放置。点已摆放的家具可收回。每升一级多一节车厢，最高 5 级。</p><p>点选路查看特产和天气。好友推荐，车主决定。全员上车后，向驾驶室的红色操纵杆移动，点发车。开车后可以调速，靠站自动刹车。点按左上角尸潮距离可查看路线图。</p><p>移动、下车或发车后尸潮开始追赶，搜箱和看菜单时仍会前进。单人切到后台暂停。双人由车主保存进度，换设备前从存档菜单导出备份。</p><button onclick="invert(1)">水平反转　'+(revX<0?'开':'关')+'</button> <button onclick="invert(0)">垂直反转　'+(revY<0?'开':'关')+'</button>')}
 const reserve7=saveKey+'.previous'
 let last7=null,loaded7=null,waiting7=null,savedAt7=0,warning7='',lost7=false,paused7=false
@@ -2951,6 +2974,7 @@ function stopM(){
 }
 function deviceM(pad){
  device9=pad==='pc'?'pc':pad?'pad':'phone'
+ if(gyroEnabled9&&device9!=='pc'){gyroBase9=gyroLast9=null;window.addEventListener('deviceorientation',gyroRead9)}else window.removeEventListener('deviceorientation',gyroRead9)
  document.body.classList.toggle('pc',device9==='pc')
  pad=device9==='pad';keys={};$('touchTip').dataset.text=''
  for(let id of ids9){$(id).style.transform='';$(id).style.opacity=''}
@@ -3002,11 +3026,13 @@ function hudM(p){
 function menuM(){
  let p=players[me],w=world
  let buttons=[['自定义键位','keys'],['列车升级','l'],['工坊','k'],['创造模式','u'],['路线图','m'],['左窗','left'],['右窗','right'],['车尾','j'],['列车外景','v'],['视角归位','c'],['打招呼','t'],['手册','help'],['存档','save'],['音量 '+$('vol5').textContent,'vol'],['切换设备','device'],['退出','exit']]
+ if(device9!=='pc')buttons.splice(14,0,['陀螺仪：'+(gyroEnabled9?'开启':'关闭'),'gyro'])
  if(host)buttons.splice(9,0,['邀请好友','room'])
  modal('<div class="row between"><h2>行车菜单　<small>Lv.'+(1+trainLength())+' · '+Object.keys(players).length+' 人</small></h2><button onclick="closeBox()">返回</button></div><div class="touchMenu">'+buttons.map(([label,key])=>'<button data-m="'+key+'">'+label+'</button>').join('')+'</div><small>行李 '+w.score+'/3　·　物资点 '+w.credit+'　·　'+(host?$('autosave7').textContent:'由车主存档')+'</small>')
  $('card').querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{
  let k=b.dataset.m;closeBox()
  if(k==='keys')return customize9()
+ if(k==='gyro')return gyroToggle9()
  if(k==='device'){$('device').hidden=false;return}
  if(k==='left'||k==='right')return toggle5(k==='left'?1:2)
  if(k==='room')return room(true)
@@ -3048,7 +3074,7 @@ view.onpointermove=e=>{
  let old=lookM.get(e.pointerId);if(!old)return
  let span=spanM(),x=e.clientX,y=e.clientY
  lookM.set(e.pointerId,{x,y})
- if(lookM.size===1)turn(x-old.x,y-old.y)
+ if(lookM.size===1)turn(device9==='pc'?x-old.x:old.x-x,device9==='pc'?y-old.y:old.y-y)
  else if(!eyes)dist=clamp(dist+(span-spanM())*.035,4,16)
 }
 view.onlostpointercapture=e=>{lookM.delete(e.pointerId);if(buildID===e.pointerId)buildID=null}
