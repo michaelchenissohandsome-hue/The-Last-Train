@@ -1,4 +1,4 @@
-<!doctype html><html lang=zh><meta charset=utf-8><title>末班列车 · 无限车库 · V6</title>
+<!doctype html><html lang=zh><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#10201f"><title>末班列车 · 全平台键位版 V8</title>
 <style>
 *{box-sizing:border-box}body{margin:0;overflow:hidden;font:600 15px "PingFang SC","Noto Sans CJK SC",sans-serif;color:#183936;background:#9ad8e2}canvas{display:block}button,input,textarea{font:inherit;color:inherit;border:none;border-radius:9px;padding:12px 16px;background:#e5e7d8}button{cursor:pointer;transition:.15s}button:hover{filter:brightness(1.07);transform:translateY(-2px)}button:disabled{opacity:.5}button.red{background:#d74c2e;color:#fff9e7}button.green{background:#164942;color:white}button:active{transform:none}input,textarea{width:100%;border:1px solid #18393630;background:#ffffff9f}textarea{height:72px;font:12px monospace;resize:none}h1{font-size:clamp(45px,5vw,78px);letter-spacing:-.06em;margin:16px 0 3px;line-height:1.14;font-weight:1000}h2{margin:0 0 12px}small,.code{font:800 12px monospace;letter-spacing:.14em}p{line-height:1.7;margin:13px 0}#title{position:absolute;inset:0;background:linear-gradient(90deg,#fff4d9f7 0%,#fff5ded5 20%,transparent 49%);padding:7vh 5vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;pointer-events:none}#title>*{pointer-events:auto}#title .red,#title .green{width:100%;margin-top:10px;padding:15px}#title section{width:min(320px,35vw)}#title input{background:#fff9ec}#title small{color:#a63823}.logo{display:inline-grid;place-items:center;background:#d74c2e;width:44px;height:44px;border-radius:50%;margin-right:12px;vertical-align:middle;color:white;font:bold 21px monospace}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.chip,#modal article{background:#fff8e7;border-radius:15px;padding:15px 20px;box-shadow:0 5px 24px #10333b26}.chip{position:absolute}.ink{background:#103836ee;color:#fff9e8}.chip b{color:#ffe094}#left{top:21px;left:22px;min-width:245px;font-size:16px}#right{top:21px;right:22px}#line{height:6px;margin:10px 0;background:#ffffff40;border-radius:6px}#line div{height:100%;background:#ffc264;border-radius:6px}#hint,#note,#keys{left:50%;transform:translateX(-50%);white-space:nowrap}#keys{bottom:16px;font-size:13px}#hint{bottom:89px}#note{top:20%;color:white;background:#bf4a32}#modal{position:absolute;inset:0;background:#102f395c;display:grid;place-items:center}#modal article{width:min(490px,94vw);padding:26px;max-height:94vh;overflow:auto}#modal button{margin:5px 0}#tags{position:absolute;inset:0;pointer-events:none}#tags span{position:absolute;transform:translate(-50%,-100%);background:#123b37df;border-radius:9px;color:white;padding:5px 10px;font-size:13px;white-space:nowrap}#colors button{border-radius:50%;padding:12px;border:2px solid #fff8e7}#colors .pick{outline:2px solid #183936}#colors{margin:13px 3px}[hidden]{display:none!important}#goal{font-size:13px;color:#ffe3a5;margin-top:6px}#status{font-size:14px;color:#ae452b}#ticket{position:absolute;right:4vw;bottom:6vh;color:#fffbe4;text-shadow:0 2px 6px #142d2c;font-size:14px}#hint:empty{display:none}@media(max-height:600px){#title{padding:2vh 5vw}#title p{margin:4px}}
 html,body{overscroll-behavior:none}body{background:#151d1c;color:#f0eadb}
@@ -124,12 +124,188 @@ button:hover{border-color:#ffbc70;filter:brightness(1.19)}
 #zone6{color:#ffce95}.side6 h3{color:#ffc681}
 @media(max-width:1050px){#right{right:12px;max-width:calc(100vw - 286px)}#right button,#tools5 button{font-size:12px;padding:8px}#tools5{right:12px;top:67px}}
 @media(max-width:882px){#right{max-width:52vw}#tools5{top:110px}}
+#autosave7{display:block;box-shadow:none;color:#9cdec0;text-align:left;padding:5px 0 0;margin-top:4px;background:none;font-size:12px;border:0}
+#autosave7.bad7{color:#ff977f}#autosave7:hover{text-decoration:underline}
+#hud.film #autosave7{display:none}
+#boarding7{border-left:3px solid #f3a353;padding:10px 14px;background:#132322e6;margin:19px 0 13px;color:#ffe1b4;font-size:16px}
+#boarding7 span{display:block;font-size:12px;margin-top:5px;color:#b6c7bf;line-height:1.6}
+#title #backup7{display:flex;gap:8px;margin-top:11px}
+#title #backup7 button{flex:1;padding:9px;background:#182b2bd9;border:1px solid #b3cabb5e;font-size:13px;color:#cde4d7}
+#title #backup7 button:hover{background:#2d5451}
+#title section{max-height:97vh;overflow:auto;scrollbar-width:thin;scrollbar-color:#627977 transparent;padding:4px}
+#title p{margin:13px 0 0;font-size:12px}
+#title input[hidden],#export7[hidden]{display:none!important}
+#title #colors{margin:11px 2px 1px}
+#title .red,#title .green,#title .subtle{margin-top:9px;padding:13px}
+@media(max-height:700px){#title h1{font-size:46px;margin-top:10px}#title .red,#title .green,#title .subtle{padding:10px}#title #boarding7{margin:10px 0}#title p{margin:9px 0 0}}
+@media(max-height:630px){#title section{transform:none}#title h1{font-size:39px}}
+#climate8{font-size:13px;color:#bededa;letter-spacing:.04em;margin-top:4px}
+#tools5 #fork8{background:#256052;color:#f5f6d8;border-color:#9dceae80}
+#modal article:has(.lines8){width:min(755px,94vw)}
+.lines8{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin:12px 0}
+.lines8 button{border:1px solid #71827b;border-top:4px solid var(--tone);background:#1b2a2b;display:flex;flex-direction:column;align-items:center;gap:10px;min-height:255px;padding:16px 5px}
+.lines8 button:hover,.lines8 .picked8{outline:2px solid var(--tone);background:#304340}
+.lines8 b{font-size:24px;color:#fff1d7}.lines8 small,.lines8 em{color:var(--tone);font-size:14px}
+.lines8 span{font-size:14px}.lines8 strong{background:var(--tone);color:#101f22;padding:9px;width:90%;border-radius:4px}
+.lines8 .lootPic{width:76px;height:60px;margin:0}
+#glass8{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+#mapWrap div{line-height:1.4}
+@media(max-width:880px){#tools5{flex-wrap:wrap;justify-content:flex-end;max-width:56vw}}
+:root{--l:max(12px,env(safe-area-inset-left));--r:max(12px,env(safe-area-inset-right));--t:max(10px,env(safe-area-inset-top));--b:max(14px,env(safe-area-inset-bottom));--joy:clamp(102px,30vh,134px);--btn:50px;--gap:8px}
+body.pad{--joy:clamp(136px,20vmin,175px);--btn:64px;--gap:13px;--l:max(24px,env(safe-area-inset-left));--r:max(24px,env(safe-area-inset-right));--b:max(30px,env(safe-area-inset-bottom))}
+html,body{width:100%;height:100%;-webkit-text-size-adjust:100%;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+canvas,#drive,#stick{touch-action:none}button{touch-action:manipulation}button:hover{transform:none;filter:none}button:active{filter:brightness(1.3)}input,textarea{font-size:16px;user-select:text;-webkit-user-select:text}
+#device{position:fixed;inset:0;z-index:40;background:linear-gradient(95deg,#0a1719eb,#12232780 64%,#08161840),linear-gradient(0deg,#0e161ac7,transparent);display:grid;align-items:center;overflow:auto;padding:var(--t) max(var(--l),6vw) var(--b)}
+#device section{width:min(100%,455px);margin-block:auto}
+#device small{font:700 12px monospace;letter-spacing:2px;color:#ffc480}
+#device h1{font-size:clamp(38px,8vmin,64px);letter-spacing:.03em;margin:14px 0 4px;color:#fff4d9}
+#device p{color:#e3eae1;font-size:15px;margin:10px 0 18px}
+#devices{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+#devices button{border:1px solid #abc3b676;border-radius:12px;background:linear-gradient(145deg,#244745f7,#162725f7);padding:17px 5px;color:#fff3d6;font-size:21px;display:grid;justify-items:center;gap:6px}
+#devices button+button{background:linear-gradient(145deg,#49372bf7,#261f19fa);border-color:#d89b5e9e}
+#devices svg{width:80px;height:54px;color:#90e4cf}#devices button+button svg{color:#ffb364}#devices span{font-size:12px;font-weight:500;color:#d6d5c8}
+#device footer{font-size:12px;color:#ced5cc;margin-top:16px}
+#title{padding:var(--t) var(--r) var(--b) var(--l);background:linear-gradient(90deg,#071314ed,#0b151953)}#title section{width:min(380px,100%);max-height:100%;margin-left:3vw}#title .code{display:flex;align-items:center}#swap{margin-left:auto;font:600 13px sans-serif;padding:8px}#ticket{display:none}
+#hud #right,#hud #tools5,#hud #hint,#keys,#hud #autosave7,.film #drive{display:none!important}
+#hud #left{top:var(--t);left:var(--l);min-width:0;padding:9px 12px;border-radius:8px;border-left:3px solid #fea655;background:#10201fe0;font-size:14px}
+#left #line{height:3px;margin:5px 0}#left #climate8,#left #info,#left #goal,#hud #danger5{font-size:12px;letter-spacing:0;margin-top:3px}
+#hud #danger5{padding-top:3px}
+#drive{position:absolute;inset:0;pointer-events:none}
+#drive button,#stick{pointer-events:auto;border-radius:50%;border:1px solid #ffedc480;background:#102323dc;box-shadow:0 3px 14px #0003;padding:0;font-size:calc(var(--btn)*.26);width:var(--btn);height:var(--btn);color:#ffefcd}
+#drive nav{position:absolute;top:var(--t);right:var(--r);display:flex;gap:var(--gap)}
+#drive nav button{border-radius:12px;height:calc(var(--btn)*.86);font-size:14px}
+#drive nav button:last-child{background:#215952eb}
+#stick{position:absolute;bottom:calc(var(--b) + 9px);left:calc(var(--l) + 12px);width:var(--joy);height:var(--joy);border:2px solid #e0efe882;background:radial-gradient(#08171829,#0e1b21a1);display:grid;place-items:center}
+#stick:before{content:'▲';position:absolute;top:3px;color:#fddba0;font-size:11px}
+#knob{width:44%;height:44%;border:2px solid #ffefcb;border-radius:50%;background:radial-gradient(circle at 40% 25%,#fbe6bcca,#bb8653db);box-shadow:0 3px 12px #0007}
+#stick.fast{border-color:#fca756;box-shadow:0 0 16px #ffaf6045}
+#drive aside{position:absolute;right:calc(var(--r) + 6px);bottom:calc(var(--b) + 5px);display:grid;grid-template-columns:auto auto;align-items:center;justify-items:center;gap:var(--gap)}
+#drive #use{width:calc(var(--btn)*1.44);height:calc(var(--btn)*1.44);background:#ffb25a;color:#241e16;font-size:calc(var(--btn)*.33);font-weight:800;border:2px solid #ffe0a9}
+#drive #aux{background:#235452e8}
+#touchTip{position:absolute;bottom:var(--b);left:50%;transform:translateX(-50%);font-size:13px;text-align:center;padding:7px 11px;background:#0e1d1cbf;color:#ffdaa2;border-radius:7px;max-width:40vw}
+#hud #mapWrap{left:auto;right:var(--r);bottom:auto;top:calc(var(--t) + var(--btn) + 3px);border-radius:5px;overflow:hidden}
+#mapWrap canvas{width:clamp(115px,20vw,220px)}#mapWrap div{display:none}
+#note{position:fixed;z-index:9;max-width:88vw;top:39%;white-space:normal;text-align:center;padding:9px 14px;pointer-events:none;width:max-content;font-size:14px}
+#warning5{max-width:49vw;font-size:12px;white-space:normal;text-align:center;padding:6px}
+#modal{padding:var(--t) var(--r) var(--b) var(--l);grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+#modal #card{max-width:100%;max-height:100%;overscroll-behavior:contain;padding:15px;border-radius:10px;overflow:auto}
+#card button{min-height:39px}#card h2{font-size:20px}.touchMenu{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.touchMenu button{font-size:14px;padding:10px 2px;margin:0!important}.touchMenu button:nth-child(-n+3){background:#295b54}
+#studio{padding:var(--t) var(--r) var(--b) var(--l)}#studio>div{max-width:100%}
+.toolbar,#shelf{padding:4px;gap:4px;overflow:auto}.toolbar{flex-wrap:wrap;justify-content:center}.toolbar b{display:none}.toolbar button{font-size:13px;padding:8px 9px;min-height:38px}#shelf button{flex-shrink:0;min-width:68px}
+#editStatus{font-size:12px;padding:4px}#pageNav4 button{min-height:32px}#pageNav4{gap:4px}#pageNav4 span{font-size:11px}#placeM{background:#f9ba72;color:#13211e}
+#final5{overflow:auto;padding:15vh var(--l)}#exit5{bottom:var(--b)}
+@media(max-height:540px) and (min-width:580px){
+#title section{display:grid;grid-template-columns:1fr 1fr;column-gap:20px;grid-template-rows:auto auto auto auto auto auto;width:min(750px,96%);margin:auto}
+#title section>*{grid-column:1}#title section>button,#title #backup7{grid-column:2;align-self:center;margin:0}
+#title #solo7{grid-row:1/3}#title #create7{grid-row:3/5}#title .subtle{grid-row:5}#title #backup7{grid-row:6}#title p{display:none}#title #boarding7{margin:5px 0}#title h1{font-size:33px}#title .logo{width:32px;height:32px}#title #nick{padding:8px}
+#device h1{font-size:37px;margin:6px 0}#device p,#device footer{margin:7px 0}#devices button{padding:9px}#devices svg{height:41px}
+#hud #left{font-size:12px;padding:6px 9px}#left #goal,#left #info{display:none}#hud #mapWrap canvas{width:118px}
+#touchTip{font-size:12px;max-width:38vw}#hud #mapWrap{top:calc(var(--t) + 50px)}
+#studio{padding-block:3px}#shelf .lootPic{height:24px;margin:0 auto}#shelf button{padding:2px;line-height:1.1}#pageNav4 button{padding:3px 9px}
+#card .lines8 button{min-height:0;gap:4px;padding:8px}#card .lines8 b{font-size:18px}#card .lines8 .lootPic{height:36px}#card .lines8 strong{padding:5px}
+}
+@media(max-width:590px){
+#title section{margin:auto}#device{padding-inline:5vw}#drive nav{display:grid;grid-template-columns:auto auto;gap:5px}#drive nav button{width:45px;height:41px;font-size:13px}#hud #left{font-size:12px;padding:7px;max-width:calc(100vw - 135px)}
+#hud #mapWrap{top:calc(var(--t) + 98px)}#hud #mapWrap canvas{width:105px}
+#touchTip{bottom:calc(var(--b) + var(--joy) + 40px);max-width:89vw;width:max-content}
+#warning5{max-width:90%;bottom:42%}
+#card .stock6,#card .workBody,#card .lines8{grid-template-columns:1fr}
+#card .lines8 button{display:grid;grid-template-columns:1fr 1fr;gap:5px;min-height:0;padding:9px}#card .lines8 .lootPic{display:none}#card .lines8 strong{padding:6px}
+#modal #card{padding:10px;font-size:13px}#card h2{font-size:17px}#card button{padding:7px 5px;font-size:13px}#card .rail6{gap:3px}#card .rail6>div{font-size:11px;padding:7px 1px}#card .rail6 b{font-size:15px}
+#card .needs6{grid-template-columns:1fr}#card .nav6,#card .bankBar6{flex-wrap:wrap}#card .cells6,#card .grid{grid-template-columns:1fr 1fr}#card .workTabs{grid-template-columns:repeat(3,1fr)}#card .workList{grid-template-columns:repeat(3,minmax(0,1fr))}#card .workList button{min-height:90px}#card .lootPic{max-width:100%}
+#studio .toolbar button{padding:6px}#exit5{width:max-content;max-width:90vw}
+}
+#device:not([hidden])~#title,#device:not([hidden])~#hud,#title #ticket{display:none!important}
+#device{background:linear-gradient(90deg,#071317de,#13252742 70%,#09161519),linear-gradient(0deg,#08191a88,transparent)}
+#drive #aux{grid-column:1;grid-row:2}
+@media(max-height:540px){.touchMenu{grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:0}#card .touchMenu button{padding:6px 2px;min-height:38px}#modal #card:has(.touchMenu){padding:9px 13px}}
+@media(max-height:420px){#hud #mapWrap{top:calc(var(--t) + var(--btn))}#hud #mapWrap canvas{width:102px}}
+@media(max-width:590px){#title .code{letter-spacing:.06em}}
+html,body{position:fixed;inset:0;overflow:hidden}
+body>canvas:not(#glass8){position:fixed;inset:0;width:100%!important;height:100%!important}
+#drive aside button:nth-child(2){grid-column:2;grid-row:1}
+#drive button{transition:none}
+#device section{width:min(100%,590px)}
+#devices{grid-template-columns:repeat(3,minmax(0,1fr))}
+#devices button:last-child{background:linear-gradient(145deg,#2c4255f5,#17232cf7);border-color:#91bcd3ab}
+#devices button:last-child svg{color:#aed7ff}
+#devices button:hover{border-color:#ffbe79}
+#title #backup7 #customStart{color:#ffc683;border-color:#e9aa6380}
+#drive{z-index:3}#drive button{white-space:nowrap}
+body.pc #drive aside,body.pc #stick{display:none}
+body.pc #drive nav button{width:68px}
+body.pc #touchTip{max-width:90vw;line-height:1.9;background:#101b1bea;min-width:min(420px,87vw);pointer-events:none}
+body.pc #touchTip b{color:#a6e6cf}
+body.pc #touchTip kbd{color:#fff1d3;background:#344c48;border:1px solid #648079;border-radius:4px;padding:2px 5px}
+#customLayer{position:fixed;inset:0;z-index:41;display:grid;place-items:center;padding:var(--t) var(--r) var(--b) var(--l);background:#061215b5;grid-template: minmax(0,1fr) / minmax(0,1fr)}
+#customLayer.touch{background:transparent;touch-action:none}
+#customLayer button,#customLayer select{border:1px solid #78958b61;font:600 14px system-ui;color:#f7eed9;background:#2a403e;padding:9px 12px;border-radius:7px;cursor:pointer}
+#customLayer button.apply{background:#ffb264;color:#172420}
+#customLayer button:hover{border-color:#f3b968}
+#keyCard,#touchCard{border-radius:13px;background:#102122fa;border:1px solid #6f8d7e8a;box-shadow:0 14px 50px #0006;padding:16px}
+#keyCard{width:min(700px,100%);max-height:100%;display:flex;flex-direction:column;overflow:hidden;gap:12px}
+#customLayer header,#customLayer footer{display:flex;align-items:center;gap:7px}
+#customLayer header b{font-size:19px;color:#ffe0aa}
+#customLayer header small{color:#85cdc1;letter-spacing:1px}
+#customLayer footer button:first-child{margin-right:auto}
+#bindRows{overflow:auto;min-height:0;overscroll-behavior:contain;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding-right:4px}
+#bindRows div{display:flex;align-items:center;justify-content:space-between;padding:5px 8px 5px 12px;background:#ffffff09;border-radius:6px;font-size:14px}
+#bindRows button{color:#a9ebd6;min-width:78px;padding:7px 10px}
+#bindRows button.waiting{background:#f6bc72;color:#172221}
+#keyStatus{color:#b8d6ce;font-size:13px;line-height:1.5}
+#touchCard{position:absolute;width:min(310px,94vw);padding:9px 11px;background:#102122f5;touch-action:none}
+#touchCard header{justify-content:space-between;cursor:grab;font-size:12px;color:#e6c48d}
+#touchCard header select{padding:6px;font-size:14px;max-width:123px}
+#touchCard label{display:grid;grid-template-columns:46px 1fr 40px;align-items:center;gap:5px;height:36px;font-size:13px}
+#touchCard output{color:#ffbd73;text-align:right;font-variant-numeric:tabular-nums}
+#touchCard input{border:0;padding:0;accent-color:#ffb469;margin:0;touch-action:none;height:30px}
+#touchCard footer button{padding:7px 7px;font-size:13px}
+#touchCard footer{gap:4px}
+#touchCard #swapDock{padding:5px 7px;font-size:12px}
+#controlAlert{font-size:12px;line-height:1.4;margin:6px 0 2px;color:#fbc785}
+body.layoutEdit #hud{display:block!important}
+body.layoutEdit #title,body.layoutEdit #touchTip,body.layoutEdit #note,body.layoutEdit #tags{display:none!important}
+body.layoutEdit #drive{display:block!important;background:linear-gradient(#cbedeb12 1px,transparent 1px),linear-gradient(90deg,#cbedeb12 1px,transparent 1px),#07141348;background-size:28px 28px}
+body.layoutEdit #drive #aux{visibility:visible!important}
+body.layoutEdit #drive .pickedKey{outline:2px solid #ffcd80;outline-offset:3px;z-index:4}
+body.layoutEdit #drive .clash{outline:3px solid #ff665d}
+body.layoutEdit #drive button{touch-action:none}
+#safeBox{position:absolute;inset:var(--t) var(--r) var(--b) var(--l);pointer-events:none}
+
+@media(max-width:550px){#device{padding-inline:3.5vw}#devices{gap:6px}#devices button{font-size:17px;padding:13px 1px}#devices svg{width:60px}#devices span{font-size:11px}#bindRows{grid-template-columns:1fr}#customLayer header small{display:none}#title #backup7 button{padding-inline:3px}body.pc #drive nav button{width:51px}}
+@media(max-height:440px){#keyCard{gap:6px;padding:9px}#touchCard label{height:31px}#keyStatus{font-size:12px}}
 </style>
-<div id=title><section><div class=code><span class=logo>⇆</span>NORTHBOUND　 /　 06</div><h1>末班列车</h1><small>L A S T　 T R A I N</small><p>尸潮正沿铁路线北上。<br>搜寻物资，扩建列车，在尸潮追上前离开。</p><input id=nick maxlength=10 placeholder="旅客昵称" value="小旅人"><div class=row id=colors></div><button class=red onclick="start();room(true)">创建线上双人房间　→</button><button class=green onclick="room(false)">加入好友房间</button><button class=subtle onclick="start()">单人旅行</button><p style="font-size:13px">各用一台电脑，输入相同房间码同行。<br>房间服务由 PeerJS 提供，单人可离线游玩。</p></section><div id=ticket class=code>V.06　/　尸潮北线　● ━━━ ● ━━━ ●</div></div>
-<div id=hud hidden><div id=mapWrap hidden><canvas id=radar width=270 height=162></canvas><div>橙条 列车　◆ 物资　● 队员</div></div><div class="chip ink" id=left><div id=route></div><div id=line><div id=bar></div></div><div id=info></div><div id=goal></div><button id=danger5 onclick="map5()"></button></div><div id=tools5><button onclick="map5()">沦陷地图 M</button><button onclick="toggle5(cinema===1?2:cinema===2?0:1)">观景 N</button><button onclick="toggle5(3)">车尾 J</button><button id=vol5 onclick="music5(true)">♫ 35%</button></div><button id=exit5 hidden onclick="cinema=0">返回</button>
-<div id=right class=row><button id=lvl6 onclick="upgrades6()">列车升级 L</button><button id=store6 onclick="storage6()">仓库 B</button><button onclick="workshop()">工坊 · K</button><button class=red onclick="enterBuild()">创造 · U</button><button onclick="guide()">手册</button><button id=invite onclick="room(true)">线上邀请</button><button onclick="leave()">退出</button></div><div id=tags></div><div id=hint class=chip></div><div id=keys class="chip ink">WASD 移动　Shift 跑　Q 上下车　E 搜箱　B 背包 / 仓库　L 升级　H 切视角　V 外景　C 归位　Esc 手册
+<div id="customLayer" hidden>
+ <section id="keyCard" hidden>
+ <header><b>键盘设置</b><small> /　KEYBOARD</small></header>
+ <div id="keyStatus" role="status"></div>
+ <div id="bindRows"></div>
+ <footer><button onclick="resetControls()">恢复默认</button><button onclick="endControls(false)">取消</button><button class="apply" onclick="endControls(true)">保存</button></footer>
+ </section>
+ <section id="touchCard" hidden>
+ <header id="dragDock"><span>⠿ 拖动面板</span><select id="pickKey" aria-label="选择按键"></select><button id="swapDock" onclick="dockControls()">移开</button></header>
+ <label>大小<input id="keySize" type="range" min="65" max="175" step="5"><output id="outSize"></output></label>
+ <label>透明度<input id="keyFade" type="range" min="0" max="90" step="5"><output id="outFade"></output></label>
+ <footer><button onclick="resetControls()">重置全部</button><button onclick="resetControls(true)">重置单键</button><button onclick="endControls(false)">取消</button><button class="apply" onclick="endControls(true)">保存</button></footer>
+ <div id="controlAlert" role="status"></div>
+ </section>
+</div>
+<div id="safeBox"></div>
+<div id=device><section><small>⇆　 NORTHBOUND　 /　 08</small><h1>末班列车</h1><p>你正在使用哪种设备？</p><div id=devices><button onclick="deviceM(true)"><svg viewBox="0 0 80 54" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="4" width="66" height="46" rx="6"/><path d="M33 44h14M11 25v4"/></svg>iPad<span>大摇杆 · 宽布局</span></button><button onclick="deviceM(false)"><svg viewBox="0 0 80 54" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="11" width="62" height="32" rx="7"/><path d="M14 22v10M32 38h16"/></svg>手机<span>紧凑布局 · 双手操作</span></button><button onclick="deviceM('pc')"><svg viewBox="0 0 80 54" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="9" width="70" height="36" rx="5"/><path stroke-dasharray="2 7" d="M14 19h54M14 27h54"/><path d="M23 36h34"/></svg>键盘<span>电脑 · 自定义键位</span></button></div><footer>支持自定义键位　·　可随时在菜单中切换</footer></section></div><canvas id=glass8 hidden></canvas><div id=title><section><div class=code><span class=logo>⇆</span>NORTHBOUND　 /　 08<button id=swap onclick="$('device').hidden=false">设备</button></div><h1>末班列车</h1><small>L A S T　 T R A I N</small>
+<div id=boarding7><b id=ticket7></b><span id=date7></span></div>
+<input id=nick maxlength=10 placeholder="旅客昵称" value="小旅人"><div class=row id=colors></div>
+<button id=solo7 class=red onclick="start()">开始单人旅行　→</button>
+<button class=green id=create7 onclick="start();room(true)">创建线上双人房间</button>
+<button class=subtle onclick="room(false)">加入好友房间</button>
+<div class=row id=backup7><button id=customStart onclick="customize9()">自定义键位</button><button onclick="$('load7').click()">导入存档</button><button id=export7 onclick="exportSave7()" hidden>导出备份</button></div>
+<input type=file id=load7 accept=".json,application/json" hidden onchange="importSave7(this)">
+<p>打开原文件继续旅行。换文件或设备前请导出备份。<br>单人可离线游玩，双人进度由车主保存。</p></section><div id=ticket class=code>V.08　/　尸潮北线　● ━━━ ● ━━━ ●</div></div>
+<div id=hud hidden><div id=drive><nav><button id=fork9 onclick="routes8()">选路</button><button id=bagM onclick="bag()">仓库</button><button id=cam9 onclick="pressM(players[me].land?'c':'h')">视角</button><button id=menu9 onclick="menuM()">菜单</button></nav>
+<div id=stick><div id=knob></div></div><aside><button id=aux onclick="auxM()">地图</button><button id=jump9 onclick="pressM(' ')">跳跃</button><button id=use onclick="useM()" style="grid-column:2;grid-row:2">下车</button></aside><div id=touchTip></div></div><div id=mapWrap hidden><canvas id=radar width=270 height=162></canvas><div>橙条 列车　◆ 物资　● 队员</div></div><div class="chip ink" id=left><div id=route></div><div id=line><div id=bar></div></div><div id=info></div><div id=goal></div><div id=climate8></div><button id=danger5 onclick="map5()"></button><button id=autosave7 onclick="showSave7()">自动保存</button></div><div id=tools5><button id=fork8 onclick="routes8()">岔路 Y</button><button onclick="map5()">沦陷地图 M</button><button onclick="toggle5(cinema===1?2:cinema===2?0:1)">观景 N</button><button onclick="toggle5(3)">车尾 J</button><button id=vol5 onclick="music5(true)">♫ 35%</button></div><button id=exit5 hidden onclick="cinema=0">返回</button>
+<div id=right class=row><button id=lvl6 onclick="upgrades6()">列车升级 L</button><button id=store6 onclick="storage6()">仓库 B</button><button onclick="workshop()">工坊 · K</button><button class=red onclick="enterBuild()">创造 · U</button><button onclick="guide()">手册</button><button id=invite onclick="room(true)">线上邀请</button><button onclick="leave()">退出</button></div><div id=tags></div><div id=hint class=chip></div><div id=keys class="chip ink">WASD 移动　Shift 跑　Q 上下车　E 搜箱　B 背包 / 仓库　L 升级　H 切视角　V 外景　C 归位 手册
 </div></div>
-<div id=studio hidden><div class=toolbar><b>创造模式</b><button id=back6 onclick="car6(1)">◀</button><button id=overview6 onclick="car6(0)">放大车厢</button><button id=next6 onclick="car6(-1)">▶</button><button id=turnIt onclick="spin()">R 旋转</button><button id=packIt onclick="commitEdit('pack')">X 收回</button><button class=red onclick="exitBuild()">完成　U</button></div><div><div id=editStatus></div><div id=pageNav4><button onclick="page4By(-1)">◀</button><span id=page4></span><button onclick="page4By(1)">▶</button><button onclick="exitBuild();workshop(shelfPage)">去制作</button></div><div id=shelf></div></div></div>
+<div id=studio hidden><div class=toolbar><b>创造模式</b><button id=back6 onclick="car6(1)">◀</button><button id=overview6 onclick="car6(0)">放大车厢</button><button id=next6 onclick="car6(-1)">▶</button><button id=placeM onclick="commitEdit()">放置</button><button id=cancelM onclick="choose(0)">取消</button><button id=turnIt onclick="spin()">旋转</button><button id=packIt onclick="commitEdit('pack')">收回</button><button class=red onclick="exitBuild()">完成</button></div><div><div id=editStatus></div><div id=pageNav4><button onclick="page4By(-1)">◀</button><span id=page4></span><button onclick="page4By(1)">▶</button><button onclick="exitBuild();workshop(shelfPage)">去制作</button></div><div id=shelf></div></div></div>
 <div id=warning5 hidden></div><audio id=sound5 loop preload=none></audio>
 <div id=final5 hidden><small>线路中断　 /　 NORTHBOUND</small><h1>尸潮追上了列车</h1><p id=record5></p><button class=red id=restart5 onclick="retry5()">从总站重新出发</button> <button onclick="location.reload()">返回首页</button><p id=wait5>等待车主重新发车，或返回首页。</p></div>
 <div id=modal hidden><article id=card></article></div>
@@ -197,9 +373,9 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
     isUnifiedPlanSupported:${this.isUnifiedPlanSupported()}`}constructor(){this.isIOS="undefined"!=typeof navigator&&["iPad","iPhone","iPod"].includes(navigator.platform),this.supportedBrowsers=["firefox","chrome","safari"],this.minFirefoxVersion=59,this.minChromeVersion=72,this.minSafariVersion=605}},el=e=>!e||/^[A-Za-z0-9]+(?:[ _-][A-Za-z0-9]+)*$/.test(e),eh=()=>Math.random().toString(36).slice(2),eu={iceServers:[{urls:"stun:stun.l.google.com:19302"},{urls:["turn:eu-0.turn.peerjs.com:3478","turn:us-0.turn.peerjs.com:3478"],username:"peerjs",credential:"peerjsp"}],sdpSemantics:"unified-plan"},ef=new class extends n{noop(){}blobToArrayBuffer(e,t){let n=new FileReader;return n.onload=function(e){e.target&&t(e.target.result)},n.readAsArrayBuffer(e),n}binaryStringToArrayBuffer(e){let t=new Uint8Array(e.length);for(let n=0;n<e.length;n++)t[n]=255&e.charCodeAt(n);return t.buffer}isSecure(){return"https:"===location.protocol}constructor(...e){super(...e),this.CLOUD_HOST="0.peerjs.com",this.CLOUD_PORT=443,this.chunkedBrowsers={Chrome:1,chrome:1},this.defaultConfig=eu,this.browser=ed.getBrowser(),this.browserVersion=ed.getVersion(),this.pack=s,this.unpack=i,this.supports=function(){let e,t={browser:ed.isBrowserSupported(),webRTC:ed.isWebRTCSupported(),audioVideo:!1,data:!1,binaryBlob:!1,reliable:!1};if(!t.webRTC)return t;try{let n;e=new RTCPeerConnection(eu),t.audioVideo=!0;try{n=e.createDataChannel("_PEERJSTEST",{ordered:!0}),t.data=!0,t.reliable=!!n.ordered;try{n.binaryType="blob",t.binaryBlob=!ed.isIOS}catch(e){}}catch(e){}finally{n&&n.close()}}catch(e){}finally{e&&e.close()}return t}(),this.validateId=el,this.randomToken=eh}};"use strict";var em=new class{get logLevel(){return this._logLevel}set logLevel(e){this._logLevel=e}log(...e){this._logLevel>=3&&this._print(3,...e)}warn(...e){this._logLevel>=2&&this._print(2,...e)}error(...e){this._logLevel>=1&&this._print(1,...e)}setLogFunction(e){this._print=e}_print(e,...t){let n=["PeerJS: ",...t];for(let e in n)n[e]instanceof Error&&(n[e]="("+n[e].name+") "+n[e].message);e>=3?console.log(...n):e>=2?console.warn("WARNING",...n):e>=1&&console.error("ERROR",...n)}constructor(){this._logLevel=0}},e_={},eg=Object.prototype.hasOwnProperty,ey="~";function eC(){}function ev(e,t,n){this.fn=e,this.context=t,this.once=n||!1}function eb(e,t,n,r,i){if("function"!=typeof n)throw TypeError("The listener must be a function");var s=new ev(n,r||e,i),o=ey?ey+t:t;return e._events[o]?e._events[o].fn?e._events[o]=[e._events[o],s]:e._events[o].push(s):(e._events[o]=s,e._eventsCount++),e}function eT(e,t){0==--e._eventsCount?e._events=new eC:delete e._events[t]}function eS(){this._events=new eC,this._eventsCount=0}Object.create&&(eC.prototype=Object.create(null),new eC().__proto__||(ey=!1)),eS.prototype.eventNames=function(){var e,t,n=[];if(0===this._eventsCount)return n;for(t in e=this._events)eg.call(e,t)&&n.push(ey?t.slice(1):t);return Object.getOwnPropertySymbols?n.concat(Object.getOwnPropertySymbols(e)):n},eS.prototype.listeners=function(e){var t=ey?ey+e:e,n=this._events[t];if(!n)return[];if(n.fn)return[n.fn];for(var r=0,i=n.length,s=Array(i);r<i;r++)s[r]=n[r].fn;return s},eS.prototype.listenerCount=function(e){var t=ey?ey+e:e,n=this._events[t];return n?n.fn?1:n.length:0},eS.prototype.emit=function(e,t,n,r,i,s){var o=ey?ey+e:e;if(!this._events[o])return!1;var a,c,p=this._events[o],d=arguments.length;if(p.fn){switch(p.once&&this.removeListener(e,p.fn,void 0,!0),d){case 1:return p.fn.call(p.context),!0;case 2:return p.fn.call(p.context,t),!0;case 3:return p.fn.call(p.context,t,n),!0;case 4:return p.fn.call(p.context,t,n,r),!0;case 5:return p.fn.call(p.context,t,n,r,i),!0;case 6:return p.fn.call(p.context,t,n,r,i,s),!0}for(c=1,a=Array(d-1);c<d;c++)a[c-1]=arguments[c];p.fn.apply(p.context,a)}else{var l,h=p.length;for(c=0;c<h;c++)switch(p[c].once&&this.removeListener(e,p[c].fn,void 0,!0),d){case 1:p[c].fn.call(p[c].context);break;case 2:p[c].fn.call(p[c].context,t);break;case 3:p[c].fn.call(p[c].context,t,n);break;case 4:p[c].fn.call(p[c].context,t,n,r);break;default:if(!a)for(l=1,a=Array(d-1);l<d;l++)a[l-1]=arguments[l];p[c].fn.apply(p[c].context,a)}}return!0},eS.prototype.on=function(e,t,n){return eb(this,e,t,n,!1)},eS.prototype.once=function(e,t,n){return eb(this,e,t,n,!0)},eS.prototype.removeListener=function(e,t,n,r){var i=ey?ey+e:e;if(!this._events[i])return this;if(!t)return eT(this,i),this;var s=this._events[i];if(s.fn)s.fn!==t||r&&!s.once||n&&s.context!==n||eT(this,i);else{for(var o=0,a=[],c=s.length;o<c;o++)(s[o].fn!==t||r&&!s[o].once||n&&s[o].context!==n)&&a.push(s[o]);a.length?this._events[i]=1===a.length?a[0]:a:eT(this,i)}return this},eS.prototype.removeAllListeners=function(e){var t;return e?(t=ey?ey+e:e,this._events[t]&&eT(this,t)):(this._events=new eC,this._eventsCount=0),this},eS.prototype.off=eS.prototype.removeListener,eS.prototype.addListener=eS.prototype.on,eS.prefixed=ey,eS.EventEmitter=eS,e_=eS;var ek=function(e){return e.Data="data",e.Media="media",e}({}),eR=function(e){return e.BrowserIncompatible="browser-incompatible",e.Disconnected="disconnected",e.InvalidID="invalid-id",e.InvalidKey="invalid-key",e.Network="network",e.PeerUnavailable="peer-unavailable",e.SslUnavailable="ssl-unavailable",e.ServerError="server-error",e.SocketError="socket-error",e.SocketClosed="socket-closed",e.UnavailableID="unavailable-id",e.WebRTC="webrtc",e}({}),eP=function(e){return e.NegotiationFailed="negotiation-failed",e.ConnectionClosed="connection-closed",e}({}),ew=function(e){return e.NotOpenYet="not-open-yet",e.MessageToBig="message-too-big",e}({}),eE=function(e){return e.Binary="binary",e.BinaryUTF8="binary-utf8",e.JSON="json",e.None="raw",e}({}),ex=function(e){return e.Message="message",e.Disconnected="disconnected",e.Error="error",e.Close="close",e}({}),eD=function(e){return e.Heartbeat="HEARTBEAT",e.Candidate="CANDIDATE",e.Offer="OFFER",e.Answer="ANSWER",e.Open="OPEN",e.Error="ERROR",e.IdTaken="ID-TAKEN",e.InvalidKey="INVALID-KEY",e.Leave="LEAVE",e.Expire="EXPIRE",e}({});let eI="1.5.5";class eM extends e_.EventEmitter{start(e,t){this._id=e;let n=`${this._baseUrl}&id=${e}&token=${t}`;!this._socket&&this._disconnected&&(this._socket=new WebSocket(n+"&version="+eI),this._disconnected=!1,this._socket.onmessage=e=>{let t;try{t=JSON.parse(e.data),em.log("Server message received:",t)}catch(t){em.log("Invalid server message",e.data);return}this.emit(ex.Message,t)},this._socket.onclose=e=>{this._disconnected||(em.log("Socket closed.",e),this._cleanup(),this._disconnected=!0,this.emit(ex.Disconnected))},this._socket.onopen=()=>{this._disconnected||(this._sendQueuedMessages(),em.log("Socket open"),this._scheduleHeartbeat())})}_scheduleHeartbeat(){this._wsPingTimer=setTimeout(()=>{this._sendHeartbeat()},this.pingInterval)}_sendHeartbeat(){if(!this._wsOpen())return void em.log("Cannot send heartbeat, because socket closed");let e=JSON.stringify({type:eD.Heartbeat});this._socket.send(e),this._scheduleHeartbeat()}_wsOpen(){return!!this._socket&&1===this._socket.readyState}_sendQueuedMessages(){let e=[...this._messagesQueue];for(let t of(this._messagesQueue=[],e))this.send(t)}send(e){if(this._disconnected)return;if(!this._id)return void this._messagesQueue.push(e);if(!e.type)return void this.emit(ex.Error,"Invalid message");if(!this._wsOpen())return;let t=JSON.stringify(e);this._socket.send(t)}close(){this._disconnected||(this._cleanup(),this._disconnected=!0)}_cleanup(){this._socket&&(this._socket.onopen=this._socket.onmessage=this._socket.onclose=null,this._socket.close(),this._socket=void 0),clearTimeout(this._wsPingTimer)}constructor(e,t,n,r,i,s=5e3){super(),this.pingInterval=s,this._disconnected=!0,this._messagesQueue=[],this._baseUrl=(e?"wss://":"ws://")+t+":"+n+r+"peerjs?key="+i}}class eO{startConnection(e){let t=this._startPeerConnection();if(this.connection.peerConnection=t,this.connection.type===ek.Media&&e._stream&&this._addTracksToConnection(e._stream,t),e.originator){let n=this.connection,r={ordered:!!e.reliable},i=t.createDataChannel(n.label,r);n._initializeDataChannel(i),this._makeOffer()}else this.handleSDP("OFFER",e.sdp)}_startPeerConnection(){em.log("Creating RTCPeerConnection.");let e=new RTCPeerConnection(this.connection.provider.options.config);return this._setupListeners(e),e}_setupListeners(e){let t=this.connection.peer,n=this.connection.connectionId,r=this.connection.type,i=this.connection.provider;em.log("Listening for ICE candidates."),e.onicecandidate=e=>{e.candidate&&e.candidate.candidate&&(em.log(`Received ICE candidates for ${t}:`,e.candidate),i.socket.send({type:eD.Candidate,payload:{candidate:e.candidate,type:r,connectionId:n},dst:t}))},e.oniceconnectionstatechange=()=>{switch(e.iceConnectionState){case"failed":em.log("iceConnectionState is failed, closing connections to "+t),this.connection.emitError(eP.NegotiationFailed,"Negotiation of connection to "+t+" failed."),this.connection.close();break;case"closed":em.log("iceConnectionState is closed, closing connections to "+t),this.connection.emitError(eP.ConnectionClosed,"Connection to "+t+" closed."),this.connection.close();break;case"disconnected":em.log("iceConnectionState changed to disconnected on the connection with "+t);break;case"completed":e.onicecandidate=()=>{}}this.connection.emit("iceStateChanged",e.iceConnectionState)},em.log("Listening for data channel"),e.ondatachannel=e=>{em.log("Received data channel");let r=e.channel;i.getConnection(t,n)._initializeDataChannel(r)},em.log("Listening for remote stream"),e.ontrack=e=>{em.log("Received remote stream");let r=e.streams[0],s=i.getConnection(t,n);s.type===ek.Media&&this._addStreamToMediaConnection(r,s)}}cleanup(){em.log("Cleaning up PeerConnection to "+this.connection.peer);let e=this.connection.peerConnection;if(!e)return;this.connection.peerConnection=null,e.onicecandidate=e.oniceconnectionstatechange=e.ondatachannel=e.ontrack=()=>{};let t="closed"!==e.signalingState,n=!1,r=this.connection.dataChannel;r&&(n=!!r.readyState&&"closed"!==r.readyState),(t||n)&&e.close()}async _makeOffer(){let e=this.connection.peerConnection,t=this.connection.provider;try{let n=await e.createOffer(this.connection.options.constraints);em.log("Created offer."),this.connection.options.sdpTransform&&"function"==typeof this.connection.options.sdpTransform&&(n.sdp=this.connection.options.sdpTransform(n.sdp)||n.sdp);try{await e.setLocalDescription(n),em.log("Set localDescription:",n,`for:${this.connection.peer}`);let r={sdp:n,type:this.connection.type,connectionId:this.connection.connectionId,metadata:this.connection.metadata};if(this.connection.type===ek.Data){let e=this.connection;r={...r,label:e.label,reliable:e.reliable,serialization:e.serialization}}t.socket.send({type:eD.Offer,payload:r,dst:this.connection.peer})}catch(e){"OperationError: Failed to set local offer sdp: Called in wrong state: kHaveRemoteOffer"!=e&&(t.emitError(eR.WebRTC,e),em.log("Failed to setLocalDescription, ",e))}}catch(e){t.emitError(eR.WebRTC,e),em.log("Failed to createOffer, ",e)}}async _makeAnswer(){let e=this.connection.peerConnection,t=this.connection.provider;try{let n=await e.createAnswer();em.log("Created answer."),this.connection.options.sdpTransform&&"function"==typeof this.connection.options.sdpTransform&&(n.sdp=this.connection.options.sdpTransform(n.sdp)||n.sdp);try{await e.setLocalDescription(n),em.log("Set localDescription:",n,`for:${this.connection.peer}`),t.socket.send({type:eD.Answer,payload:{sdp:n,type:this.connection.type,connectionId:this.connection.connectionId},dst:this.connection.peer})}catch(e){t.emitError(eR.WebRTC,e),em.log("Failed to setLocalDescription, ",e)}}catch(e){t.emitError(eR.WebRTC,e),em.log("Failed to create answer, ",e)}}async handleSDP(e,t){t=new RTCSessionDescription(t);let n=this.connection.peerConnection,r=this.connection.provider;em.log("Setting remote description",t);try{await n.setRemoteDescription(t),em.log(`Set remoteDescription:${e} for:${this.connection.peer}`),"OFFER"===e&&await this._makeAnswer()}catch(e){r.emitError(eR.WebRTC,e),em.log("Failed to setRemoteDescription, ",e)}}async handleCandidate(e){em.log("handleCandidate:",e);try{await this.connection.peerConnection.addIceCandidate(e),em.log(`Added ICE candidate for:${this.connection.peer}`)}catch(e){this.connection.provider.emitError(eR.WebRTC,e),em.log("Failed to handleCandidate, ",e)}}_addTracksToConnection(e,t){if(em.log(`add tracks from stream ${e.id} to peer connection`),!t.addTrack)return em.error("Your browser does't support RTCPeerConnection#addTrack. Ignored.");e.getTracks().forEach(n=>{t.addTrack(n,e)})}_addStreamToMediaConnection(e,t){em.log(`add stream ${e.id} to media connection ${t.connectionId}`),t.addStream(e)}constructor(e){this.connection=e}}class eL extends e_.EventEmitter{emitError(e,t){em.error("Error:",t),this.emit("error",new eA(`${e}`,t))}}class eA extends Error{constructor(e,t){"string"==typeof t?super(t):(super(),Object.assign(this,t)),this.type=e}}class ej extends eL{get open(){return this._open}constructor(e,t,n){super(),this.peer=e,this.provider=t,this.options=n,this._open=!1,this.metadata=n.metadata}}class eB extends ej{get type(){return ek.Media}get localStream(){return this._localStream}get remoteStream(){return this._remoteStream}_initializeDataChannel(e){this.dataChannel=e,this.dataChannel.onopen=()=>{em.log(`DC#${this.connectionId} dc connection success`),this.emit("willCloseOnRemote")},this.dataChannel.onclose=()=>{em.log(`DC#${this.connectionId} dc closed for:`,this.peer),this.close()}}addStream(e){em.log("Receiving stream",e),this._remoteStream=e,super.emit("stream",e)}handleMessage(e){let t=e.type,n=e.payload;switch(e.type){case eD.Answer:this._negotiator.handleSDP(t,n.sdp),this._open=!0;break;case eD.Candidate:this._negotiator.handleCandidate(n.candidate);break;default:em.warn(`Unrecognized message type:${t} from peer:${this.peer}`)}}answer(e,t={}){if(this._localStream)return void em.warn("Local stream already exists on this MediaConnection. Are you answering a call twice?");for(let n of(this._localStream=e,t&&t.sdpTransform&&(this.options.sdpTransform=t.sdpTransform),this._negotiator.startConnection({...this.options._payload,_stream:e}),this.provider._getMessages(this.connectionId)))this.handleMessage(n);this._open=!0}close(){this._negotiator&&(this._negotiator.cleanup(),this._negotiator=null),this._localStream=null,this._remoteStream=null,this.provider&&(this.provider._removeConnection(this),this.provider=null),this.options&&this.options._stream&&(this.options._stream=null),this.open&&(this._open=!1,super.emit("close"))}constructor(e,t,n){super(e,t,n),this._localStream=this.options._stream,this.connectionId=this.options.connectionId||eB.ID_PREFIX+ef.randomToken(),this._negotiator=new eO(this),this._localStream&&this._negotiator.startConnection({_stream:this._localStream,originator:!0})}}eB.ID_PREFIX="mc_";class eU{_buildRequest(e){let t=this._options.secure?"https":"http",{host:n,port:r,path:i,key:s}=this._options,o=new URL(`${t}://${n}:${r}${i}${s}/${e}`);return o.searchParams.set("ts",`${Date.now()}${Math.random()}`),o.searchParams.set("version",eI),fetch(o.href,{referrerPolicy:this._options.referrerPolicy})}async retrieveId(){try{let e=await this._buildRequest("id");if(200!==e.status)throw Error(`Error. Status:${e.status}`);return e.text()}catch(t){em.error("Error retrieving ID",t);let e="";throw"/"===this._options.path&&this._options.host!==ef.CLOUD_HOST&&(e=" If you passed in a `path` to your self-hosted PeerServer, you'll also need to pass in that same path when creating a new Peer."),Error("Could not get an ID from the server."+e)}}async listAllPeers(){try{let e=await this._buildRequest("peers");if(200!==e.status){if(401===e.status){let e="";throw e=this._options.host===ef.CLOUD_HOST?"It looks like you're using the cloud server. You can email team@peerjs.com to enable peer listing for your API key.":"You need to enable `allow_discovery` on your self-hosted PeerServer to use this feature.",Error("It doesn't look like you have permission to list peers IDs. "+e)}throw Error(`Error. Status:${e.status}`)}return e.json()}catch(e){throw em.error("Error retrieving list peers",e),Error("Could not get list peers from the server."+e)}}constructor(e){this._options=e}}class eF extends ej{get type(){return ek.Data}_initializeDataChannel(e){this.dataChannel=e,this.dataChannel.onopen=()=>{em.log(`DC#${this.connectionId} dc connection success`),this._open=!0,this.emit("open")},this.dataChannel.onmessage=e=>{em.log(`DC#${this.connectionId} dc onmessage:`,e.data)},this.dataChannel.onclose=()=>{em.log(`DC#${this.connectionId} dc closed for:`,this.peer),this.close()}}close(e){if(e?.flush)return void this.send({__peerData:{type:"close"}});this._negotiator&&(this._negotiator.cleanup(),this._negotiator=null),this.provider&&(this.provider._removeConnection(this),this.provider=null),this.dataChannel&&(this.dataChannel.onopen=null,this.dataChannel.onmessage=null,this.dataChannel.onclose=null,this.dataChannel=null),this.open&&(this._open=!1,super.emit("close"))}send(e,t=!1){return this.open?this._send(e,t):void this.emitError(ew.NotOpenYet,"Connection is not open. You should listen for the `open` event before sending messages.")}async handleMessage(e){let t=e.payload;switch(e.type){case eD.Answer:await this._negotiator.handleSDP(e.type,t.sdp);break;case eD.Candidate:await this._negotiator.handleCandidate(t.candidate);break;default:em.warn("Unrecognized message type:",e.type,"from peer:",this.peer)}}constructor(e,t,n){super(e,t,n),this.connectionId=this.options.connectionId||eF.ID_PREFIX+eh(),this.label=this.options.label||this.connectionId,this.reliable=!!this.options.reliable,this._negotiator=new eO(this),this._negotiator.startConnection(this.options._payload||{originator:!0,reliable:this.reliable})}}eF.ID_PREFIX="dc_",eF.MAX_BUFFERED_AMOUNT=8388608;class eN extends eF{get bufferSize(){return this._bufferSize}_initializeDataChannel(e){super._initializeDataChannel(e),this.dataChannel.binaryType="arraybuffer",this.dataChannel.addEventListener("message",e=>this._handleDataMessage(e))}_bufferedSend(e){(this._buffering||!this._trySend(e))&&(this._buffer.push(e),this._bufferSize=this._buffer.length)}_trySend(e){if(!this.open)return!1;if(this.dataChannel.bufferedAmount>eF.MAX_BUFFERED_AMOUNT)return this._buffering=!0,setTimeout(()=>{this._buffering=!1,this._tryBuffer()},50),!1;try{this.dataChannel.send(e)}catch(e){return em.error(`DC#:${this.connectionId} Error when sending:`,e),this._buffering=!0,this.close(),!1}return!0}_tryBuffer(){if(!this.open||0===this._buffer.length)return;let e=this._buffer[0];this._trySend(e)&&(this._buffer.shift(),this._bufferSize=this._buffer.length,this._tryBuffer())}close(e){if(e?.flush)return void this.send({__peerData:{type:"close"}});this._buffer=[],this._bufferSize=0,super.close()}constructor(...e){super(...e),this._buffer=[],this._bufferSize=0,this._buffering=!1}}class ez extends eN{close(e){super.close(e),this._chunkedData={}}_handleDataMessage({data:e}){let t=i(e),n=t.__peerData;if(n)return"close"===n.type?void this.close():void this._handleChunk(t);this.emit("data",t)}_handleChunk(e){let t=e.__peerData,n=this._chunkedData[t]||{data:[],count:0,total:e.total};if(n.data[e.n]=new Uint8Array(e.data),n.count++,this._chunkedData[t]=n,n.total===n.count){delete this._chunkedData[t];let e=function(e){let t=0;for(let n of e)t+=n.byteLength;let n=new Uint8Array(t),r=0;for(let t of e)n.set(t,r),r+=t.byteLength;return n}(n.data);this._handleDataMessage({data:e})}}_send(e,t){let n=s(e);return n instanceof Promise?this._send_blob(n):!t&&n.byteLength>this.chunker.chunkedMTU?void this._sendChunks(n):void this._bufferedSend(n)}async _send_blob(e){let t=await e;if(t.byteLength>this.chunker.chunkedMTU)return void this._sendChunks(t);this._bufferedSend(t)}_sendChunks(e){let t=this.chunker.chunk(e);for(let e of(em.log(`DC#${this.connectionId} Try to send ${t.length} chunks...`),t))this.send(e,!0)}constructor(e,t,r){super(e,t,r),this.chunker=new n,this.serialization=eE.Binary,this._chunkedData={}}}class e$ extends eN{_handleDataMessage({data:e}){super.emit("data",e)}_send(e,t){this._bufferedSend(e)}constructor(...e){super(...e),this.serialization=eE.None}}class eV extends eN{_handleDataMessage({data:e}){let t=this.parse(this.decoder.decode(e)),n=t.__peerData;if(n&&"close"===n.type)return void this.close();this.emit("data",t)}_send(e,t){let n=this.encoder.encode(this.stringify(e));if(n.byteLength>=ef.chunkedMTU)return void this.emitError(ew.MessageToBig,"Message too big for JSON channel");this._bufferedSend(n)}constructor(...e){super(...e),this.serialization=eE.JSON,this.encoder=new TextEncoder,this.decoder=new TextDecoder,this.stringify=JSON.stringify,this.parse=JSON.parse}}class eG extends eL{get id(){return this._id}get options(){return this._options}get open(){return this._open}get socket(){return this._socket}get connections(){let e=Object.create(null);for(let[t,n]of this._connections)e[t]=n;return e}get destroyed(){return this._destroyed}get disconnected(){return this._disconnected}_createServerConnection(){let e=new eM(this._options.secure,this._options.host,this._options.port,this._options.path,this._options.key,this._options.pingInterval);return e.on(ex.Message,e=>{this._handleMessage(e)}),e.on(ex.Error,e=>{this._abort(eR.SocketError,e)}),e.on(ex.Disconnected,()=>{this.disconnected||(this.emitError(eR.Network,"Lost connection to server."),this.disconnect())}),e.on(ex.Close,()=>{this.disconnected||this._abort(eR.SocketClosed,"Underlying socket is already closed.")}),e}_initialize(e){this._id=e,this.socket.start(e,this._options.token)}_handleMessage(e){let t=e.type,n=e.payload,r=e.src;switch(t){case eD.Open:this._lastServerId=this.id,this._open=!0,this.emit("open",this.id);break;case eD.Error:this._abort(eR.ServerError,n.msg);break;case eD.IdTaken:this._abort(eR.UnavailableID,`ID "${this.id}" is taken`);break;case eD.InvalidKey:this._abort(eR.InvalidKey,`API KEY "${this._options.key}" is invalid`);break;case eD.Leave:em.log(`Received leave message from ${r}`),this._cleanupPeer(r),this._connections.delete(r);break;case eD.Expire:this.emitError(eR.PeerUnavailable,`Could not connect to peer ${r}`);break;case eD.Offer:{let e=n.connectionId,t=this.getConnection(r,e);if(t&&(t.close(),em.warn(`Offer received for existing Connection ID:${e}`)),n.type===ek.Media){let i=new eB(r,this,{connectionId:e,_payload:n,metadata:n.metadata});t=i,this._addConnection(r,t),this.emit("call",i)}else{if(n.type!==ek.Data)return void em.warn(`Received malformed connection type:${n.type}`);let i=new this._serializers[n.serialization](r,this,{connectionId:e,_payload:n,metadata:n.metadata,label:n.label,serialization:n.serialization,reliable:n.reliable});t=i,this._addConnection(r,t),this.emit("connection",i)}for(let n of this._getMessages(e))t.handleMessage(n);break}default:{if(!n)return void em.warn(`You received a malformed message from ${r} of type ${t}`);let i=n.connectionId,s=this.getConnection(r,i);s&&s.peerConnection?s.handleMessage(e):i?this._storeMessage(i,e):em.warn("You received an unrecognized message:",e)}}}_storeMessage(e,t){this._lostMessages.has(e)||this._lostMessages.set(e,[]),this._lostMessages.get(e).push(t)}_getMessages(e){let t=this._lostMessages.get(e);return t?(this._lostMessages.delete(e),t):[]}connect(e,t={}){if(t={serialization:"default",...t},this.disconnected){em.warn("You cannot connect to a new Peer because you called .disconnect() on this Peer and ended your connection with the server. You can create a new Peer to reconnect, or call reconnect on this peer if you believe its ID to still be available."),this.emitError(eR.Disconnected,"Cannot connect to new Peer after disconnecting from server.");return}let n=new this._serializers[t.serialization](e,this,t);return this._addConnection(e,n),n}call(e,t,n={}){if(this.disconnected){em.warn("You cannot connect to a new Peer because you called .disconnect() on this Peer and ended your connection with the server. You can create a new Peer to reconnect."),this.emitError(eR.Disconnected,"Cannot connect to new Peer after disconnecting from server.");return}if(!t)return void em.error("To call a peer, you must provide a stream from your browser's `getUserMedia`.");let r=new eB(e,this,{...n,_stream:t});return this._addConnection(e,r),r}_addConnection(e,t){em.log(`add connection ${t.type}:${t.connectionId} to peerId:${e}`),this._connections.has(e)||this._connections.set(e,[]),this._connections.get(e).push(t)}_removeConnection(e){let t=this._connections.get(e.peer);if(t){let n=t.indexOf(e);-1!==n&&t.splice(n,1)}this._lostMessages.delete(e.connectionId)}getConnection(e,t){let n=this._connections.get(e);if(!n)return null;for(let e of n)if(e.connectionId===t)return e;return null}_delayedAbort(e,t){setTimeout(()=>{this._abort(e,t)},0)}_abort(e,t){em.error("Aborting!"),this.emitError(e,t),this._lastServerId?this.disconnect():this.destroy()}destroy(){this.destroyed||(em.log(`Destroy peer with ID:${this.id}`),this.disconnect(),this._cleanup(),this._destroyed=!0,this.emit("close"))}_cleanup(){for(let e of this._connections.keys())this._cleanupPeer(e),this._connections.delete(e);this.socket.removeAllListeners()}_cleanupPeer(e){let t=this._connections.get(e);if(t)for(let e of t)e.close()}disconnect(){if(this.disconnected)return;let e=this.id;em.log(`Disconnect peer with ID:${e}`),this._disconnected=!0,this._open=!1,this.socket.close(),this._lastServerId=e,this._id=null,this.emit("disconnected",e)}reconnect(){if(this.disconnected&&!this.destroyed)em.log(`Attempting reconnection to server with ID ${this._lastServerId}`),this._disconnected=!1,this._initialize(this._lastServerId);else if(this.destroyed)throw Error("This peer cannot reconnect to the server. It has already been destroyed.");else if(this.disconnected||this.open)throw Error(`Peer ${this.id} cannot reconnect because it is not disconnected from the server!`);else em.error("In a hurry? We're still trying to make the initial connection!")}listAllPeers(e=e=>{}){this._api.listAllPeers().then(t=>e(t)).catch(e=>this._abort(eR.ServerError,e))}constructor(e,t){let n;if(super(),this._serializers={raw:e$,json:eV,binary:ez,"binary-utf8":ez,default:ez},this._id=null,this._lastServerId=null,this._destroyed=!1,this._disconnected=!1,this._open=!1,this._connections=new Map,this._lostMessages=new Map,e&&e.constructor==Object?t=e:e&&(n=e.toString()),t={debug:0,host:ef.CLOUD_HOST,port:ef.CLOUD_PORT,path:"/",key:eG.DEFAULT_KEY,token:ef.randomToken(),config:ef.defaultConfig,referrerPolicy:"strict-origin-when-cross-origin",serializers:{},...t},this._options=t,this._serializers={...this._serializers,...this.options.serializers},"/"===this._options.host&&(this._options.host=window.location.hostname),this._options.path&&("/"!==this._options.path[0]&&(this._options.path="/"+this._options.path),"/"!==this._options.path[this._options.path.length-1]&&(this._options.path+="/")),void 0===this._options.secure&&this._options.host!==ef.CLOUD_HOST?this._options.secure=ef.isSecure():this._options.host==ef.CLOUD_HOST&&(this._options.secure=!0),this._options.logFunction&&em.setLogFunction(this._options.logFunction),em.logLevel=this._options.debug||0,this._api=new eU(t),this._socket=this._createServerConnection(),!ef.supports.audioVideo&&!ef.supports.data)return void this._delayedAbort(eR.BrowserIncompatible,"The current browser does not support WebRTC");if(n&&!ef.validateId(n))return void this._delayedAbort(eR.InvalidID,`ID "${n}" is invalid`);n?this._initialize(n):this._api.retrieveId().then(e=>this._initialize(e)).catch(e=>this._abort(eR.ServerError,e))}}eG.DEFAULT_KEY="peerjs",window.peerjs={Peer:eG,util:ef},window.Peer=eG})();
 
 
-const $=s=>document.getElementById(s),T=THREE,V=T.Vector3,scene=new T.Scene(),cam=new T.PerspectiveCamera(46,1,.08,180),ren=new T.WebGLRenderer({antialias:true}),pi=Math.PI
-document.body.prepend(ren.domElement);ren.setPixelRatio(Math.min(devicePixelRatio,1.6))
-onresize=()=>{cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();ren.setSize(innerWidth,innerHeight)};onresize()
+const $=s=>document.getElementById(s),T=THREE,V=T.Vector3,scene=new T.Scene(),cam=new T.PerspectiveCamera(46,1,.08,180),ren=new T.WebGLRenderer({antialias:false}),pi=Math.PI
+document.body.prepend(ren.domElement);ren.setPixelRatio(1)
+onresize=()=>{ren.setPixelRatio(Math.min(devicePixelRatio,document.body.classList.contains('pad')?1.4:1.55,Math.sqrt(1350000/(innerWidth*innerHeight))));cam.fov=innerWidth<innerHeight?66:48;cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();ren.setSize(innerWidth,innerHeight)};onresize()
 scene.background=new T.Color(0xffe1ac);scene.fog=new T.FogExp2(0xffe7bc,.014)
 let sun=new T.DirectionalLight(0xffeed1,2.1);sun.position.set(14,25,10);scene.add(sun,new T.HemisphereLight(0xfffaff,0xffd7b5,1.65))
 const mats={},cube=new T.BoxGeometry(),cyl=new T.CylinderGeometry(.5,.5,1,14),cone=new T.ConeGeometry(.5,1,8),ball=new T.IcosahedronGeometry(.5,1)
@@ -489,7 +665,63 @@ let puff=Array.from({length:12},()=>b(scene,0x777169,0,0,0,1,1,1,ball))
 const leg5=450
 const towns5=['灰烬总站','锈港码头','松溪林场','白塔风场','霜湖哨站','灯川旧城']
 const extra5=[10,12,9,11,8,13],traits5=['钟楼广场 · 旧站布料','集装箱吊港 · 钢板','湖畔木场 · 木板','海岸风机 · 蓄电池','雪山观测台 · 齿轮组','河畔商街 · 镜头模组']
-const stopName=j=>towns5[j%6]+(j>=6?' · '+(1+Math.floor(j/6))+'区':'')
+const city8=(w,j=w.stop)=>j<=w.stop?Number(w.path8?.[j]??(j%6)):j===w.stop+1?w.next8??-1:-1
+const stopName=(j,w=world)=>city8(w,j)<0?'待选线路':towns5[city8(w,j)]+(j>=6?' · '+(1+Math.floor(j/6))+'区':'')
+const choices8=w=>(w.stop%2?[1,3,5]:[1,2,4]).map(k=>(city8(w)+k)%6)
+const heading8=['左线','直行','右线']
+const hues8=['#d88b57','#59b6c4','#8fbe85','#7f9bdd','#b7d5ea','#eb806a']
+const landmarks8=['钟楼街区','集装箱码头','湖畔木场','海岸风车','雪山观测台','灯笼商街']
+const climate8=['晴朗','小雨','薄雾','阵雨','降雪']
+function pattern8(city,t){
+ let k=Math.floor(t/84),h=([0,1,2,0,3,1,0,2,3][(k+city*2)%9])
+ if(city===4)return k%4===2?2:4
+ if(city===1&&k%3===0)return 3
+ return h
+}
+let choosing8=false,viaF8=false,key8=''
+function routes8(fromF=false){
+ if(!active||world.dead||editing)return
+ if(world.d||world.throttle||world.speed)return note('驶向'+stopName(world.stop+1)+'，靠站后可换线')
+ closeBox();cinema=0;choosing8=true;viaF8=fromF;key8='';modal('');drawRoute8()
+}
+function drawRoute8(){
+ if(!choosing8)return
+ let w=world
+ if(w.throttle||w.speed||w.d||w.dead){closeBox();return}
+ let other=Object.values(players).find(p=>p!==players[me]),key=[w.stop,w.next8,other?.vote8,players[me].vote8,!!other,Math.floor(w.elapsed/84)].join('|')
+ if(key8===key)return
+ key8=key
+ let h='<div class="row between"><h2>北线道岔　<small>'+stopName(w.stop)+'</small></h2><button onclick="closeBox()">关闭</button></div><div class="lines8">'
+ choices8(w).forEach((n,i)=>{
+ let picked=w.next8===n
+ h+='<button style="--tone:'+hues8[n]+'" onclick="pickRoute8('+n+')" class="'+(picked?'picked8':'')+'"><small>'+['↖','↑','↗'][i]+'　'+heading8[i]+' · 450 m</small><b>'+towns5[n]+'</b><span>'+landmarks8[n]+' · '+climate8[pattern8(n,w.elapsed)]+'</span>'+icon(extra5[n])+'<span>特产　'+names[extra5[n]]+'</span><strong>'+(picked?'✓ 已选定':host?viaF8?'选择并发车':'选这条线':players[me].vote8===n?'已推荐':'推荐给车主')+'</strong>'+(other?.vote8===n?'<em>队友推荐</em>':'')+'</button>'
+ })
+ h+='</div><p>'+(host?viaF8?'点选目的地立即发车。':'选好方向后，全员上车，在车头点发车。':'选择路线向车主推荐。由车主确认，选定后可在车头点发车。')+'天气为目的地当前状况，途中可能变化。</p>'
+ $('card').innerHTML=h
+}
+function pickRoute8(n){
+ let w=world
+ if(!choices8(w).includes(n)||w.d||w.throttle||w.speed||w.dead)return
+ if(!host){send(dc,{run:w.run,branch8:n,at8:w.stop});return}
+ let depart=viaF8
+ w.next8=n
+ closeBox()
+ for(let id in players)msg(id,'线路已定 · '+towns5[n])
+ if(depart)act(me,'f')
+ save()
+}
+function vote8(id,n,at){
+ if(world.stop!==at||!choices8(world).includes(n)||world.d||world.throttle||world.speed)return
+ players[id].vote8=n
+ note('好友推荐 '+towns5[n]+' · 点选路')
+}
+function arrive8(w){
+ let goal=city8(w,w.stop+1)
+ w.path8+=String(goal<0?(city8(w)+1)%6:goal)
+ w.stop++;w.next8=-1
+ for(let p of Object.values(players))delete p.vote8
+}
+
 const progress5=w=>w.stop*leg5+w.d, gap5=w=>Math.max(0,progress5(w)-w.front),pace5=w=>Math.min(3.8,2.25+.11*w.stop)
 const clock5=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
 let seenEnd=false,cinema=0,chart5=false,chartKey='',sheet5=0,nextSave=0,warn5=0
@@ -520,10 +752,10 @@ function chase5(w,dt){
  traction(w,t)
  if(gap5(w)<=.00001){w.dead=true;w.throttle=w.speed=0;save();break}
  }
- if(w.elapsed>nextSave){nextSave=w.elapsed+5;save()}
+ 
 }
 function death5(){
- if(seenEnd)return
+ if(config9)endControls(false);if(seenEnd)return
  seenEnd=true;keys={};velX=velZ=vy=0
  if(editing)exitBuild()
  closeBox();cinema=3;chart5=false
@@ -541,7 +773,7 @@ function retry5(){
  for(let ch of Object.values(links))send(ch,{reset:true,world,players})
  reset5();save()
 }
-function reset5(){
+function reset5(){if(config9)endControls(false);
  seenEnd=false;cinema=0;visual=travel=prevStation=warn5=nextSave=0
  $('final5').hidden=true;velX=velZ=jump=vy=0;showSector(0)
  closeBox();begin()
@@ -565,16 +797,16 @@ function view5(p){
 }
 function hud5(){
  let w=world,dist=gap5(w),eta=Math.ceil(dist/pace5(w)),hot=eta<=35
- let line=w.armed?'尸潮 '+Math.ceil(dist)+' m　·　停车余量 '+clock5(eta):'移动或下车后，尸潮开始追赶'
+ let line=w.armed?'尸潮 '+Math.ceil(dist)+' m · 余量 '+clock5(eta):'移动或下车后尸潮开始追赶'
  $('danger5').textContent=line
  $('danger5').classList.toggle('hot',hot)
  $('warning5').hidden=!hot||w.dead
- $('warning5').textContent='⚠  '+line+'　'+(Object.values(players).some(p=>p.land)?'立刻回车！':w.throttle?'加速甩开':'去车头按 F！')
+ $('warning5').textContent='⚠  '+line+'　'+(Object.values(players).some(p=>p.land)?'立刻回车！':w.throttle?'加速甩开':'去车头发车！')
  if(hot&&time>warn5){tickSound(eta<10?235:385);warn5=time+(eta<10?1.35:5)}
  $('hud').classList.toggle('film',!!cinema)
  $('exit5').hidden=!cinema
- $('exit5').textContent=(cinema===3?(world.armed&&gap5(w)>22?'尸潮特写 · 距车尾 '+Math.ceil(dist)+' m　J':'车尾追踪　J'):cinema===1?'左窗观景　N':'右窗观景　N')+'　·　点击返回'
- if(chart5)refresh5()
+ $('exit5').textContent=(cinema===3?(world.armed&&gap5(w)>22?'尸潮特写 · 距车尾 '+Math.ceil(dist)+' m':'车尾追踪'):cinema===1?'左窗观景':'右窗观景')+'　·　点击返回'
+ if(chart5)refresh5();if(choosing8)drawRoute8()
 }
 function map5(pg=Math.floor(world.stop/6)){
  if(world.dead)return
@@ -582,19 +814,19 @@ function map5(pg=Math.floor(world.stop/6)){
  closeBox();chart5=true;chartKey='';modal('');refresh5()
 }
 function refresh5(){
- let w=world,t=Math.ceil(gap5(w)/pace5(w)),key=[Math.floor(w.front),Math.floor(w.d),sheet5,w.stop,w.armed].join()
+ let w=world,t=Math.ceil(gap5(w)/pace5(w)),key=[Math.floor(w.front),Math.floor(w.d),sheet5,w.stop,w.next8,w.armed].join()
  if(chartKey===key)return
  chartKey=key
  let start=sheet5*6,f=(w.front-start*leg5)/leg5,train=(progress5(w)-start*leg5)/leg5
  let line='M 72 36 V 336',x=72
- let h='<div class="between row"><h2>北线疏散图　/　'+(1+sheet5)+' 区</h2><button onclick="closeBox()">关闭 M</button></div><div class="summary5">已沦陷 '+Math.max(0,Math.floor(w.front/leg5)+1)+' 城　 ·　 距尸潮 '+Math.ceil(gap5(w))+' m　 ·　 停车余量 '+clock5(t)+'</div>'
+ let h='<div class="between row"><h2>北线疏散图　/　'+(1+sheet5)+' 区</h2><button onclick="closeBox()">关闭</button></div><div class="summary5">已沦陷 '+Math.max(0,Math.floor(w.front/leg5)+1)+' 城　 ·　 距尸潮 '+Math.ceil(gap5(w))+' m　 ·　 停车余量 '+clock5(t)+'</div>'
  h+='<svg width="100%" viewBox="0 0 580 370" class="map5"><defs><pattern id="net5" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#aee7d6" opacity=".08" fill="none"/></pattern></defs><rect width="580" height="370" fill="url(#net5)"/><path d="'+line+'" stroke="#6f857e" stroke-width="5" stroke-dasharray="7 4"/>'
  if(f>=0)h+='<path d="M72 36V'+(36+60*Math.min(f,5))+'" stroke="#f16450" stroke-width="6"/>'
  for(let j=0;j<6;j++){
- let n=start+j,y=36+j*60,here=n===w.stop&&w.d===0
- let state=f>=j?'沦陷':here?'停靠中':n<=w.stop?'已驶离':n===w.stop+1?'下一站':'未抵达'
+ let n=start+j,town8=city8(w,n),y=36+j*60,here=n===w.stop&&w.d===0
+ let state=town8<0?'待选':f>=j?'沦陷':here?'停靠中':n<=w.stop?'已驶离':n===w.stop+1?'下一站':'未抵达'
  let color=f>=j?'#ff806e':here?'#ffc673':n<=w.stop?'#83daca':'#b3c0bd'
- h+='<g transform="translate(0 '+y+')" fill="'+color+'"><circle cx="72" r="9" stroke="'+color+'" stroke-width="3" fill="#152423"/><text x="12" y="5" font-size="14">'+String(n+1).padStart(2,'0')+'</text><text x="102" y="6" font-size="20">'+towns5[j]+'</text><text x="221" y="5" font-size="16">'+traits5[j]+'</text><text x="505" y="5">'+state+'</text></g>'
+ h+='<g transform="translate(0 '+y+')" fill="'+color+'"><circle cx="72" r="9" stroke="'+color+'" stroke-width="3" fill="#152423"/><text x="12" y="5" font-size="14">'+String(n+1).padStart(2,'0')+'</text><text x="102" y="6" font-size="20">'+(town8<0?'未定站点':towns5[town8])+'</text><text x="221" y="5" font-size="16">'+(town8<0?'到站选择线路':traits5[town8])+'</text><text x="505" y="5">'+state+'</text></g>'
  }
  if(f>=-.4&&f<6)h+='<path transform="translate(72 '+(36+60*Math.min(5.43,f))+')" d="M-10 -6L0 9L10 -6Z" fill="#fa5c4d"/>'
  if(train>=0&&train<6)h+='<rect x="65" y="'+(28+60*Math.min(5.43,train))+'" width="14" height="16" rx="2" fill="#ffc065"/>'
@@ -708,7 +940,7 @@ function seatAction(id,k){
  let p=players[id]
  if(p.seat||k==='stand'){p.seat=0;return}
  let o=near(p,true)
- if(!isChair(o)||p.land||p.y>.08)return msg(id,'站在椅子、沙发或长凳旁按 Z 坐下')
+ if(!isChair(o)||p.land||p.y>.08)return msg(id,'站在椅子、沙发或长凳旁点坐下')
  let sides=o.type===1||o.type===19?[-.42,.42]:[0]
  let v=sides.find(v=>!Object.values(players).some(a=>a.seat===o.id&&v===a.side))
  if(v==null)return msg(id,'这里已坐满')
@@ -851,14 +1083,103 @@ function local5(p,land,n){
  for(let i=0;i<3;i++)b(land,i===2?iron:red,0,8+i, z,10+i*1.48,.51,1+i*.38)
  for(let j=-4;j<=4;j++)b(land,0xff7952,j*1.32,7.23,z,.47,.98,.47,cyl)
  }}
- for(let i=1;i<13;i++){
- let [x,z]=plans[n][i];if(i%4===2||i===9||i===12)continue
- let col=i%2?accent:steel
- for(let j=-1;j<=1;j++)b(land,col,x+3.51*j,5.78,z+3.38,3.48,.26,1.9,cube,.19)
- for(let j of [-1,1]){
- b(land,0x29404a,x+j*3.42,3.64,z+3.44,2.21,1.87,.16)
- for(let k of [-1,0,1])b(land,sand,x+j*3.42+k,3.64,z+3.32,.092,1.92,.15)
+}
+
+const indoor8=[1,3,4,5,7,8,11]
+const shops8=['青禾超市','南街诊所','市立图书馆','旅人宾馆','无线电行','站前食堂','北线五金']
+const bonus8=[[32,28],[10,29],[9,33],[10,9],[31,7],[32,12],[30,8]]
+const gifts8=[36,38,18,16,5,39,27]
+const kind8=(n,i)=>(indoor8.indexOf(i)+n*2)%7
+function roomsAt8(n,x,z,margin=0){
+ return indoor8.find(i=>Math.abs(x-plans[n][i][0])<4.97+margin&&Math.abs(z-plans[n][i][1])<3.59+margin)
+}
+const interiors8=[]
+function roomModel8(p,land,n,i,x,z){
+ let type=kind8(n,i),accent=[0x438676,0xba5041,0x42627c,0xa87143,0x326b76,0xc26137,0x596558][type]
+ let inside=group(p),roof=group(p),doors=[],walls8=[]
+ let put=(m,c,a,h,d,w,t,l,geo=cube)=>b(m,c,x+a,1.74+h,z+d,w,t,l,geo)
+ let block=(a,d,w,l)=>blockUnit(x+a,z+d,w,l)
+ for(let a=-5;a<5;a++)put(inside,a%2?0xbda07a:0xb39979,a+.5,.016,0,.996,.038,7.24)
+ put(inside,accent,0,.05,-2.74,2.62,.03,1.37)
+ for(let s of [-1,1]){
+ let wall=group(p)
+ put(wall,0x968670,s*5,2,0,.29,4,7.62)
+ put(wall,accent,s*4.83,.52,0,.09,.93,7.56)
+ block(s*5,0,.29,7.62)
+ batch(wall);hideWall(wall,x+s*5,z,.29,7.62)
+ let front=group(p)
+ put(front,accent,s*3.08,.49,-3.68,3.83,.98,.28)
+ put(front,glass,s*3.08,1.91,-3.68,3.81,1.92,.16)
+ for(let k of [1.2,3.1,4.95])put(front,iron,k*s,1.97,-3.68,.124,3.92,.34)
+ block(s*3.08,-3.68,3.83,.28)
+ batch(front);hideWall(front,x+s*3.08,z-3.68,3.83,.28)
+ let door=group(p,x+s*.56,1.74,z-3.72)
+ b(door,glass,0,1.37,0,1.1,2.74,.09)
+ for(let r of [-1,1]){
+ b(door,steel,r*.53,1.37,0,.075,2.74,.098)
+ b(door,brass,0,1.37+r*1.3,0,1.13,.1,.1)
  }
+ b(door,accent,0,1.13,0,1.1,.15,.11);batch(door);doors.push(door)
+ put(inside,0xffdb84,s*2.5,3.62,0,2.22,.08,.19)
+ }
+ let back=group(p)
+ put(back,0xc6ab87,0,2,3.7,10.25,4,.32);put(back,accent,0,.51,3.49,10.1,1,.1)
+ block(0,3.7,10.25,.32);batch(back);hideWall(back,x,z+3.7,10.25,.32)
+ put(roof,steel,0,4.08,0,10.83,.33,8.47)
+ put(roof,accent,0,3.44,-3.79,10.42,1.13,.36)
+ put(roof,dark,0,3,-4,10.41,.12,1.03)
+ for(let j=-7;j<=7;j++)put(roof,j%2?accent:cream,j*.68,2.96,-4.25,.68,.17,.63)
+ for(let k of [-1,1])put(roof,iron,k*5.25,4.38,0,.22,.46,8.35)
+ put(roof,dust,3,4.49,1.8,1.63,.71,1.41)
+ batch(roof)
+ let board=sign(roof,shops8[type],x,5.29,z-4,4.5,.94);board.rotation.y=pi
+ let tag=sign(p,shops8[type],x,4.37,z+3.45,3.36,.77);tag.rotation.y=pi
+ for(let s of [-1,1]){
+ let a=s*3.31
+ if(type===1||type===3){
+ put(inside,wood,a,.32,.52,1.75,.51,3.19);put(inside,white,a,.684,.52,1.69,.27,3.14)
+ put(inside,type===1?0x6f9892:accent,a,.853,-.07,1.71,.133,1.98)
+ put(inside,cream,a,.92,1.651,1.25,.259,.58,ball)
+ put(inside,wood,a,.82,2.14,1.82,1.27,.154)
+ if(type===1){put(inside,red,a,2,3.4,1.3,.39,.12);put(inside,red,a,2,3.39,.39,1.3,.12)}
+ else{put(inside,brass,a,1.98,3.32,.11,1,.19);put(inside,0xffdb84,a,2.39,3.2,.79,.48,.79,cyl)}
+ block(a,.52,1.82,3.35)
+ }else if(type===5){
+ for(let v of [-1.13,1.43]){
+ put(inside,steel,a,.48,v,.23,.96,.23,cyl);put(inside,wood,a,.94,v,1.57,.12,1.44)
+ put(inside,white,a,1.04,v,.49,.065,.49,cyl);put(inside,teal,a+.44,1.16,v,.21,.32,.21,cyl)
+ for(let k of [-1,1])put(inside,red,a+k*.94,.346,v,.407,.69,1.24)
+ block(a,v,2.31,1.45)
+ }
+ }else{
+ for(let d of [-.82,1.73]){
+ put(inside,wood,a,1,d,2.13,2,.14)
+ for(let h=0;h<4;h++){
+ put(inside,steel,a,.182+h*.55,d-.27,2.2,.084,.68)
+ for(let j=0;j<6;j++){
+ let dx=a-.88+j*.351,y=.24+h*.55
+ if(type===4&&j%2)continue
+ let c=[rust,amber,teal,cream,olive][(h+j+i)%5]
+ if(type===4){put(inside,iron,dx+.14,y+.2,d-.35,.61,.398,.39);put(inside,0x72beaa,dx+.14,y+.217,d-.557,.48,.26,.05)}
+ else if(type===6){put(inside,iron,dx,y+.16,d-.39,.248,.325,.24,cyl);put(inside,brass,dx,y+.23,d-.39,.26,.061,.26,cyl)}
+ else put(inside,c,dx,y+.183,d-.39,.302,.353+rand(h+j)*.092,.27,type===0&&h%2?cyl:cube)
+ }
+ }
+ block(a,d-.27,2.23,.74)
+ }
+ }
+ }
+ batch(inside)
+ let r={x,z,i,roof,doors,tag}
+ ;(interiors8[n]??=[]).push(r)
+}
+function roomFrame8(p){
+ for(let r of interiors8[sector]){
+ let dx=Math.abs(p.x-r.x),dz=p.z-r.z
+ let open=p.land&&dx<2.24&&Math.abs(dz+3.7)<3.3
+ r.doors.forEach((m,k)=>{let s=k?1:-1;m.position.x+=((r.x+s*(open?1.69:.56))-m.position.x)*.3;m.visible=!p.land||!(dx<4.96&&Math.abs(dz)<3.6&&cam.position.z<r.z-3.6)})
+ r.roof.visible=!p.land||!(dx<5.29&&Math.abs(dz)<4.2||sight(r.roof,r.x,r.z,10.6,8.22,p))
+ r.tag.visible=!r.roof.visible&&cam.position.z<r.z+3
  }
 }
 
@@ -915,41 +1236,7 @@ function buildSector(n){
  for(let k=0;k<4;k++)b(land,wood,x-2,2.1+k*.18,z+.8,1.37,.16,1.1)
  continue
  }
- for(let side of [-1,0,1]){
- let xx=x+side*5.2,zz=side?z:z+3.8,ww=side?.38:10.7,dd=side?7.6:.38
- let wall=group(p),base=style===0?steel:style===1?bricky:olive
- blockUnit(xx,zz,ww,dd)
- for(let j=0;j<10;j++){
- let dx=xx+(side?0:(j-4.5)*1.07),dz=zz+(side?(j-4.5)*.76:0),h=side&&j<3?1.05+j*.48:3.65+rand(i*j+n)*.84
- let w=side?.37:1.075,d=side?.77:.37
- if(h<2.8||j<3||j>6||n===1)b(wall,base,dx,1.7+h/2,dz,w,h,d)
- else{
- b(wall,base,dx,2.34,dz,w,1.3,d)
- b(wall,base,dx,5.29,dz,w,1.1,d)
- b(wall,iron,dx,3.8,dz,.074,1.9,.074)
- }
- if(n===1)b(wall,iron,dx,1.7+h/2,dz,side?.45:.07,h,side?.07:.45)
- else if(h>3.6)b(wall,iron,dx,h+1.94,dz,.04,.72,.04,cube,.06,j*.025)
- }
- b(wall,dust,xx,2.12,zz,ww+.06,.28,dd+.06)
- if(!side){b(wall,iron,xx,5.76,zz-1,10.6,.18,2.61,cube,.1);b(wall,0xffdb84,xx,5.41,zz-.83,1.65,.1,.13)}
- for(let k=0;k<15;k++){
- let u=rand(10*i+k)*6-3,h=rand(k+i)*.6
- b(wall,dark,xx+(side?0:u),2.5+h*.5,zz+(side?u:0),side?.39:.08,h,side?.06:.39)
- }
- if(!side){
- for(let k of [-1,1])for(let b0=0;b0<4;b0++)b(wall,b0%2?dark:brass,xx+k*4.65,2.08+b0*.48,zz-.205,.5,.39,.06,cube,0,.27)
- }
- batch(wall)
- if(!side){let label=sign(wall,[['报社','邮局','车行'],['海关','船厂','冷库'],['木坊','茶室','林站'],['电网','工场','气象局'],['山屋','冰库','维修站'],['餐馆','书店','戏院']][n][style]+'  '+i,xx,4.14,zz-.3,3.8,.86);label.rotation.y=pi}
- hideWall(wall,xx,zz,ww,dd)
- }
- for(let s of [-1,1]){
- let xx=x+s*4.31
- b(land,iron,xx,2.61,z+1.63,.93,1.83,2.8)
- for(let j=0;j<4;j++)b(land,dust,xx,1.88+j*.49,z+1.63,1,.1,2.84)
- blockUnit(xx,z+1.63,1,2.82)
- }
+ roomModel8(p,land,n,i,x,z)
  }
  local5(p,land,n);outskirts6(p,land,n)
  batch(land)
@@ -986,10 +1273,11 @@ function showSector(i){
 }
 showSector(0)
 function displayField(p){
- showSector((world.stop+(visual>=225?1:0))%6)
+ showSector(visual>=225&&world.next8>=0?world.next8:city8(world))
  skins[sector].home.visible=cam.position.z>6.8&&p.z>5
  skins[sector].stationSign.visible=cam.position.z>6.8
  town.visible=visual<172||visual>278
+ roomFrame8(p)
  for(let v of segments)v.m.visible=!(sight(v.m,v.x,v.z,v.w,v.d,p))
  for(let [i,{g,lid,mark}] of crates.entries()){
  let box=world.boxes[i],open=visual<225&&box.seen
@@ -1000,7 +1288,7 @@ function displayField(p){
  }
 }
 
-const palette=['#d74c2e','#197a72','#e9a428','#5166bb','#98507d','#3e4249'],items=['旅行箱','布艺沙发','盆栽','落地灯','小木桌','收音机','软垫椅'],saveKey='lastTrain06'
+const palette=['#d74c2e','#197a72','#e9a428','#5166bb','#98507d','#3e4249'],items=['旅行箱','布艺沙发','盆栽','落地灯','小木桌','收音机','软垫椅'],saveKey='northbound.journey'
 let color=0,me='0',active=false,host=true,world,players={},views={},objects={},keys={},yaw=.42,tilt=.49,jump=0,vy=0,dist=8,time=0,prev=performance.now(),lastNet=0,links={},pending,alarm,face=pi,drag=false
 function pick(i){color=i;$('colors').innerHTML=palette.map((v,j)=>'<button class="'+(j===i?'pick':'')+'" style="background:'+v+'" onclick="pick('+j+')"></button>').join('')}
 pick(0)
@@ -1275,7 +1563,7 @@ function buildRecipe(id,cmd){
  if(item)w.bank[i]++
  else{w.tech[i]++;if(i===0)w.tech[1]=w.tech[0]}
  save()
- for(let k in players)msg(k,item?names[i]+' 已制作入库 · 按 U 摆放':'改装完成 · '+mod[0])
+ for(let k in players)msg(k,item?names[i]+' 已制作入库 · 在创造模式摆放':'改装完成 · '+mod[0])
 }
 const bill6=(bill,cost)=>'<div class="needs6">'+Object.entries(bill).map(([j,n])=>'<span class="'+(world.bank[j]<n?'lack6':'')+'">'+icon(+j)+names[j]+'<b>'+world.bank[j]+' / '+n+'</b></span>').join('')+(cost?'<span class="'+(world.credit<cost?'lack6':'')+'">♦ 物资点<b>'+world.credit+' / '+cost+'</b></span>':'')+'</div>'
 function upgrades6(t=0){
@@ -1285,7 +1573,7 @@ function upgrades6(t=0){
 function showRail6(i){
  const l=trainLength(),w=world,a=w.tech[i],n=tech4[i][a],car=i===0
  let full=!n,blocked=players[me].land||w.d||w.speed||w.throttle
- let h='<div class="between row"><h2>列车升级　<small>Lv. '+(l+1)+' / 5</small></h2><button onclick="closeBox()">关闭　Esc</button></div>'
+ let h='<div class="between row"><h2>列车升级　<small>Lv. '+(l+1)+' / 5</small></h2><button onclick="closeBox()">关闭</button></div>'
  h+='<div class="rail6">'+[0,1,2,3,4].map(v=>'<div class="'+(v===l?'now6':v<l?'past6':'')+'"><small>'+(v===l?'当前':v<l?'已完成':'Lv. '+(v+1))+'</small><b>'+(v+2)+' 节</b>'+km6(v)+' km/h</div>').join('')+'</div>'
  h+='<div class="row nav6"><button class="'+(car?'red':'')+'" onclick="workSelect(0)">整车升级</button><button class="'+(!car?'red':'')+'" onclick="workSelect(2)">货运改装 '+w.tech[2]+'/2</button><button onclick="bag()">列车仓库</button></div>'
  if(full)h+='<h3>✓ '+(car?'列车已满级　6 节客车厢 · 86 km/h':'无线货运站已满级　每站可寄回三次')+'</h3>'
@@ -1304,7 +1592,7 @@ function makeAt6(i){
 }
 function workshop(tab=0){
  if(tab===5)return upgrades6()
- if(players[me].land)return note('回车后按 K 制作家具')
+ if(players[me].land)return note('回车后在工坊制作家具')
  closeBox();cinema=0;work={tab,sel:groups4[tab][0],stamp:''};modal('');drawWork()
 }
 function workSelect(i){work.sel=i;work.stamp='';drawWork()}
@@ -1315,13 +1603,13 @@ function drawWork(){
  work.stamp=key
  if(tab===5)return showRail6(i)
  const bill=recipes[i],ok=canPay(bill)
- let h='<div class="between row"><h2>列车工坊　<small>30 种家具</small></h2><button onclick="upgrades6()">列车升级 L</button><button onclick="closeBox()">关闭　Esc</button></div><div class=workTabs>'+tabs6.map((t,k)=>'<button class="'+(tab===k?'red':'')+'" onclick="workshop('+k+')">'+t+'</button>').join('')+'</div>'
+ let h='<div class="between row"><h2>列车工坊　<small>30 种家具</small></h2><button onclick="upgrades6()">列车升级 L</button><button onclick="closeBox()">关闭</button></div><div class=workTabs>'+tabs6.map((t,k)=>'<button class="'+(tab===k?'red':'')+'" onclick="workshop('+k+')">'+t+'</button>').join('')+'</div>'
  h+='<div class=workBody><div class=workList>'+groups4[tab].map(j=>'<button class="'+(j===i?'current4':'')+'" onclick="workSelect('+j+')">'+icon(j)+names[j]+'<small>'+(canPay(recipes[j])?'可制作':'材料不足')+'</small></button>').join('')+'</div>'
  h+='<div class=bill4><h2>'+names[i]+'</h2><p>库存 '+w.bank[i]+' 件　·　制作后自动入库</p>'
  for(let [j,n] of Object.entries(bill))h+='<div class="row '+(w.bank[j]<n?'short4':'')+'">'+icon(+j)+names[j]+'<b>'+w.bank[j]+' / '+n+'</b></div>'
  h+='<button class=red '+(!ok?'disabled':'')+' onclick="sendCraft(&quot;craft&quot;,'+i+')">制作一件</button>'
  if(w.bank[i])h+='<button onclick="enterBuild('+i+')">摆放 '+names[i]+' →</button>'
- h+='</div></div><p class=foot4>数量为库存 / 消耗。按 B 在仓库中查看材料的用途。两位玩家共享材料和家具。</p>'
+ h+='</div></div><p class=foot4>数量为库存 / 消耗。在仓库中查看材料的用途。两位玩家共享材料和家具。</p>'
  $('card').innerHTML=h
 }
 function paintShelf(){
@@ -1389,8 +1677,8 @@ function choose(t,o=null){
  if(ghost){editGroup.remove(ghost);ghost.traverse(m=>{if(m.isMesh){m.material.dispose();if(m.isInstancedMesh)m.dispose()}});ghost=null}
  if(t)shelfPage=groups4.findIndex(a=>a.includes(t));choice=t;fromId=o?.id||0;revision=o?.rev||0;angle=o?Math.round(o.rot/(pi/2))%4:0
  if(o)aim={x:o.x,z:o.z}
- $('packIt').disabled=!o;$('turnIt').disabled=!choice
- $('editStatus').textContent=t?names[t]+'　·　点击绿色位置确认，右键取消':world.bank.some((q,t)=>isF(t)&&q>0)?'选择下方库存，或点击车内家具移动':'仓库暂无家具 · 去站台搜箱，或点击车内家具收回'
+ $('placeM').disabled=$('cancelM').disabled=!choice;$('packIt').disabled=!o;$('turnIt').disabled=!choice
+ $('editStatus').textContent=t?names[t]+'　·　拖动预览 · 绿色时点放置':world.bank.some((q,t)=>isF(t)&&q>0)?'选择下方库存，或点击车内家具移动':'仓库暂无家具 · 去站台搜箱，或点击车内家具收回'
  if(t){
  ghost=furniture(t);ghost.traverse(m=>{if(m.isMesh){m.material=m.material.clone();m.material.transparent=true;m.material.opacity=.74}})
  editGroup.add(ghost)
@@ -1399,9 +1687,9 @@ function choose(t,o=null){
 }
 function enterBuild(t=0){
  if(players[me].land)return note('回到列车再进入创造模式')
- if(players[me].seat)return note('先按 Z 起身')
+ if(players[me].seat)return note('请先点起身')
  
- closeBox();cinema=0;editing=true;focusCar6=-1;players[me].design=true;if(!host)send(dc,{design:true,run:world.run});editGroup.visible=true;pendingBuild=false;keys={};drag=false
+ closeBox();cinema=0;editing=true;focusCar6=clamp(Math.round(-players[me].x/7),0,trainLength()+1);players[me].design=true;if(!host)send(dc,{design:true,run:world.run});editGroup.visible=true;pendingBuild=false;keys={};drag=false
  $('hud').hidden=true;$('studio').hidden=false;choose(isF(t)&&world.bank[t]>0?t:0)
 }
 function exitBuild(){
@@ -1438,7 +1726,7 @@ function renderEdit(){
  $('next6').disabled=focusCar6===0
  let span=focusCar6<0?Math.max(16+trainLength()*7,10.1*cam.aspect):Math.max(9,8.3*cam.aspect),height=span/cam.aspect
  Object.assign(planCam,{left:-span/2,right:span/2,top:height/2,bottom:-height/2})
- let mid=-3.5*(trainLength()+1);meshFloor.scale.x=1+trainLength()/2;meshFloor.position.x=mid;if(focusCar6>=0)mid=-focusCar6*7;planCam.position.set(mid,23,3);planCam.lookAt(mid,1.75,0);planCam.updateProjectionMatrix();planCam.updateMatrixWorld()
+ let mid=-3.5*(trainLength()+1);meshFloor.scale.x=1+trainLength()/2;meshFloor.position.x=mid;if(focusCar6>=0)mid=-focusCar6*7;planCam.position.set(mid,23,3);planCam.lookAt(mid,1.75,0);let dyM=height*(innerHeight-$('studio').lastElementChild.getBoundingClientRect().top-$('studio').firstElementChild.getBoundingClientRect().bottom)/(2*innerHeight);planCam.top-=dyM;planCam.bottom-=dyM;planCam.updateProjectionMatrix();planCam.updateMatrixWorld()
  for(let w of walls)w.visible=false
  for(let c of caps)c.visible=false
  topShell.visible=false
@@ -1459,10 +1747,10 @@ const quality=['普通','精良','稀有','珍藏','委托']
 function stock(w){
  w.goods=w.goods.filter(o=>!o.land||o.by)
  const roll=a=>a[Math.floor(Math.random()*a.length)]
- w.boxes=plans[w.stop%6].map((_,i)=>{
+ w.boxes=plans[city8(w)].map((_,i)=>{
  let pool=i<5?[9,9,9,7,10,10,12]:i<9?[7,8,8,11,12,12,13]:[8,11,12,13,14,15]
  let slots=Array.from({length:i===0?2:4},()=>roll(pool))
- if(i===0)slots.unshift(0,9,9);if(i===0||i===4||i===7)slots.push(extra5[w.stop%6])
+ if(i===0)slots.unshift(0,9,9);if(i===0||i===4||i===7)slots.push(extra5[city8(w)])
  if(i===1)slots.push(10,9,30);if(i===2)slots.push(29);if(i===3)slots.push(32);if(i===4)slots.push(33);if(i===5)slots.push(28);if(i===6)slots.push(31)
  if(i===2)slots.push(7,11)
  if(i===5||i===6)slots.push(8,12)
@@ -1472,26 +1760,27 @@ function stock(w){
  let west=i<18,n=(i-13)%5
  slots=west?[9,28+n%3,roll([9,10,12,28,29,30]),30,roll([7,8,29])]:[31+n%3,roll([11,7,31]),roll([12,13,32,33]),31,roll([8,10,33])]
  if(n===4)slots.push(west?14:15,roll(groups4[west?3:4]))
- if(n===2)slots.push(west?12:13,extra5[w.stop%6])
+ if(n===2)slots.push(west?12:13,extra5[city8(w)])
  }
+ if(indoor8.includes(i)){let k=kind8(city8(w),i);slots.push(...bonus8[k]);if(i===3||i===7)slots.push(gifts8[k])}
  return {seen:false,slots}
  })
 }
-function fresh(){let w={run:1,dead:false,armed:false,elapsed:0,front:-540,stop:0,d:0,speed:0,seq:0,score:0,goods:[],bank:Array(names.length).fill(0),tech:[0,0,0],shipped:0,throttle:0,credit:0,up:0};stock(w);return w}
+function fresh(){let w={path8:"0",next8:-1,run:1,dead:false,armed:false,elapsed:0,front:-540,stop:0,d:0,speed:0,seq:0,score:0,goods:[],bank:Array(names.length).fill(0),tech:[0,0,0],shipped:0,throttle:0,credit:0,up:0};stock(w);return w}
 const capacity=()=>8+4*world.up
 function nearestBox(p){
  if(!p.land)return -1
- return plans[world.stop%6].findIndex(([x,z])=>Math.hypot(p.x-x,p.z-z)<2.55)
+ return plans[city8(world)].findIndex(([x,z])=>Math.hypot(p.x-x,p.z-z)<2.55)
 }
 function deposit(p,id){
  let gain=0,n=p.bag.length
  for(let t of p.bag){world.bank[t]++;if(t===0)world.score++;gain+=prices[t]}
  world.credit+=gain;p.bag=[]
- if(n)msg(id,'入库 '+n+' 件　·　物资点 +'+gain+'　·　B 查看仓库')
+ if(n)msg(id,'入库 '+n+' 件　·　物资点 +'+gain+'　·　点仓库查看')
 }
 function search(id,bx){
  let box=world.boxes[bx]
- let p=players[id],pt=plans[world.stop%6][bx]
+ let p=players[id],pt=plans[city8(world)][bx]
  p.r=Math.atan2(pt[0]-p.x,pt[1]-p.z);p.search=box.slots.length?.48+box.slots.length*.26:.3
  box.seen=true;save()
  let data={id,bx,stop:world.stop}
@@ -1514,7 +1803,7 @@ function manage(id,cmd){
  if(cmd.op==='take'){
  for(let v of [...arr]){
  if(t!==-1&&v!==t)continue
- if(isF(v)){w.bank[v]++;w.credit+=prices[v];msg(id,names[v]+' 已存入共享仓库　·　车上按 U 摆放')}
+ if(isF(v)){w.bank[v]++;w.credit+=prices[v];msg(id,names[v]+' 已存入共享仓库　·　车上在创造模式摆放')}
  else {if(p.bag.length>=capacity())continue;p.bag.push(v)}
  arr.splice(arr.indexOf(v),1)
  if(t!==-1)break
@@ -1542,7 +1831,7 @@ function displayBank6(){
  const list=w.bank.map((n,i)=>i).filter(filter).filter(i=>bankTab6===2||w.bank[i])
  if(!list.includes(focus6))focus6=list[0]??-1
  let i=focus6
- let h='<div class="row between"><h2>列车仓库　<small>共享 · 无限容量</small></h2><button onclick="upgrades6()">列车升级 L</button><button onclick="closeBox()">关闭　Esc</button></div>'
+ let h='<div class="row between"><h2>列车仓库　<small>共享 · 无限容量</small></h2><button onclick="upgrades6()">列车升级 L</button><button onclick="closeBox()">关闭</button></div>'
  h+='<div class="bankBar6"><b>'+sum6()+' 件 / ∞</b><span>♦ '+w.credit+' 物资点</span><span>随身背包 '+p.bag.length+' / '+capacity()+'</span></div>'
  h+='<div class="row nav6">'+['材料 '+sum6(t=>!isF(t)),'家具 '+sum6(isF),'物资图鉴'].map((t,k)=>'<button class="'+(k===bankTab6?'red':'')+'" onclick="storage6('+k+')">'+t+'</button>').join('')+(p.land?'<button onclick="bag()">回到背包</button>':'<button onclick="workshop()">去工坊</button>')+'</div>'
  h+='<div class="stock6"><div class="cells6">'+list.map(t=>'<button class="'+(t===i?'selected6':'')+'" onclick="focus6='+t+';paintKey=&quot;&quot;;drawLoot()">'+icon(t)+'<span>'+names[t]+'</span><b>× '+w.bank[t]+'</b></button>').join('')+'</div><div class="side6">'
@@ -1550,7 +1839,7 @@ function displayBank6(){
  else{
  h+='<h3>'+names[i]+'　× '+w.bank[i]+'</h3>'
  if(isF(i)){
- h+='进入创造模式摆放。选中车内家具后，按 X 收回仓库。'
+ h+='进入创造模式摆放。选中车内家具后，按 收回仓库。'
  if(!p.land)h+='<button class=red onclick="enterBuild('+i+')">摆放家具</button><button onclick="makeAt6('+i+')">查看配方</button>'
  }else{
  h+='<small>'+source6(i)+'</small><p>可用于</p>'
@@ -1663,12 +1952,12 @@ function drawLoot(){
  if(key===paintKey)return
  paintKey=key
  if(bx===-2)return displayBank6()
- let h='<div class="row between"><h2>'+(box?(bx>=13?area6[w.stop%6][+(bx>=18)]:['站台箱','货运箱','加固箱'][bx>=9?2:bx>=5?1:0])+'　'+String(bx+1).padStart(2,'0'):p.land?'随身背包':'列车仓库')+'</h2><button onclick="closeBox()">关闭　Esc</button></div>'
+ let h='<div class="row between"><h2>'+(box?(indoor8.includes(bx)?shops8[kind8(city8(w),bx)]:bx>=13?area6[city8(w)][+(bx>=18)]:['站台箱','货运箱','加固箱'][bx>=9?2:bx>=5?1:0])+'　'+String(bx+1).padStart(2,'0'):p.land?'随身背包':'列车仓库')+'</h2><button onclick="closeBox()">关闭</button></div>'
  if(box){
- h+='<p>'+(ready?n?'家具直接存入共享仓库。其他物品放进背包，E 尽量装入。':'箱子已经空了。':'正在翻找…')+'</p><div class=grid>'+box.slots.map((v,i)=>i<seen?tile(v,ready?'take':''):'<div class=unknown>···</div>').join('')+'</div>'
- if(ready&&n)h+='<button class=red '+(p.bag.length>=capacity()&&!box.slots.some(isF)?'disabled':'')+' onclick="lootCmd(\'take\',-1)">尽量装入　E</button>'
+ h+='<p>'+(ready?n?'家具直接存入共享仓库。其他物品放进背包，可点尽量装入。':'箱子已经空了。':'正在翻找…')+'</p><div class=grid>'+box.slots.map((v,i)=>i<seen?tile(v,ready?'take':''):'<div class=unknown>···</div>').join('')+'</div>'
+ if(ready&&n)h+='<button class=red '+(p.bag.length>=capacity()&&!box.slots.some(isF)?'disabled':'')+' onclick="lootCmd(\'take\',-1)">尽量装入</button>'
  }
- if(p.land)h+='<p>背包　'+p.bag.length+' / '+capacity()+(box?'　·　点击背包物品放回箱子':'　·　带回车门按 Q 入库')+'</p><div class=grid>'+p.bag.map(t=>tile(t,box?'back':'')).join('')+'</div>'
+ if(p.land)h+='<p>背包　'+p.bag.length+' / '+capacity()+(box?'　·　点击背包物品放回箱子':'　·　带回车门点上车入库')+'</p><div class=grid>'+p.bag.map(t=>tile(t,box?'back':'')).join('')+'</div>'
  if(p.land&&!box)h+='<button onclick="storage6()">查看列车仓库 · ∞</button>'
  if(p.land&&!box&&w.tech[2]){
  let left=(w.tech[2]===2?3:1)-w.shipped
@@ -1680,55 +1969,196 @@ function drawLoot(){
 let eyes=false,revX=1,revY=1,outside=false
 try{revX=+localStorage.railX||1;revY=+localStorage.railY||1}catch{}
 function invert(a){if(a)revX*=-1;else revY*=-1;try{localStorage.railX=revX;localStorage.railY=revY}catch{}guide()}
-function guide(){modal('<h2>北线生存手册</h2><p>按 L 升级整车，1 级两节客车厢，5 级六节。每次升级都加挂一节车厢并提速。升级需要停车靠站。货运改装在同一面板。按 B 打开随身背包或无限仓库，图鉴可查看每种材料的用途。</p><p>每站 23 箱，西区 14–18 号偏向建材，东区 19–23 号偏向精密零件。上车时整包物资自动入库并获得物资点。已摆放的家具只能在 U 创造模式中选中后按 X 收回。点击「放大车厢」精细摆放，左右方向键切换车厢。</p><p>全队任一人移动、下车或发车，尸潮就开始前进。搜箱、制作和查看地图时仍会追赶。停车余量表示按当前速度追到车尾的时间。被追上将结束这趟旅行，重新出发会重置物资、列车和进度。</p><p>M 沦陷地图　N 切换左右窗观景　J 尸潮特写（近距离切换为车尾镜头）　♫ 循环调节音量。每区六站，沿线特产会出现在 01、05、08 号箱。下一站自动刹车，全员上车才能出发。</p><p>触控板双指滑动或拖动旋转，Shift + 滚轮缩放。H 进入第一人称车厢，V 切换列车外景，C 重置视角。线上双人各用独立视角，车主可在右上角打开邀请面板。</p><button onclick="invert(1)">水平反转　'+(revX<0?'开':'关')+'</button> <button onclick="invert(0)">垂直反转　'+(revY<0?'开':'关')+'</button><p>Q 下车，靠近亮标箱按 E 搜索。越深入废墟，越容易找到珍藏物品。每站首箱有一件密封行李，集齐三件完成委托。</p><p>跟随雷达上的橙色列车，回站台门前按 Q 自动入库。家具拾取后直接进入共享仓库。每站首箱有两块木板。回车后按 K，可用入库材料制作家具，按 L 升级列车。货运升级后在野外按 B 寄回整包。B 查看仓库和背包扩容，U 进入创造模式，点击库存和地面摆放，R 旋转，点家具再按 X 收回。靠近沙发和椅子按 Z 坐下，再按一次或移动即可起身。双人沙发和长凳可以并排坐。每次离站都会清走留在地面的物品。</p><p>走到驾驶室操纵杆按 F 启停，G 调速，到站自动停车。车主的浏览器保存已入库物资和列车。线上房间限 2 人，关闭车主页面会结束本次联机。</p><button class=red onclick="closeBox()">继续</button>')}
-
+function guide(){if(device9==='pc'){modal('<div class="row between"><h2>键盘生存手册</h2><button onclick="closeBox()">返回</button></div><p>拖动鼠标或双指滑动转向，Shift + 滚轮缩放。Esc 打开菜单，创造模式中单击选择家具，再单击放置，右键取消。</p><p>下车探索亮标箱，返回橙色列车旁上车自动入库。到车头选择路线并发车。单人改键时暂停，联机时尸潮继续前进。</p><button class="red" onclick="customize9()">查看或修改全部键位</button> <button onclick="invert(1)">水平反转</button> <button onclick="invert(0)">垂直反转</button>');return}modal('<div class="row between"><h2>触屏生存手册</h2><button onclick="closeBox()">返回</button></div><p>左手摇杆移动，推到外圈跑步。右手在场景上滑动转向，跟随或外景视角可双指捏合缩放。坐下后推动摇杆起身。</p><p>点下车探索，每站 23 箱。走近金色标记点搜箱。沿小地图橙色列车返回站台，点上车自动入库。家具直接存入共享仓库。</p><p>菜单内可制作家具、升级列车或进入创造模式。选家具，拖动到绿色位置，点放置。点已摆放的家具可收回。每升一级多一节车厢，最高 5 级。</p><p>点选路查看特产和天气。好友推荐，车主决定。全员上车后，向驾驶室的红色操纵杆移动，点发车。开车后可以调速，靠站自动刹车。点按左上角尸潮距离可查看路线图。</p><p>移动、下车或发车后尸潮开始追赶，搜箱和看菜单时仍会前进。单人切到后台暂停。双人由车主保存进度，换设备前从存档菜单导出备份。</p><button onclick="invert(1)">水平反转　'+(revX<0?'开':'关')+'</button> <button onclick="invert(0)">垂直反转　'+(revY<0?'开':'关')+'</button>')}
+const reserve7=saveKey+'.previous'
+let last7=null,loaded7=null,waiting7=null,savedAt7=0,warning7='',lost7=false,paused7=false
+const nowLabel7=t=>new Date(t).toLocaleTimeString('zh-CN',{hour12:false})
+const item7=t=>Number.isInteger(t)&&t>=0&&t<names.length
+function check7(s){
+ if(!s||s.version!==7||s.game!=='northbound'||!Number.isSafeInteger(s.time))return null
+ let w=s.world,p=s.pilot,c=s.view
+ const int=(v,max=1e10)=>Number.isSafeInteger(v)&&v>=0&&v<=max
+ const inRange=(v,a,b)=>Number.isFinite(v)&&v>=a&&v<=b
+ const list=(v,n,f)=>Array.isArray(v)&&v.length===n&&v.every(f)
+ if(!w||!p||!c||!int(w.stop,1000000)||!int(w.run)||!int(w.score)||!int(w.seq)||!int(w.credit)||!int(w.up,2)||!int(w.shipped,3)||!int(w.throttle,2))return null
+ if(w.path8==null){w.path8='012345'.repeat(Math.ceil((w.stop+1)/6)).slice(0,w.stop+1);w.next8=w.d||w.speed||w.throttle?(w.stop+1)%6:-1}
+ if(typeof w.path8!=='string'||w.path8.length!==w.stop+1||!/^[0-5]+$/.test(w.path8)||!Number.isInteger(w.next8)||w.next8< -1||w.next8>5||(w.d||w.speed||w.throttle)&&w.next8<0)return null
+ if(typeof w.armed!=='boolean'||typeof w.dead!=='boolean'||!inRange(w.front,-1000000,5e8)||!inRange(w.elapsed,0,1e10)||!inRange(w.d,0,450)||!inRange(w.speed,0,25))return null
+ if(!list(w.tech,3,x=>int(x,4))||w.tech[1]!==w.tech[0]||w.tech[2]>2||!list(w.bank,names.length,x=>int(x)))return null
+ if(!list(w.boxes,23,b=>b&&typeof b.seen==='boolean'&&Array.isArray(b.slots)&&b.slots.length<=5000&&b.slots.every(item7)))return null
+ if(!Array.isArray(w.goods)||w.goods.length>512||!w.goods.every(o=>o&&int(o.id,w.seq)&&o.id>0&&isF(o.type)&&!o.by&&!o.land&&inRange(o.x,-39,4)&&inRange(o.z,-2,2)&&Number.isFinite(o.rot)&&int(o.rev||0)))return null
+ if(typeof p.n!=='string'||!palette.includes(p.c)||typeof p.land!=='boolean'||!Number.isFinite(p.r)||!inRange(p.x,p.land?-76:-9.9-7*w.tech[0],p.land?76:4.28)||!inRange(p.z,p.land?2.8:-1.65,p.land?66:1.33))return null
+ if(p.land&&(w.d||w.speed||w.throttle)||!Array.isArray(p.bag)||p.bag.length>8+4*w.up||!p.bag.every(item7))return null
+ if(!Number.isFinite(c.yaw)||!Number.isFinite(c.tilt)||!inRange(c.dist,4,16)||!int(c.cinema,3))return null
+ return s
+}
+function parse7(text){try{return check7(JSON.parse(text))}catch{return null}}
+function find7(){
+ let s=null
+ try{
+ last7=localStorage.getItem(saveKey)
+ s=parse7(last7)
+ if(!s){
+ s=parse7(localStorage.getItem(reserve7))
+ if(s)warning7='已恢复上一份自动备份'
+ else if(last7)warning7='本地进度无法读取，可以导入备份'
+ else{
+ let old=localStorage.getItem('lastTrain06')
+ if(old){
+ let w=JSON.parse(old)
+ s=check7({game:'northbound',version:7,time:0,world:w,pilot:player('小旅人',palette[0]),view:{yaw:pi/2,tilt:.19,dist:8,eyes:true,outside:false,cinema:0}})
+ if(s&&!w.dead)warning7='已找到 V6 列车，旧背包物品在 01 号箱'
+ }
+ }
+ }
+ }catch{warning7='无法读取本地进度，请使用存档备份'}
+ return s
+}
+function brief7(s){
+ let w=s.world
+ return stopName(w.stop,w)+' · Lv. '+(1+w.tech[0])+' · '+Math.floor(progress5(w))+' m'
+}
+function title7(){
+ const s=loaded7,live=s&&!s.world.dead
+ $('solo7').textContent=live?'继续游戏　→':'开始单人旅行　→'
+ $('create7').textContent=live?'用这份进度创建双人房间':'创建线上双人房间'
+ $('ticket7').textContent=live?brief7(s):s?'上一趟旅行已结束':'首次出发 · 自动保存'
+ $('date7').textContent=warning7||(live?'保存于 '+new Date(s.time).toLocaleString('zh-CN',{hour12:false}):'同一浏览器和原文件可继续旅行')
+ $('export7').hidden=!live
+ if(s){$('nick').value=s.pilot.n.slice(0,10);pick(palette.indexOf(s.pilot.c))}
+}
+function snapshot7(){
+ let w=JSON.parse(JSON.stringify(world)),p=players[me]
+ for(let [id,a] of Object.entries(players))if(id!==me){
+ for(let t of a.bag){w.bank[t]++;w.credit+=prices[t];if(t===0)w.score++}
+ }
+ return {game:'northbound',version:7,time:Date.now(),world:w,
+ pilot:{n:p.n,c:p.c,x:p.x,z:p.z,r:p.r,bag:[...p.bag],land:p.land,seat:p.seat||0,side:p.side||0},
+ view:{yaw,tilt,dist,eyes,outside,cinema}}
+}
+function status7(){
+ $('autosave7').textContent=!host?'双人旅行 · 由车主保存':lost7?'保存失败 · 请导出备份':savedAt7?'✓ 已保存　'+nowLabel7(savedAt7)+'　›':'正在保存…'
+ $('autosave7').classList.toggle('bad7',host&&lost7)
+}
+function write7(s){
+ try{
+ if(!check7(s))throw Error()
+ const raw=JSON.stringify(s)
+ if(localStorage.getItem(saveKey)!==last7)throw Error()
+ if(last7&&parse7(last7)){
+ try{localStorage.setItem(reserve7,last7)}catch{}
+ }
+ localStorage.setItem(saveKey,raw)
+ last7=raw
+ if(localStorage.getItem(saveKey)!==raw)throw Error()
+ loaded7=s;savedAt7=s.time;lost7=false
+ }catch{
+ if(!lost7&&active)note('本地保存失败或另一窗口正在写入，请导出备份')
+ lost7=true
+ }
+ status7()
+ return !lost7
+}
 function save(){
- if(!host||!world)return
- let w=JSON.parse(JSON.stringify(world));w.speed=w.throttle=0
- for(let p of Object.values(players))if(p.bag.length)w.boxes[0].slots.push(...p.bag)
- for(let o of w.goods)if(o.by){let p=players[o.by];o.by=null;o.x=p?.x||0;o.z=p?.z||0;o.land=!!p?.land}
- try{localStorage.setItem(saveKey,JSON.stringify(w))}catch{note('本次浏览器无法保存进度')}
+ if(!active||!host||!world||!players[me])return false
+ return write7(snapshot7())
+}
+function exportSave7(){
+ let data=active&&host?snapshot7():loaded7
+ if(!data||data.world.dead||active&&!host)return
+ let a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}))
+ a.href=url;a.download='LastTrain_'+new Date().toISOString().slice(0,19).replace(/[T:]/g,'-')+'.json'
+ document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),15000)
+}
+async function importSave7(input){
+ let file=input.files?.[0];input.value=''
+ if(!file||active)return
+ try{
+ if(file.size>2000000)throw Error()
+ let s=parse7(await file.text())
+ if(!s||s.world.dead)throw Error()
+ if(active)return
+ waiting7=s
+ modal('<h2>导入旅行进度</h2><p id="file7"></p><p>确认后，这份进度会替换当前本地存档。</p>'+(loaded7&&!loaded7.world.dead?'<button onclick="exportSave7()">备份原存档</button> ':'')+'<button onclick="closeBox()">取消</button> <button class="red" onclick="confirm7()">确认导入</button>')
+ $('file7').textContent=brief7(s)
+ }catch{note('无法导入，请选择本游戏导出的有效 JSON 存档。原进度未变。')}
+}
+function confirm7(){
+ if(!waiting7||active)return
+ if(write7(waiting7)){warning7='已导入备份，点击继续游戏';title7();closeBox();waiting7=null}
+ else note('无法写入。请关闭重复窗口并检查浏览器存储设置。')
+}
+function showSave7(exit=false){
+ if(!active||editing||world.dead)return
+ closeBox()
+ let ok=host&&save()
+ modal('<h2>'+(exit?'保存并退出？':'旅行存档')+'</h2><p id=stamp7></p><p>'+(host?'每 3 秒自动保存，搜箱、制作、升级和靠站也会存档。换文件或设备前，请先导出备份。':'进度由车主保存。离开后，背包物品会存入共享仓库。')+'</p>'+(exit&&host?'<p>退出将断开好友连接。下次可用同一存档重新开房。</p>':'')+(host?'<button onclick="exportSave7()">导出备份</button> ':'')+'<button onclick="closeBox()">返回游戏</button> '+(exit?'<button class=red onclick="finish7()">'+(host&&!ok?'放弃保存并退出':'确认退出')+'</button>':host?'<button class=red onclick="showSave7()">立即保存</button>':''))
+ $('stamp7').textContent=host?(ok?'已保存至本机 · '+nowLabel7(savedAt7):'保存失败，请先导出备份，避免丢失进度。'):'当前为好友房间，不会覆盖你的单人进度。'
+}
+function finish7(){
+ if(host&&!lost7&&!save()){showSave7(true);return}
+ location.reload()
 }
 function player(n,c){return {x:-2,z:0,y:0,r:pi,n,c,land:false,wave:0,search:0,bag:[]}}
 function start(){
- host=true;me='0';try{world=JSON.parse(localStorage.getItem(saveKey))}catch{}if(!world||world.dead)world=fresh()
- players[me]=player($('nick').value.trim()||'列车长',palette[color]);begin()
+ if(active)return
+ host=true;me='0'
+ warning7=''
+ let s=find7()
+ if(s?.world.dead)s=null
+ world=s?s.world:fresh()
+ const p=player($('nick').value.trim()||'列车长',palette[color])
+ players={0:p}
+ if(s){
+ let a=s.pilot
+ Object.assign(p,{x:a.x,z:a.z,r:a.r,bag:a.bag.slice(),land:a.land})
+ if(!p.land&&world.goods.some(o=>o.id===a.seat&&isChair(o))){p.seat=a.seat;p.side=[-.42,.42].includes(a.side)?a.side:0}
+ }
+ begin()
+ prevStation=world.stop;nextSave=world.elapsed+3
+ if(s){
+ const v=s.view
+ yaw=v.yaw;tilt=v.tilt;dist=v.dist;eyes=!p.land&&!!v.eyes;outside=!p.land&&!!v.outside;cinema=p.land?0:v.cinema
+ note(s.time?'已续上次旅行 · '+stopName(world.stop):'已接续 V6，旧背包物品可到 01 号箱查看')
+ }
+ save()
 }
-function begin(){music5();active=true;prev=performance.now();showSector(world.stop%6);$('modal').hidden=$('title').hidden=true;$('hud').hidden=false;$('invite').hidden=!host;keys={};eyes=true;outside=false;yaw=pi/2;tilt=eyes?.19:.48;visual=world.d;note('Q 上下车　·　B 仓库　·　L 升级整车　·　车头 F 发车')}
+function begin(){status7();music5();active=true;prev=performance.now();showSector(city8(world));let player8=players[me];if(player8.land&&!passable(player8.x,player8.z)){player8.x=0;player8.z=4};$('modal').hidden=$('title').hidden=true;$('hud').hidden=false;$('invite').hidden=!host;keys={};eyes=true;outside=false;yaw=-pi/2;tilt=eyes?.19:.48;visual=world.d;$('note').hidden=true;if(device9!=='pc')measure9()}
 function note(s){$('note').textContent=s;$('note').hidden=false;clearTimeout(alarm);alarm=setTimeout(()=>$('note').hidden=true,3100)}
-function modal(s){$('card').scrollTop=0;keys={};$('card').innerHTML=s;$('modal').hidden=false}
-function closeBox(){chart5=false;work=null;if(!$('modal').hidden&&$('roomCode')&&!roomCode&&!active&&!dc)cancelNet();inspect=null;if(pending){pending.close();pending=null}$('modal').hidden=true}
+function modal(s){stopM();$('card').scrollTop=0;keys={};$('card').innerHTML=s;$('modal').hidden=false}
+function closeBox(){stopM();choosing8=false;chart5=false;work=null;if(!$('modal').hidden&&$('roomCode')&&!roomCode&&!active&&!dc)cancelNet();inspect=null;if(pending){pending.close();pending=null}$('modal').hidden=true}
 
-function leave(){modal('<h2>结束本次旅行？</h2><p>'+(host?'自动保存列车，好友将断开连接。':'车主仍可继续旅行。')+'</p><button onclick="closeBox()">取消</button> <button class=red onclick="save();location.reload()">退出</button>')}
+function leave(){showSave7(true)}
 function held(id){return world.goods.find(o=>o.by===id)}
 function near(p,chairs=false){return world.goods.filter(o=>(!chairs||isChair(o))&&!o.by&&o.land===p.land&&Math.hypot(o.x-p.x,o.z-p.z)<2.1).sort((a,b)=>Math.hypot(a.x-p.x,a.z-p.z)-Math.hypot(b.x-p.x,b.z-p.z))[0]}
 const clamp=(a,l,h)=>Math.min(h,Math.max(l,a))
 function msg(id,s){if(id===me||id==='local')note(s);else send(links[id],{note:s})}
 function act(id,k){
  if(world.dead)return
- if(k==='q'||k==='f')world.armed=true
+ if(k==='q')world.armed=true
  let p=players[id],o=held(id),w=world
  if(k==='z'||k==='stand')return seatAction(id,k)
- if(p.seat&&k!=='t')return msg(id,'先按 Z 起身')
+ if(p.seat&&k!=='t')return msg(id,'请先点起身')
  if(k==='t'){p.wave=3;return}
  if(k==='q'){
  if(w.d>0||w.speed||w.throttle)return msg(id,'请等列车靠站')
  if(p.land&&(p.z>=6.3||p.x>11||p.x< -11-7*trainLength()))return msg(id,'靠近雷达上的橙色站台再上车')
  p.design=false;if(p.land)deposit(p,id)
  p.land=!p.land;p.x=-7*clamp(Math.round(-p.x/7),0,1+trainLength());p.z=p.land?4.45:.58;p.r=p.land?0:pi
- if(id===me){if(eyes||outside){yaw=pi;tilt=.19}eyes=false;outside=false;velX=velZ=jump=vy=0;if(p.land){$('note').hidden=true}}
+ if(id===me){if(eyes||outside){yaw=pi;tilt=.19}eyes=false;outside=false;velX=velZ=jump=vy=0;if(p.land){$('note').hidden=true;yaw=pi;tilt=.45}else{yaw=-pi/2;eyes=true;tilt=.19}}
  if(id!==me)send(links[id],{warp:p})
  }
  if(k==='e'){
- if(!p.land)return msg(id,'家具仅可在 U 创造模式中选中后按 X 收回')
+ if(!p.land)return msg(id,'家具仅可在 U 创造模式中选中后按 收回')
  let bx=nearestBox(p)
  if(bx>=0)return search(id,bx)
- return msg(id,'靠近亮标箱按 E 搜索，按 B 查看背包')
+ return msg(id,'靠近亮标箱点搜箱，点背包查看')
  }
  if(k==='f'||k==='g'){
  if(p.land||p.x<2.45)return msg(id,'去车头的红色操纵杆旁驾驶')
  if(Object.values(players).some(v=>v.land))return msg(id,'还有朋友在站台上')
- if(k==='f')w.throttle=w.throttle?0:1
+ if(k==='f'&&!w.d&&!w.throttle&&!w.speed&&w.next8<0){if(id===me)routes8(true);else {msg(id,'请推荐路线，等待车主确认');send(links[id],{askRoute8:true});note('好友请求发车 · 点选路')}return}
+ if(k==='f') {w.armed=true;w.throttle=w.throttle?0:1}
  else if(w.throttle)w.throttle=w.throttle===1?2:1
  }
  save()
@@ -1790,7 +2220,7 @@ function launchPeer(owner,code=newCode()){
  }
  }
  netText('正在连接房间服务…')
- try{p=peerNode=new Peer('lasttrain06-'+(owner?code:'p-'+newCode()),{secure:true,debug:0})}
+ try{p=peerNode=new Peer('lasttrain08-'+(owner?code:'p-'+newCode()),{secure:true,debug:0})}
  catch{netText('无法初始化，请使用支持 WebRTC 的浏览器。');if($('joinNow'))$('joinNow').disabled=false;return}
  roomTimeout=setTimeout(()=>failed('连接超时，请检查网络或改用手动直连。'),22000)
  p.on('error',err=>{
@@ -1799,7 +2229,7 @@ function launchPeer(owner,code=newCode()){
  })
  p.on('disconnected',()=>{if(p===peerNode&&!dc&&!Object.keys(links).length)failed('房间服务已断开，请重新创建或加入。')})
  p.on('connection',conn=>{
- if(!owner||peerNode!==p||!roomCode||Object.keys(links).length||connecting||conn.metadata?.v!==6){
+ if(!owner||peerNode!==p||!roomCode||Object.keys(links).length||connecting||conn.metadata?.v!==8){
  conn.on('open',()=>{conn.send('{"full":true}');setTimeout(()=>conn.close(),500)});return
  }
  attach(conn)
@@ -1834,7 +2264,7 @@ function launchPeer(owner,code=newCode()){
  clearTimeout(roomTimeout);roomCode=code
  if($('roomCode'))$('roomCode').value=code
  netText('等待好友加入 · 可以关闭面板继续玩')
- }else attach(p.connect('lasttrain06-'+code,{reliable:true,serialization:'raw',metadata:{v:6}}))
+ }else attach(p.connect('lasttrain08-'+code,{reliable:true,serialization:'raw',metadata:{v:8}}))
  })
 }
 function wire(ch,pc,owner,online=false){
@@ -1856,19 +2286,21 @@ function wire(ch,pc,owner,online=false){
  if(m.pos&&Math.hypot(p.x-m.pos.x,p.z-m.pos.z)>.001)world.armed=true
  updatePose(p,m.pos)
  if(typeof m.design==='boolean')p.design=m.design&&!p.land&&!p.seat
+ if(m.branch8!==undefined)vote8(id,m.branch8,m.at8)
  if(m.cmd)manage(id,m.cmd)
  if(['e','q','r','f','g','t','z','stand'].includes(m.key))act(id,m.key)
  }else if(m.id){me=m.id;players=m.players;world=m.world;host=false;begin()}
  else if(m.reset){players=m.players;world=m.world;reset5()}
+ else if(!config9&&m.askRoute8&&$('modal').hidden&&!editing)routes8()
  else if(m.loot)openLoot(m.loot)
  else if(m.note)note(m.note)
- else if(m.warp){if(eyes||outside){yaw=pi;tilt=.39}eyes=false;outside=false;Object.assign(players[me],m.warp);velX=velZ=jump=vy=0}
+ else if(m.warp){if(eyes||outside){yaw=pi;tilt=.39}eyes=false;outside=false;Object.assign(players[me],m.warp);eyes=!m.warp.land;yaw=eyes?-pi/2:pi;tilt=eyes?.19:.45;velX=velZ=jump=vy=0}
  else if(m.world){let old=players[me];players=m.players;Object.assign(players[me],pose(old));world=m.world;if(m.build)handleEdit(m.build)}
  }
  ch.onclose=()=>{
  if(owner&&players[id]){
  let o=held(id),p=players[id];if(o)Object.assign(o,{by:null,land:p.land,x:p.x,z:p.z})
- world.boxes[0].slots.push(...p.bag);delete players[id];delete links[id];save();note('一位乘客离开了')
+ deposit(p,id);delete players[id];delete links[id];save();note('一位乘客离开了')
  }else if(!owner&&dc===ch){if(editing)exitBuild();work=null;inspect=null;modal('<h2>与车主的连接已断开</h2><button onclick="location.reload()">返回首页</button>')}
  pc.close()
  }
@@ -1900,8 +2332,9 @@ async function connect(owner){
  }
 }
 function copyOut(){$('out').select();$('status').textContent=document.execCommand('copy')?'复制成功，发给好友吧':'按 ⌘ C 或 Ctrl C 复制'}
-onkeydown=e=>{
+function gameKey9(e){
  if(!active||e.metaKey||e.ctrlKey||world.dead)return
+ if(choosing8&&e.key.toLowerCase()==='y'){if(!e.repeat)closeBox();return}
  if(chart5&&e.key.toLowerCase()==='m'){if(!e.repeat)closeBox();return}
  if(editing){
  e.preventDefault();if(e.repeat)return
@@ -1926,6 +2359,7 @@ onkeydown=e=>{
  return
  }
  let k=e.key.toLowerCase();if(k===' ')e.preventDefault();if(e.repeat)return;keys[k]=true
+ if(k==='y')return routes8()
  if(k==='m')return map5()
  if(k==='n')return toggle5(cinema===1?2:cinema===2?0:1)
  if(k==='j')return toggle5(3)
@@ -1936,17 +2370,17 @@ onkeydown=e=>{
  return
  }
  if(k==='l')return upgrades6();if(k==='k')return workshop();if(k==='u')return enterBuild();if(k==='b')return bag()
- if(k==='h'&&!players[me].land){eyes=!eyes;outside=false;tilt=eyes?.19:.48;note(eyes?'车内视角　·　H 返回':'跟随视角');return}
+ if(k==='h'&&!players[me].land){eyes=!eyes;outside=false;tilt=eyes?.19:.48;note(eyes?'车内视角　·　点视角返回':'跟随视角');return}
  if(k==='v'&&!players[me].land){eyes=false;outside=!outside;tilt=outside?.26:.48;yaw=outside?.73:2.78;return}
  if(k==='c'){yaw=2.78;tilt=.48;dist=8;eyes=false;outside=false;return}
  if(k===' '){e.preventDefault();if(jump===0)vy=players[me].land?5.45:3.05}
  if(['q','e','f','r','t','g'].includes(k)){if(host)act(me,k);else send(dc,{pos:pose(players[me]),key:k})}
- if(k==='escape')guide()
+ if(k==='escape')menuM()
 }
 onkeyup=e=>delete keys[e.key.toLowerCase()];onblur=()=>{keys={};drag=false}
 const view=ren.domElement
 view.oncontextmenu=e=>{if(editing)e.preventDefault()};view.onpointerdown=e=>{if(editing)return hitEdit(e);drag=true};onpointerup=()=>drag=false
-function turn(x,y){if(!active||!$('modal').hidden)return;yaw+=x*.005*revX;tilt=clamp(tilt-y*.004*revY,eyes?-.56:.14,1.16)}
+function turn(x,y){if(config9||!active||!$('modal').hidden)return;yaw+=x*.005*revX;tilt=clamp(tilt-y*.004*revY,eyes?-.56:.14,1.16)}
 view.onpointermove=e=>{if(editing)return aimAt(e);if(drag)turn(e.movementX,e.movementY)}
 view.addEventListener('wheel',e=>{e.preventDefault();if(editing)return;if(e.shiftKey||e.ctrlKey)dist=clamp(dist+(e.deltaY||e.deltaX)*.025,4,16);else turn(e.deltaX,e.deltaY)},{passive:false})
 let visual=0,travel=0,prevStation=0
@@ -1962,7 +2396,8 @@ function mapHUD(p){
  c.fillRect(-3,2,6,65)
  c.fillStyle='#282f2c';for(let [x,u,z,v] of barriers)c.fillRect(x,z,u-x,v-z)
  c.fillStyle='#fc884c';c.fillRect(-10-7*trainLength(),-1,20+7*trainLength(),4)
- plans[w.stop%6].forEach(([x,z],i)=>{c.fillStyle=w.boxes[i].slots.length?i>=9?'#ffb95b':'#fff1bc':'#534c41';c.fillRect(x-1,z-1,2,2)})
+ for(let i of indoor8){let [x,z]=plans[city8(w)][i];c.fillStyle="#589e94";c.fillRect(x-5,z-3.8,10,7.6);c.fillStyle="#b4eed6";c.fillRect(x-1,z-4,2,1)}
+ plans[city8(w)].forEach(([x,z],i)=>{c.fillStyle=w.boxes[i].slots.length?i>=9?'#ffb95b':'#fff1bc':'#534c41';c.fillRect(x-1,z-1,2,2)})
  for(let [id,a] of Object.entries(players)){
  c.save();c.translate(a.x,a.z)
  if(id===me){c.rotate(-yaw);c.fillStyle='#bfffdd66';c.beginPath();c.moveTo(0,0);c.lineTo(-5,-9);c.lineTo(5,-9);c.fill()}
@@ -1970,7 +2405,7 @@ function mapHUD(p){
  }
  c.restore()
  c.font='600 13px sans-serif';c.textAlign='center'
- let a=area6[w.stop%6];for(let h=0;h<2;h++){c.fillStyle=(h?p.x>41:p.x< -41)?'#ffba6a':'#fcf0da';c.fillText(a[h],h?221:49,18)}
+ let a=area6[city8(w)];for(let h=0;h<2;h++){c.fillStyle=(h?p.x>41:p.x< -41)?'#ffba6a':'#fcf0da';c.fillText(a[h],h?221:49,18)}
  c.fillStyle='#eec081';c.fillText(w.boxes.filter(o=>o.slots.length).length+' / 23 箱',135,18)
 }
 function promptFor(id){
@@ -1985,13 +2420,13 @@ function promptFor(id){
  }
  if(p.x>2.45)return F+(world.throttle?' 刹车':' 发车')
  if(outside)return 'V 回到车内'
- return eyes?(world.d||world.speed?'H 跟随视角　·　V 外景':'Q 下车　·　H 跟随视角　·　V 外景'):world.d||world.speed?'到驾驶室按 F 启停':Q+' 下车搜索　·　车头 F 发车'
+ return eyes?(world.d||world.speed?'H 跟随视角　·　V 外景':'Q 下车　·　H 跟随视角　·　V 外景'):world.d||world.speed?'到驾驶室点发车 启停':Q+' 下车搜索　·　车头 F 发车'
 }
 function hud2(p){
  let j=world.stop
  $('lvl6').textContent='列车升级 L · '+(trainLength()+1)+'/5'
  $('store6').textContent='仓库 ∞ · '+sum6()
- $('route').textContent=stopName(j)+' → '+towns5[(j+1)%6]
+ $('route').textContent=stopName(j)+' → '+(world.next8<0?'选路':towns5[world.next8])
  $('bar').style.width=world.d/4.5+'%'
  $('info').textContent=(world.speed||world.throttle?Math.round(world.speed*3.6)+' km/h · '+(world.throttle?'G 调速':'制动') :world.d?'途中停车':'已靠站')+'　 /　'+Object.keys(players).length+' 人'
  $('goal').textContent=(world.score>=3?'★ 委托达成':'行李 '+world.score+'/3')+'　'+(p.land?'背包 '+p.bag.length+'/'+capacity():'物资点 '+world.credit)
@@ -2058,7 +2493,7 @@ function traction(w,dt){
  w.speed=Math.max(0,w.speed+clamp(target-w.speed,-brake*dt,accel*dt))
  w.d+=w.speed*dt
  if(w.d>=leg5-.02){
- w.speed=w.d=w.throttle=w.shipped=0;w.stop++;stock(w);showSector(w.stop%6);save()
+ w.speed=w.d=w.throttle=w.shipped=0;arrive8(w);stock(w);showSector(city8(w));save()
  }
 }
 function paintTrain4(){
@@ -2220,28 +2655,30 @@ const tones5=[
  [0xffbca1,0x746797,0xc98680,0x655784,0xffbd87],
  [0xffded0,0x537ea4,0xc2c8dd,0x638da4,0xffdfc7],
  [0xea907c,0x272a54,0x725870,0x403f61,0xf99670]]
-const uniforms5={low:{value:new T.Color()},high:{value:new T.Color()},tide:{value:0}}
+const uniforms5={low:{value:new T.Color()},high:{value:new T.Color()},tide:{value:0},day8:{value:1},phase8:{value:2.7},over8:{value:0}}
 dome.material=new T.ShaderMaterial({uniforms:uniforms5,side:T.BackSide,depthWrite:false,vertexShader:'varying vec3 ray;void main(){ray=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:`
-varying vec3 ray;uniform vec3 low,high;uniform float tide;
+varying vec3 ray;uniform vec3 low,high;uniform float tide,day8,phase8,over8;
 float rand2(vec2 p){return fract(sin(dot(p,vec2(43.3,51.6)))*4563.37);}
 float grain(vec2 p){vec2 u=fract(p);u=u*u*(3.-2.*u);vec2 i=floor(p);return mix(mix(rand2(i),rand2(i+vec2(1,0)),u.x),mix(rand2(i+vec2(0,1)),rand2(i+vec2(1,1)),u.x),u.y);}
 void main(){
- vec3 u=normalize(ray); float dt=length(u-normalize(vec3(.12,.162,-1.)));
+ vec3 u=normalize(ray); vec3 solar=normalize(vec3(.16*cos(phase8),sin(phase8)*.66,-1.));float dt=length(u-solar);float moon=length(u-normalize(vec3(-.21,-sin(phase8)*.54,-1.)));
  vec3 col=mix(low,high,smoothstep(-.02,.55,u.y));
  vec2 p=u.xz/(.12+max(.0,u.y))*vec2(1.75,4.6)+vec2(tide*.009,0.);
  float c=grain(p)*.58+grain(2.2*p)*.28+grain(4.7*p)*.14;
- col=mix(col,mix(vec3(1.,.77,.59),low,.4),smoothstep(.56,.73,c)*.66*smoothstep(.04,.19,u.y));
- col+=vec3(1.,.58,.25)*exp(-dt*7.)+vec3(2.,1.45,.9)*(1.-smoothstep(.045,.048,dt));
+ col=mix(col,mix(vec3(1.,.77,.59)*(.09+.91*day8),low,.52),smoothstep(.56,.73,c)*.66*smoothstep(.04,.19,u.y));
+ col+=(vec3(1.,.58,.25)*exp(-dt*7.)+vec3(2.,1.45,.9)*(1.-smoothstep(.045,.048,dt)))*day8*(1.-over8);
+ vec2 stars=u.xy*210.;float tw=step(.994,rand2(floor(stars)))*(1.-smoothstep(.08,.28,length(fract(stars)-.5)))*smoothstep(.05,.3,u.y);
+ col+=vec3(.64,.82,1.)*(tw+.29*exp(-moon*11.)+1.-smoothstep(.033,.036,moon))*(1.-day8)*(1.-over8);
  gl_FragColor=vec4(col,1.);
  #include <colorspace_fragment>
 }`})
-const sea5=new T.Mesh(new T.PlaneGeometry(350,164),new T.ShaderMaterial({uniforms:{base:{value:new T.Color()},moment:{value:0},offset:{value:0}},vertexShader:'varying vec2 pos;void main(){pos=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:`
- varying vec2 pos;uniform vec3 base;uniform float moment,offset;
+const sea5=new T.Mesh(new T.PlaneGeometry(350,164),new T.ShaderMaterial({uniforms:{base:{value:new T.Color()},moment:{value:0},offset:{value:0},light8:{value:1}},vertexShader:'varying vec2 pos;void main(){pos=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:`
+ varying vec2 pos;uniform vec3 base;uniform float moment,offset,light8;
  void main(){
  vec2 a=pos+vec2(offset,0.);float w=sin(a.y*4.+sin(a.x*.86+moment*.5)+moment)*.38+sin(a.y*11.+sin(a.x*.31+moment)*4.)*.19;
  float glitter=exp(-abs(pos.x-(pos.y+91.)*.12)*.18);
  vec3 color=base*(.85+w*.18)+vec3(1.,.78,.5)*glitter*(.19+smoothstep(.29,.52,w)*1.38)+vec3(.075)*smoothstep(.43,.55,w);
- gl_FragColor=vec4(color,1.);
+ gl_FragColor=vec4(color*light8,1.);
  #include <colorspace_fragment>
  }`}))
 sea5.position.set(0,.064,-91);sea5.rotation.x=-pi/2;scene.add(sea5)
@@ -2309,7 +2746,7 @@ const gull5=Array.from({length:7},(_,i)=>{
 let waterColor5=new T.Color()
 function scenery5(){
  let absolute=active?world.stop*leg5+visual:travel+450
- let t=absolute/leg5,a=Math.floor(t)%6,c=(a+1)%6,f=t%1
+ let t=absolute/leg5,a=active?city8(world):Math.floor(t)%6,c=active&&world.next8>=0?world.next8:(a+1)%6,f=t%1
  f=f*f*(3-2*f)
  let mix=(out,k)=>out.set(tones5[a][k]).lerp(waterColor5.set(tones5[c][k]),f)
  mix(uniforms5.low.value,0);mix(uniforms5.high.value,1);mix(scene.fog.color,2);mix(sea5.material.uniforms.base.value,3);mix(sun.color,4)
@@ -2318,7 +2755,7 @@ function scenery5(){
  let center=Math.round(absolute/150)
  for(let v of tiles5.values())v.visible=false
  for(let i=center-1;i<=center+1;i++){
- let key=(i%18+18)%18
+ let trip=Math.floor(i/3),n=active?city8(world,trip):((trip%6+6)%6);let key=(n>=0?n:a)*3+((i%3+3)%3)
  if(!tiles5.has(key))tiles5.set(key,tile5(key))
  let v=tiles5.get(key);v.visible=true;v.position.x=i*150-absolute
  }
@@ -2328,13 +2765,114 @@ function scenery5(){
  })
 }
 
+const skyLight8=scene.children.find(o=>o.isHemisphereLight)
+const glass8=$('glass8'),pen8=glass8.getContext('2d')
+glass8.width=1200;glass8.height=760
+let wet8=0,cloud8=0,mist8=0,flakes8=0,lastWeather8=-1
+const drops8=Array.from({length:1450},(_,j)=>[rand(j+1002),rand(j*4+15),rand(j*2+4321)])
+const rainPoints8=new Float32Array(1450*6)
+let rainGeo8=new T.BufferGeometry()
+rainGeo8.setAttribute('position',new T.BufferAttribute(rainPoints8,3))
+const rain8=new T.LineSegments(rainGeo8,new T.LineBasicMaterial({color:0xd0eafe,transparent:true,opacity:.47,depthWrite:false}))
+const snow8=new T.Points(rainGeo8,new T.PointsMaterial({color:0xf2fcff,size:.08,transparent:true,opacity:.8,depthWrite:false}))
+rain8.frustumCulled=snow8.frustumCulled=false;scene.add(rain8,snow8)
+const head8=new T.PointLight(0xffdea6,3,8)
+scene.add(head8)
+let lastTick8=0
+function sky8(){
+ const unit=active?world.elapsed:0,h=(16.4+unit/25)%24,phase=(h-6)*pi/12
+ const altitude=Math.sin(phase),day=T.MathUtils.smoothstep(altitude,-.25,.27),gold=1-T.MathUtils.smoothstep(Math.abs(altitude),.01,.44)
+ const weather=active?pattern8(sector,unit):0
+ let delta=clamp(time-lastTick8,0,.1);lastTick8=time
+ let speed=lastWeather8<0?1:1-Math.exp(-delta*1.08)
+ if(active)lastWeather8=weather
+ wet8+=(([0,.48,0,1,0][weather])-wet8)*speed
+ cloud8+=(([0,.52,.42,.82,.56][weather])-cloud8)*speed
+ mist8+=(([0,.15,1,.3,.36][weather])-mist8)*speed
+ flakes8+=((weather===4?1:0)-flakes8)*speed
+ let dark8=1-day,aux=waterColor5
+ let u=uniforms5
+ u.day8.value=day;u.over8.value=cloud8;u.phase8.value=phase
+ u.high.value.lerp(aux.set(0x6798c1),day*.38).lerp(aux.set(0x091732),dark8).lerp(aux.set(0x677682).multiplyScalar(.15+.85*day),cloud8)
+ u.low.value.lerp(aux.set(0xff9160),gold).lerp(aux.set(0x283759),dark8).lerp(aux.set(0xa6b3bb).multiplyScalar(.19+.81*day),cloud8)
+ scene.fog.color.lerp(u.low.value,.66).lerp(aux.set(0x1b2b48),dark8*.75)
+ scene.fog.density=.0107+mist8*.036+.004*dark8
+ sun.position.set(28*Math.cos(phase),Math.max(4,altitude*39),-15)
+ sun.color.lerp(aux.set(0xff9960),gold).lerp(aux.set(0xb5caff),dark8)
+ sun.intensity=(.26+2.15*day)*(1-cloud8*.62)
+ skyLight8.intensity=.56+1.12*day
+ skyLight8.color.set(0xeef3ff).lerp(aux.set(0x7698cf),dark8)
+ skyLight8.groundColor.set(0xf2c7a3).lerp(aux.set(0x566687),dark8)
+ sea5.material.uniforms.base.value.multiplyScalar(.18+.82*day)
+ sea5.material.uniforms.light8.value=(.12+day*.9)*(1-cloud8*.8)
+ head8.intensity=active&&players[me].land?dark8*10+cloud8*4:0
+ if(active){
+ let p=players[me];head8.position.set(p.x,4.3,p.z)
+ let minutes=Math.floor(h*60+.000001),place=p.land?roomsAt8(sector,p.x,p.z):null
+ $('climate8').textContent='第 '+(Math.floor((16.4+unit/25)/24)+1)+' 天　'+String(Math.floor(minutes/60)).padStart(2,'0')+':'+String(minutes%60).padStart(2,'0')+'　'+climate8[weather]+(place?' · '+shops8[kind8(sector,place)]:'')
+ }
+ rain8.visible=snow8.visible=false;glass8.hidden=true
+ if(!active||editing||Math.max(wet8,flakes8)<.02)return
+ const snow=flakes8>wet8,power=snow?flakes8:wet8,count=Math.ceil(drops8.length*power)
+ rain8.visible=!snow;snow8.visible=snow
+ let pos=0,cx=cam.position.x,cz=cam.position.z,cy=cam.position.y
+ for(let j=0;j<count;j++){
+ let [a,b,c]=drops8[j],x=cx+((a*48+time*.96)%48)-24,z=cz+48*b-24
+ let y=cy+15-((c*23+time*(snow?2.2:16))%23)
+ if(snow)x+=Math.sin(time*1.3+j)*.64
+ if(y<5.75&&x>-11-7*trainLength()&&x<11&&Math.abs(z)<2.5)continue
+ if(town.visible&&y<6.35&&z>6&&roomsAt8(sector,x-town.position.x,z,.38))continue
+ rainPoints8[pos++]=x;rainPoints8[pos++]=y;rainPoints8[pos++]=z
+ if(!snow){rainPoints8[pos++]=x+.053+world.speed*.018;rainPoints8[pos++]=y+.5;rainPoints8[pos++]=z}
+ }
+ rainGeo8.setDrawRange(0,pos/3);rainGeo8.attributes.position.needsUpdate=true
+ if(snow||!cinema||cinema===3)return
+ glass8.hidden=false;pen8.clearRect(0,0,1200,760);pen8.strokeStyle='#dbf8ff77'
+ for(let i=0;i<110*wet8;i++){
+ let [a,b,c]=drops8[i],q=(b+time*(.024+.06*c))%1
+ let x=(a*1100+33*Math.sin(q*6+i)+1500-world.speed*q*6)%1200,y=q*750
+ pen8.lineWidth=1.6+c*2;pen8.lineCap='round';pen8.beginPath();pen8.moveTo(x,y);pen8.lineTo(x+1,y-2-c*c*17);pen8.stroke()
+ }
+}
+const switch8=group(scene)
+const forks8=[0,1,2].map(line=>{
+ let g=group(switch8)
+ for(let side=0;side<3;side++){
+ if(side===line)continue
+ for(let j=0;j<=112;j++){
+ let q=j*pi/112,offset=(side-line)*5.1,d=offset*Math.sin(q)**2,angle=Math.atan(offset*pi/112*Math.sin(2*q))
+ if(Math.abs(d)>.25){
+ b(g,0x776e61,j,-.19,d,1.15,.46,4.23).rotation.y=-angle
+ b(g,0x64483b,j,.103,d,.32,.18,3.7).rotation.y=-angle
+ }
+ for(let k of [-1,1])b(g,steel,j,.239,d+1.18*k,1.19,.2,.16).rotation.y=-angle
+ }
+ }
+ for(let k of [0,1,2]){
+ let z=(k-line)*5.1+2.15
+ b(g,iron,52,1.39,z,.12,2.8,.12)
+ b(g,dark,52,2.61,z,.38,.94,.53)
+ b(g,k===line?0x58f6a4:0xe45c38,51.8,2.64,z,.17,.38,.38,ball)
+ }
+ batch(g);return g
+})
+function switchView8(){
+ switch8.visible=active&&visual<248
+ if(!switch8.visible)return
+ switch8.position.x=78-visual
+ let line=choices8(world).indexOf(world.next8)
+ forks8.forEach((g,i)=>g.visible=(line<0?1:line)===i)
+}
+
 function frame(now){
  requestAnimationFrame(frame)
+ if(active&&(config9||!$('device').hidden)&&host&&Object.keys(players).length===1)prev=now
+ if(active&&document.hidden&&host&&Object.keys(players).length===1){prev=now;return}
  let elapsed5=Math.max(0,(now-prev)/1000),dt=Math.min(.08,elapsed5);prev=now;time+=dt
  if(!active){
  travel=time*3;cam.position.set(17,7.65,22);cam.lookAt(-4.6,2.95,0);town.visible=false
  }else{
- let p=players[me],u=+!!keys.d-+!!keys.a,v=+!!keys.s-+!!keys.w,f=(keys.shift?7:4)*dt/Math.max(1,Math.hypot(u,v))
+ let p=players[me],u=+!!keys.d-+!!keys.a+mx,v=+!!keys.s-+!!keys.w+mz,f=(keys.shift||sprintM?7:4)*dt/Math.max(1,Math.hypot(u,v))
  let dx=(u*Math.cos(yaw)+v*Math.sin(yaw))*f,dz=(v*Math.cos(yaw)-u*Math.sin(yaw))*f
  if(u||v)p.r=Math.atan2(dx,dz);if(eyes)p.r=yaw+pi
  let ramp=1-Math.exp(-dt*(u||v?14:22))
@@ -2349,7 +2887,7 @@ function frame(now){
  }
  netStep(now)
  if(world.dead)death5()
- if(prevStation!==world.stop){prevStation=world.stop;visual=0;note('已靠站　·　'+stopName(world.stop)+' · '+traits5[world.stop%6])}
+ if(prevStation!==world.stop){prevStation=world.stop;visual=0;note('已靠站　·　'+stopName(world.stop)+' · '+traits5[city8(world)])}
  visual=host?world.d:visual+(world.d-visual)*Math.min(1,dt*14);travel=visual
  town.visible=true;town.position.x=visual<225?-visual:leg5-visual
  if(!eyes)tilt=Math.max(.14,tilt);let ext=outside&&!p.land,radius=ext?Math.max(dist+12+trainLength()*5,(13+trainLength()*3.7)/(Math.tan(cam.fov*pi/360)*cam.aspect)*1.13):dist,x0=ext?-3.5*trainLength():p.x,z0=ext?0:p.z
@@ -2383,9 +2921,9 @@ function frame(now){
  else g.position.set(o.x-(o.land?visual:0),1.71,o.z)
  g.rotation.y=o.rot
  }
- warmLights();if(!world.dead){hud2(p);hud5()}
+ warmLights();if(!world.dead){hud2(p);hud5();hudM(p)}
  }
- cutaway();paintTrain4();dome.position.copy(cam.position);scenery5();horde5()
+ cutaway();paintTrain4();dome.position.copy(cam.position);scenery5();sky8();switchView8();horde5()
  let d=travel%150;scenery.position.x=-d;far.position.x=150-d;behind5.position.x=-150-d
  for(let g of wheels)g.rotation.z=-travel/.55
  puff.forEach((m,i)=>{let t=(time*.28+i/12)%1;m.position.set(9.4-t*(active&&!world.speed?1.7:9),5.18+t*5.7,.32*Math.sin(8*t));m.position.z+=.4*Math.sin(i*39);m.position.y+=.22*Math.sin(37*i);m.scale.setScalar(.16+Math.sin(pi*t)*(1.24+.37*Math.cos(i*17)))})
@@ -2398,10 +2936,361 @@ function netStep(now){
  if(host){for(let c of Object.values(links))send(c,{players,world})}
  else send(dc,{run:world.run,pos:pose(players[me])})
 }
+
+function background7(){
+ const solo=active&&host&&Object.keys(players).length===1
+ if(document.hidden){keys={};drag=false;if(active&&host)save();paused7=solo}
+ if(paused7||solo)prev=performance.now()
+ if(!document.hidden)paused7=false
+}
+document.addEventListener('visibilitychange',background7)
+let stickID=null,mx=0,mz=0,sprintM=false,lookM=new Map(),buildID=null
+function stopM(){
+ stickID=buildID=null;mx=mz=0;sprintM=false;lookM.clear()
+ $('knob').style.transform='none';$('stick').classList.remove('fast')
+}
+function deviceM(pad){
+ device9=pad==='pc'?'pc':pad?'pad':'phone'
+ document.body.classList.toggle('pc',device9==='pc')
+ pad=device9==='pad';keys={};$('touchTip').dataset.text=''
+ for(let id of ids9){$(id).style.transform='';$(id).style.opacity=''}
+ stopM();document.body.classList.toggle('pad',pad)
+ $('swap').textContent=(device9==='pc'?'键盘':pad?'iPad':'手机')+' ⇄'
+ $('device').hidden=true
+ onresize();if(active&&device9!=='pc')measure9()
+}
+function pressM(key){
+ if(config9||!active||editing||world.dead||!$('modal').hidden)return
+ gameKey9({key,preventDefault(){}});delete keys[key]
+}
+function mainM(){
+ let p=players[me],w=world
+ if(p.seat)return ['起身','z']
+ if(p.land){
+ if(nearestBox(p)>=0)return ['搜箱','e']
+ if(p.z<6.3&&p.x<=11&&p.x>=-11-7*trainLength())return ['上车','q']
+ return ['找车','return']
+ }
+ if(p.x>=2.45)return [w.throttle?'刹车':'发车','f']
+ if(near(p,true))return ['坐下','z']
+ return w.d||w.speed||w.throttle?['外景','v']:['下车','q']
+}
+function useM(){
+ let [,key]=mainM()
+ if(key==='return'){let p=players[me];yaw=Math.atan2(p.x,p.z-4);tilt=.36;dist=8;return note('已朝向站台 · 走到橙色列车旁上车')}
+ pressM(key)
+}
+function auxM(){
+ let p=players[me]
+ if(p.land)return map5()
+ if(p.x>=2.45&&world.throttle)return pressM('g')
+ if(!world.d&&!world.speed&&!world.throttle)return pressM('q')
+ pressM('h')
+}
+function labelM(id,s){if($(id).textContent!==s)$(id).textContent=s}
+function hudM(p){
+ if(config9)return
+ if(device9==='pc'){labelM('bagM',p.land?'背包':'仓库');return pcHud9(p)}
+
+ let w=world,run=w.speed||w.d||w.throttle
+ labelM('use',mainM()[0])
+ labelM('aux',p.land?'地图':p.x>=2.45&&w.throttle?'调速':run?'视角':'下车')
+ $('aux').style.visibility=!p.land&&mainM()[0]==='下车'||p.seat?'hidden':'visible'
+ labelM('bagM',p.land?'背包':'仓库')
+ labelM('touchTip',p.land?(nearestBox(p)>=0?'靠近物资箱 · 点搜箱':p.z<6.3?'上车自动入库':'距站台 '+Math.ceil(Math.hypot(Math.max(0,p.x-11,-11-7*trainLength()),Math.max(0,p.z-6.3)))+' m　·　背包 '+p.bag.length+'/'+capacity()):p.seat?'点起身或推动摇杆':p.x>=2.45?(w.throttle?'驾驶中 · 点调速切换档位':'驾驶室 · 全员上车后发车'):run?'车速 '+Math.round(w.speed*3.6)+' km/h　·　到车头驾驶':!w.armed?'左手移动 · 右手滑动转向':'前往车头发车')
+}
+function menuM(){
+ let p=players[me],w=world
+ let buttons=[['自定义键位','keys'],['列车升级','l'],['工坊','k'],['创造模式','u'],['路线图','m'],['左窗','left'],['右窗','right'],['车尾','j'],['列车外景','v'],['视角归位','c'],['打招呼','t'],['手册','help'],['存档','save'],['音量 '+$('vol5').textContent,'vol'],['切换设备','device'],['退出','exit']]
+ if(host)buttons.splice(9,0,['邀请好友','room'])
+ modal('<div class="row between"><h2>行车菜单　<small>Lv.'+(1+trainLength())+' · '+Object.keys(players).length+' 人</small></h2><button onclick="closeBox()">返回</button></div><div class="touchMenu">'+buttons.map(([label,key])=>'<button data-m="'+key+'">'+label+'</button>').join('')+'</div><small>行李 '+w.score+'/3　·　物资点 '+w.credit+'　·　'+(host?$('autosave7').textContent:'由车主存档')+'</small>')
+ $('card').querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{
+ let k=b.dataset.m;closeBox()
+ if(k==='keys')return customize9()
+ if(k==='device'){$('device').hidden=false;return}
+ if(k==='left'||k==='right')return toggle5(k==='left'?1:2)
+ if(k==='room')return room(true)
+ if(k==='help')return guide()
+ if(k==='save')return showSave7()
+ if(k==='exit')return leave()
+ if(k==='vol'){music5(true);return menuM()}
+ if(p.land&&['v','j','u','k'].includes(k))return note('请先上车')
+ pressM(k)
+ })
+}
+function stickM(e){
+ if(e.pointerId!==stickID)return
+ let r=$('stick').getBoundingClientRect(),x=e.clientX-r.left-r.width/2,z=e.clientY-r.top-r.height/2,d=Math.hypot(x,z),rad=r.width*.36,t=Math.min(1,rad/(d||1))*$('stick').offsetWidth/r.width
+ $('knob').style.transform='translate('+x*t+'px,'+z*t+'px)'
+ let scale=d<rad*.12?0:Math.min(1,(d/rad-.12)*1.42)/(d||1)
+ mx=x*scale;mz=z*scale;sprintM=d>rad*.91
+ $('stick').classList.toggle('fast',sprintM)
+ if((mx||mz)&&players[me].seat)pressM('z')
+}
+$('stick').onpointerdown=e=>{
+ if(stickID!==null)return
+ stickID=e.pointerId;e.currentTarget.setPointerCapture(stickID);stickM(e)
+}
+$('stick').onpointermove=stickM
+$('stick').onlostpointercapture=e=>{
+ if(e.pointerId!==stickID)return
+ stickID=null;mx=mz=0;sprintM=false;$('knob').style.transform='none';$('stick').classList.remove('fast')
+}
+function spanM(){let [a,b]=lookM.values();return b?Math.hypot(a.x-b.x,a.y-b.y):0}
+view.onpointerdown=e=>{
+ if(config9||!active||cinema||world.dead||!$('modal').hidden)return
+ view.setPointerCapture(e.pointerId)
+ if(editing&&device9==='pc')return hitEdit(e);if(editing){if(buildID===null){buildID=e.pointerId;if(choice)aimAt(e);else hitEdit(e)}return}
+ lookM.set(e.pointerId,{x:e.clientX,y:e.clientY})
+}
+view.onpointermove=e=>{
+ if(editing&&device9==='pc')return aimAt(e);if(editing){if(e.pointerId===buildID&&choice)aimAt(e);return}
+ let old=lookM.get(e.pointerId);if(!old)return
+ let span=spanM(),x=e.clientX,y=e.clientY
+ lookM.set(e.pointerId,{x,y})
+ if(lookM.size===1)turn(x-old.x,y-old.y)
+ else if(!eyes)dist=clamp(dist+(span-spanM())*.035,4,16)
+}
+view.onlostpointercapture=e=>{lookM.delete(e.pointerId);if(buildID===e.pointerId)buildID=null}
+window.addEventListener('blur',stopM)
+window.addEventListener('resize',stopM)
+document.addEventListener('visibilitychange',stopM)
+
+const commands9={w:'前进',s:'后退',a:'左移',d:'右移',shift:'奔跑',' ':'跳跃',q:'上下车',e:'搜箱 / 尽量装入',f:'发车 / 刹车',g:'切换速度',z:'坐下 / 起身',t:'打招呼',b:'背包 / 仓库',l:'列车升级',k:'工坊',u:'创造模式',y:'选择线路',m:'路线图',h:'车内视角',v:'列车外景',c:'视角归位',n:'车窗观景',j:'车尾追踪',r:'旋转家具',x:'收回家具',enter:'确认放置',arrowleft:'上一节车厢',arrowright:'下一节车厢'}
+const names9={shift:'Shift',' ':'Space',arrowup:'↑',arrowdown:'↓',arrowleft:'←',arrowright:'→',enter:'Enter',backspace:'退格',delete:'Delete',tab:'Tab'}
+const default9=()=>Object.fromEntries(Object.keys(commands9).map(k=>[k,k]))
+const allowed9=k=>typeof k==='string'&&(/^[a-z0-9]$/.test(k)||Object.hasOwn(names9,k)||['-','=','[',']',',','.','/',';'].includes(k))
+const physical9=e=>/^(Key[A-Z]|Digit[0-9])$/.test(e.code||'')?e.code.slice(-1).toLowerCase():e.key.toLowerCase()
+const show9=k=>names9[k]||k.toUpperCase()
+const pads9={stick:'移动摇杆',use:'主要互动',aux:'辅助操作',jump9:'跳跃',fork9:'选路',bagM:'背包 / 仓库',cam9:'视角',menu9:'菜单'}
+const ids9=Object.keys(pads9)
+const table9={},cache9={}
+let device9='phone',config9=false,bind9=null,draft9=null,current9='stick',gesture9=null,base9={},flip9=false
+const profile9=()=>device9==='pc'?'pc':device9+(innerWidth>=innerHeight?'-wide':'-tall')
+const storage9=key=>'northbound.controls.1.'+key
+const blank9=()=>({size:100,fade:0})
+function saved9(key=profile9()){
+ if(cache9[key])return cache9[key]
+ let data
+ try{data=JSON.parse(localStorage.getItem(storage9(key)))}catch{}
+ if(key==='pc'){
+ let map=default9()
+ if(data&&Object.keys(map).every(k=>allowed9(data[k]))&&new Set(Object.keys(map).map(k=>data[k])).size===Object.keys(map).length)
+ for(let k of Object.keys(map))map[k]=data[k]
+ return cache9[key]=map
+ }
+ let map={}
+ for(let id of ids9){
+ let a=data?.[id]
+ map[id]=a&&Number.isFinite(a.size)&&a.size>=65&&a.size<=175&&Number.isFinite(a.fade)&&a.fade>=0&&a.fade<=90?{...a}:blank9()
+ }
+ return cache9[key]=map
+}
+const key9=k=>show9(saved9('pc')[k]||k)
+function pcHud9(p){
+ let main=mainM(),key=main[1],action=key==='return'?'走回橙色站台':key9(key)+' '+main[0]
+ let hint=action+'　'+(p.land?'距离站台 '+Math.ceil(Math.hypot(Math.max(0,p.x-11,-11-7*trainLength()),Math.max(0,p.z-6.3)))+' m':p.x>=2.45?key9('g')+' 调速':world.d?'前往车头驾驶':'走到车头发车')
+ let second=['w','a','s','d'].map(key9).join(' ')+' 移动　'+key9('shift')+' 跑　'+key9('b')+' 背包　'+key9('y')+' 选路　Esc 菜单'
+ let value='<b>'+hint+'</b><br>'+second
+ if($('touchTip').dataset.text!==value){$('touchTip').dataset.text=value;$('touchTip').innerHTML=value}
+}
+function keyboard9(){
+ $('bindRows').replaceChildren()
+ for(let [k,title] of Object.entries(commands9)){
+ let row=document.createElement('div'),btn=document.createElement('button')
+ row.textContent=title;row.append(btn);$('bindRows').append(row)
+ btn.textContent=show9(draft9[k]);table9[k]=btn
+ btn.onclick=()=>{bind9=bind9===k?null:k;drawKeys9(bind9?'请按下「'+title+'」的新键，Esc 取消本次绑定。':'')}
+ }
+ drawKeys9()
+}
+function drawKeys9(msg){
+ for(let k in table9){
+ table9[k].classList.toggle('waiting',bind9===k)
+ table9[k].textContent=bind9===k?'请按键…':show9(draft9[k])
+ }
+ $('keyStatus').textContent=msg||'点击键名再按新键。重复按键会交换，保存后生效。Esc 用于菜单和返回。'
+}
+function assign9(e){
+ if(e.key==='Escape'){e.preventDefault();if(e.repeat)return;if(bind9){bind9=null;drawKeys9()}else endControls(false);return}
+ if(!bind9||device9!=='pc'||e.ctrlKey||e.altKey||e.metaKey)return
+ e.preventDefault()
+ if(e.repeat)return
+ let k=physical9(e)
+ if(!allowed9(k)){drawKeys9('这个键无法绑定，请改用字母、数字、方向键或常用功能键。');return}
+ let other=Object.keys(draft9).find(a=>draft9[a]===k&&a!==bind9)
+ if(other)draft9[other]=draft9[bind9]
+ draft9[bind9]=k
+ let message=commands9[bind9]+' → '+show9(k)+(other?'　已交换 · '+commands9[other]+' → '+show9(draft9[other]):'')+'　保存后生效'
+ bind9=null;drawKeys9(message)
+}
+function mapping9(e){
+ if(device9!=='pc')return e.key.toLowerCase()
+ if(e.key==='Escape')return 'escape'
+ let key=physical9(e),map=saved9('pc')
+ return Object.keys(map).find(a=>map[a]===key)
+}
+window.onkeydown=e=>{
+ if(config9)return assign9(e)
+ if(!$('device').hidden||!active||e.metaKey||e.ctrlKey||e.altKey||e.isComposing||e.target?.matches?.('input,textarea,select,[contenteditable]'))return
+ let k=mapping9(e);if(!k)return
+ if(device9==='pc')e.preventDefault()
+ gameKey9({key:k==='escape'?'Escape':k,repeat:e.repeat,preventDefault:()=>e.preventDefault()})
+}
+window.onkeyup=e=>{let k=mapping9(e);if(k)delete keys[k]}
+function bounds9(){
+ let safe=$('safeBox').getBoundingClientRect()
+ if(safe.width>0)return safe
+ return {left:6,right:innerWidth-6,top:6,bottom:innerHeight-6}
+}
+function measure9(){
+ if($('hud').hidden||!$('drive').offsetWidth)return
+ for(let id of ids9)$(id).style.transform=''
+ for(let id of ids9){
+ let r=$(id).getBoundingClientRect()
+ base9[id]={x:r.left+r.width/2,y:r.top+r.height/2,w:r.width,h:r.height}
+ }
+ paint9()
+}
+function paint9(){
+ if(!base9.stick||device9==="pc")return
+ let pref=config9?draft9:saved9(),r=bounds9()
+ for(let id of ids9){
+ let a=pref[id],b=base9[id],el=$(id)
+ if(!a||!b)continue
+ let scale=a.size/100,dx=b.w*scale/2,dy=b.h*scale/2
+ let x=clamp(Number.isFinite(a.x)?a.x*innerWidth:b.x,r.left+dx,r.right-dx)
+ let y=clamp(Number.isFinite(a.y)?a.y*innerHeight:b.y,r.top+dy,r.bottom-dy)
+ el.style.transform='translate('+(x-b.x)+'px,'+(y-b.y)+'px) scale('+scale+')'
+ el.style.opacity=1-a.fade/100
+ el.classList.toggle('pickedKey',config9&&current9===id)
+ el.classList.remove('clash')
+ }
+ if(config9)conflicts9()
+}
+function conflicts9(){
+ let hit='',boxes=ids9.map(id=>$(id).getBoundingClientRect())
+ for(let i=0;i<ids9.length;i++)for(let j=i+1;j<ids9.length;j++){
+ let a=boxes[i],b=boxes[j],dx=Math.min(a.right,b.right)-Math.max(a.left,b.left),dy=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)
+ if(dx>Math.min(a.width,b.width)*.33&&dy>Math.min(a.height,b.height)*.33){
+ $(ids9[i]).classList.add('clash');$(ids9[j]).classList.add('clash')
+ hit=pads9[ids9[i]]+'和'+pads9[ids9[j]]+'重叠，请拖开'
+ }
+ }
+ $('controlAlert').textContent=hit||((device9==='pad'?'iPad':'手机')+(innerWidth>=innerHeight?'横屏':'竖屏')+' · 拖动按键，透明度越高越淡')
+ return !!hit
+}
+function select9(id){
+ current9=id;$('pickKey').value=id
+ let a=draft9[id]
+ $('keySize').value=a.size;$('keyFade').value=a.fade
+ $('outSize').textContent=a.size+'%';$('outFade').textContent=a.fade+'%'
+ paint9()
+}
+function dock9(x,y){
+ let el=$('touchCard'),r=bounds9()
+ el.style.left=clamp(x,r.left,Math.max(r.left,r.right-el.offsetWidth))+'px'
+ el.style.top=clamp(y,r.top,Math.max(r.top,r.bottom-el.offsetHeight))+'px'
+}
+function dockControls(toggle=true){
+ if(toggle)flip9=!flip9
+ let el=$('touchCard')
+ dock9((innerWidth-el.offsetWidth)/2,flip9?innerHeight-el.offsetHeight-24:Math.max(14,(innerHeight-el.offsetHeight)*.33))
+}
+for(let id of ids9)$('pickKey').add(new Option(pads9[id],id))
+$('pickKey').onchange=e=>select9(e.target.value)
+$('keySize').oninput=$('keyFade').oninput=()=>{
+ Object.assign(draft9[current9],{size:+$('keySize').value,fade:+$('keyFade').value})
+ select9(current9)
+}
+$('customLayer').onpointerdown=e=>{
+ if(device9==='pc'||gesture9||e.button!==0)return
+ let panel=e.target.closest('#touchCard')
+ if(panel&&!e.target.closest('#dragDock')||e.target.closest('button,select,input,label'))return
+ let id
+ if(panel)id='touchCard'
+ else{
+ id=[current9,...ids9].find(k=>{let r=$(k).getBoundingClientRect();return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom})
+ if(!id)return
+ select9(id)
+ }
+ e.preventDefault();$('customLayer').setPointerCapture(e.pointerId)
+ let r=$(id).getBoundingClientRect()
+ gesture9={id,pointer:e.pointerId,x:e.clientX-r.left-(panel?0:r.width/2),y:e.clientY-r.top-(panel?0:r.height/2)}
+}
+$('customLayer').onpointermove=e=>{
+ if(!gesture9||gesture9.pointer!==e.pointerId)return
+ let {id,x,y}=gesture9
+ if(id==='touchCard')return dock9(e.clientX-x,e.clientY-y)
+ Object.assign(draft9[id],{x:clamp((e.clientX-x)/innerWidth,0,1),y:clamp((e.clientY-y)/innerHeight,0,1)})
+ paint9()
+}
+$('customLayer').onlostpointercapture=e=>{if(gesture9?.pointer===e.pointerId)gesture9=null}
+function resetControls(single=false){
+ if(device9==='pc'){bind9=null;draft9=default9();drawKeys9('默认键位已恢复，保存后生效。');return}
+ for(let id of single?[current9]:ids9)draft9[id]=blank9()
+ select9(current9)
+}
+let drafts9={}
+function fill9(){
+ let key=profile9()
+ draft9=drafts9[key]??=JSON.parse(JSON.stringify(saved9()))
+ if(device9==='pc'){keyboard9();return}
+ flip9=false;measure9();select9(current9);dockControls(false)
+}
+function customize9(){
+ if(config9||editing||active&&world.dead)return
+ closeBox();stopM();keys={};velX=velZ=0;cinema=0;bind9=null;gesture9=null;drafts9={};config9=true
+ let pc=device9==='pc'
+ $('customLayer').hidden=false;$('customLayer').classList.toggle('touch',!pc)
+ $('touchCard').hidden=pc;$('keyCard').hidden=!pc
+ if(!pc){
+ document.body.classList.add('layoutEdit')
+ $('hud').hidden=false;$('hud').classList.remove('film')
+ labelM('use','互动');labelM('aux','辅助')
+ }
+ fill9()
+}
+function endControls(save){
+ if(!config9)return
+ let pc=device9==='pc',ok=true
+ if(save){
+ if(!pc&&conflicts9())return
+ if(bind9){drawKeys9('先按下新键，或按 Esc 取消本次绑定。');return}
+ for(let [k,data] of Object.entries(drafts9)){
+ cache9[k]=data
+ try{localStorage.setItem(storage9(k),JSON.stringify(data))}catch{ok=false}
+ }
+ }
+ config9=false;gesture9=null;bind9=null;drafts9={};draft9=null;keys={};stopM()
+ $('customLayer').hidden=true;document.body.classList.remove('layoutEdit')
+ $('hud').hidden=!active||world.dead
+ if(active&&!world.dead){if(!pc)measure9();hudM(players[me])}
+ if(save)note(ok?'自定义键位已保存':'浏览器无法保存，仅本次有效')
+ prev=performance.now()
+}
+window.addEventListener('resize',()=>{
+ gesture9=null
+ if(device9==='pc')return
+ if(config9)fill9();else if(active)measure9()
+})
+for(const button of $('touchCard').querySelectorAll('button')){
+ button.addEventListener('touchend',e=>{
+  if(e.touches.length)return
+  e.preventDefault()
+  const pt=e.changedTouches[0]
+  if(document.elementFromPoint(pt.clientX,pt.clientY)?.closest('button')===button)button.click()
+ },{passive:false})
+}
+
+window.addEventListener('pagehide',()=>{if(active&&host)save()})
+window.addEventListener('pageshow',()=>{prev=performance.now();if(!active){loaded7=find7();title7()}})
+setInterval(()=>{if(active&&host&&!world.dead&&(!document.hidden||Object.keys(players).length>1))save()},3000)
 setInterval(()=>{if(document.hidden&&active){
  let now=performance.now()
- if(host){chase5(world,Math.max(0,(now-prev)/1000));prev=now}
+ if(host){if(Object.keys(players).length>1)chase5(world,Math.max(0,(now-prev)/1000));prev=now}
  netStep(now)
  }},220)
-onpagehide=()=>{if(active)save()};requestAnimationFrame(frame)
+loaded7=find7();title7()
+requestAnimationFrame(frame)
 </script></html>
