@@ -1,4 +1,4 @@
-<!doctype html><html lang=zh><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#10201f"><title>末班列车 · 全平台键位版 V8</title>
+<!doctype html><html lang=zh><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#10201f"><title>末班列车 · 末日旅居 V8.7 · PC</title>
 <style>
 *{box-sizing:border-box}body{margin:0;overflow:hidden;font:600 15px "PingFang SC","Noto Sans CJK SC",sans-serif;color:#183936;background:#9ad8e2}canvas{display:block}button,input,textarea{font:inherit;color:inherit;border:none;border-radius:9px;padding:12px 16px;background:#e5e7d8}button{cursor:pointer;transition:.15s}button:hover{filter:brightness(1.07);transform:translateY(-2px)}button:disabled{opacity:.5}button.red{background:#d74c2e;color:#fff9e7}button.green{background:#164942;color:white}button:active{transform:none}input,textarea{width:100%;border:1px solid #18393630;background:#ffffff9f}textarea{height:72px;font:12px monospace;resize:none}h1{font-size:clamp(45px,5vw,78px);letter-spacing:-.06em;margin:16px 0 3px;line-height:1.14;font-weight:1000}h2{margin:0 0 12px}small,.code{font:800 12px monospace;letter-spacing:.14em}p{line-height:1.7;margin:13px 0}#title{position:absolute;inset:0;background:linear-gradient(90deg,#fff4d9f7 0%,#fff5ded5 20%,transparent 49%);padding:7vh 5vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;pointer-events:none}#title>*{pointer-events:auto}#title .red,#title .green{width:100%;margin-top:10px;padding:15px}#title section{width:min(320px,35vw)}#title input{background:#fff9ec}#title small{color:#a63823}.logo{display:inline-grid;place-items:center;background:#d74c2e;width:44px;height:44px;border-radius:50%;margin-right:12px;vertical-align:middle;color:white;font:bold 21px monospace}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.chip,#modal article{background:#fff8e7;border-radius:15px;padding:15px 20px;box-shadow:0 5px 24px #10333b26}.chip{position:absolute}.ink{background:#103836ee;color:#fff9e8}.chip b{color:#ffe094}#left{top:21px;left:22px;min-width:245px;font-size:16px}#right{top:21px;right:22px}#line{height:6px;margin:10px 0;background:#ffffff40;border-radius:6px}#line div{height:100%;background:#ffc264;border-radius:6px}#hint,#note,#keys{left:50%;transform:translateX(-50%);white-space:nowrap}#keys{bottom:16px;font-size:13px}#hint{bottom:89px}#note{top:20%;color:white;background:#bf4a32}#modal{position:absolute;inset:0;background:#102f395c;display:grid;place-items:center}#modal article{width:min(490px,94vw);padding:26px;max-height:94vh;overflow:auto}#modal button{margin:5px 0}#tags{position:absolute;inset:0;pointer-events:none}#tags span{position:absolute;transform:translate(-50%,-100%);background:#123b37df;border-radius:9px;color:white;padding:5px 10px;font-size:13px;white-space:nowrap}#colors button{border-radius:50%;padding:12px;border:2px solid #fff8e7}#colors .pick{outline:2px solid #183936}#colors{margin:13px 3px}[hidden]{display:none!important}#goal{font-size:13px;color:#ffe3a5;margin-top:6px}#status{font-size:14px;color:#ae452b}#ticket{position:absolute;right:4vw;bottom:6vh;color:#fffbe4;text-shadow:0 2px 6px #142d2c;font-size:14px}#hint:empty{display:none}@media(max-height:600px){#title{padding:2vh 5vw}#title p{margin:4px}}
 html,body{overscroll-behavior:none}body{background:#151d1c;color:#f0eadb}
@@ -275,6 +275,74 @@ body.layoutEdit #drive button{touch-action:none}
 
 @media(max-width:550px){#device{padding-inline:3.5vw}#devices{gap:6px}#devices button{font-size:17px;padding:13px 1px}#devices svg{width:60px}#devices span{font-size:11px}#bindRows{grid-template-columns:1fr}#customLayer header small{display:none}#title #backup7 button{padding-inline:3px}body.pc #drive nav button{width:51px}}
 @media(max-height:440px){#keyCard{gap:6px;padding:9px}#touchCard label{height:31px}#keyStatus{font-size:12px}}
+#hud #exit5{position:fixed;inset:0;transform:none;z-index:10;width:100%;max-width:none;height:100%;border:none;padding:0;background:transparent;touch-action:none;display:flex;align-items:flex-end;justify-content:center;transition:none;filter:none}
+#exit5 span{pointer-events:none;display:block;margin:0 10px var(--b);padding:11px 16px;background:#0c1c20da;border:1px solid #ffdb975c;border-radius:10px;font-size:13px}
+#drive #jump9{touch-action:none}
+#drive #jump9:active{background:#947247;border-color:#ffd88c}
+#hud #oil83{display:block;text-align:left;width:100%;padding:5px 7px;font-size:13px;margin-top:5px;border:1px solid #5c9582;background:linear-gradient(to right,#276956 var(--level),#17241f var(--level));color:#e3f8db}
+#hud #oil83.low83{background:linear-gradient(to right,#aa5436 var(--level),#492c22 var(--level));border-color:#fda666;color:#ffddad}
+#car83{font-size:12px;color:#ffcb8a;margin-top:3px}
+#car83:empty,.film #oil83,.film #car83{display:none!important}
+#modal article:has(.themes83){width:min(650px,96vw)}
+.themes83,.flowers83{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#card .themes83 button{padding:8px;background:#253735;line-height:1.5;text-align:left;margin:0;border-radius:8px}
+#card .themes83 .sel83{outline:2px solid #ffb665;background:#46514a}
+.themes83 button div{height:52px;display:flex;gap:6px;padding:7px 10px 12px;background:linear-gradient(var(--wall) 73%,var(--edge) 73% 81%,var(--wall) 81%);margin-bottom:5px;border-radius:4px}
+.themes83 i{flex:1;border:2px solid #151e20;border-radius:4px;background:linear-gradient(155deg,#97bcbf,#496580 55%,#2b3d41 56%)}
+.themes83 small{display:block;font:12px sans-serif;color:var(--edge)}
+#card .tank83{display:flex;align-items:center;gap:16px;margin:24px 0}
+#card .tank83 div{flex:1}#card .tank83 b{font-size:19px;color:#ffce81}
+#card progress{display:block;width:100%;margin:8px 0;accent-color:#8bd7a1}
+#card .flowers83{grid-template-columns:1fr 1fr}
+.flowers83 span{display:block;font-size:34px}
+@media(max-width:540px){.themes83{grid-template-columns:1fr 1fr}#hud #oil83{font-size:11px}}
+@media(max-height:460px){#hud #oil83{font-size:11px;padding:3px}#car83{font-size:11px}.themes83 button div{height:34px;padding:4px 8px 9px}}
+#card .lines8.direct85{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#card .direct85 button{display:flex;gap:5px;min-height:0;padding:10px 3px;white-space:normal}
+#card .direct85 b{font-size:19px}
+#card .direct85 span,#card .direct85 small{font-size:12px}
+.range85{flex-wrap:wrap;gap:6px;margin:10px 0}
+.range85 button{padding:9px 12px}
+.range85 .on85{background:#f0ba65;color:#172626}
+.strip85{padding:12px;overflow:auto;white-space:nowrap;background:#101c1d;border-radius:6px;margin:10px 0;color:#a3c6be}
+.strip85 span:last-child{color:#ffcb7c;font-weight:bold}
+@media(max-width:530px){#card .lines8.direct85{grid-template-columns:1fr 1fr}#card .direct85 b{font-size:16px}.range85 button{padding:8px}}
+#hud:has(#panel86:not([hidden])):before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#fff0ca18,transparent 32%,transparent 74%,#cbe6f215);box-shadow:inset 0 0 0 6px #152326,inset 0 12px 0 2px #344340,inset 0 -32px 0 #182727,inset 0 -37px 0 #82694d,inset 0 0 44px 13px #061616aa;pointer-events:none}
+#hud:has(#panel86:not([hidden])) #note{z-index:9}
+#hud:has(#panel86:not([hidden])) #left{max-width:47vw}
+#panel86{position:absolute;z-index:7;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:linear-gradient(150deg,#1c3437f7,#0c191dfc);border:1px solid #8a9c8f;border-top:3px solid #dfac60;box-shadow:0 6px 28px #07171bbc;padding:11px;border-radius:13px;width:min(460px,94vw);color:#e8e8cd;pointer-events:auto;touch-action:none}
+#hud #panel86 button,#hud #context86{padding:7px 11px;font-size:13px;min-height:32px;line-height:1.25;border:1px solid #92a59970;border-radius:6px;background:#244446;color:#fff3d9}
+#hud #context86{display:block;margin:4px 0 0;background:#c0823c;color:#101919;max-width:100%}
+#hud #context86[hidden],#panel86[hidden],#tow86[hidden]{display:none!important}
+#panel86 .row,#tow86,.gauges86{display:flex;align-items:center;gap:6px;justify-content:space-between;margin:4px 0}
+#panel86 .row button,#tow86 button{flex:1}
+#panel86 .row:first-child button{flex:none}
+#panel86 strong{font:700 20px monospace;color:#ffd492}
+#panel86 small{font-size:12px}
+#panel86 label{display:flex;align-items:center;gap:6px;font-size:13px}
+#lever86{width:min(30vw,155px);accent-color:#f7c374;touch-action:none}
+#hud #panel86 .red{background:#963f31}
+.gauges86 progress{width:48%;height:8px;accent-color:#e5b367}
+.gauges86 progress+progress{accent-color:#6fcead}
+#lane86{position:relative;background:linear-gradient(90deg,#384e50 41%,#ecae56 41% 59%,#384e50 59%);height:39px;margin:18px 0}
+#dot86{position:absolute;font-size:33px;transform:translateX(-50%);color:white}
+#hud:has(#panel86:not([hidden])) :is(#stick,aside,#touchTip,#hint,#keys){visibility:hidden}
+#card .mode86{display:flex;gap:5px;flex-wrap:wrap}
+#card .mode86 button{flex:auto;padding:9px 5px}
+#card .mode86 .on85{background:#efb567;color:#152324}
+@media(max-height:490px){#panel86{padding:5px;width:min(405px,93vw)}#hud #panel86 button{padding:5px;min-height:28px}#panel86 .row{margin:2px 0}}
+#hud #book87{background:#faC779;color:#132627;border-radius:5px;display:block;margin:4px 0;padding:6px 10px;font-size:13px}#hud #book87[hidden]{display:none!important}
+.grid87{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0}
+.grid87 label,.grid87>button{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:12px;text-align:left;background:#233c3c;border:1px solid #50726e;border-radius:9px;color:#ffe7bf;min-width:0;white-space:normal}
+.grid87 small{color:#b2d5ce;font-weight:400;line-height:1.6}
+.grid87 input,.grid87 select{background:#112a2c;color:#fff;border:1px solid #647d72;border-radius:5px;min-width:0;width:100%;height:35px;font-size:16px}
+.grid87 input[type=checkbox]{width:25px;accent-color:#edb168}
+@media(max-height:490px){#hud #book87{padding:4px}#left #car83{display:none}}
+#mousePC,#dotPC{position:absolute;pointer-events:none;z-index:2;left:50%;transform:translate(-50%,-50%)}
+#dotPC{width:5px;height:5px;top:50%;background:#fffbe6;border-radius:50%;box-shadow:0 0 0 1px #0009,0 1px 5px #000}
+#mousePC{top:23px;color:#ffebb8;background:#102320cd;font-size:12px;padding:6px 12px;border:1px solid #eecc8d44;border-radius:14px;white-space:nowrap}
+#swap,#dotPC[hidden],#mousePC[hidden]{display:none!important}
+@media(max-width:980px){#mousePC{top:35%}}
 </style>
 <div id="customLayer" hidden>
  <section id="keyCard" hidden>
@@ -292,7 +360,7 @@ body.layoutEdit #drive button{touch-action:none}
  </section>
 </div>
 <div id="safeBox"></div>
-<div id=device><section><small>⇆　 NORTHBOUND　 /　 08</small><h1>末班列车</h1><p>你正在使用哪种设备？</p><div id=devices><button onclick="deviceM(true)"><svg viewBox="0 0 80 54" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="4" width="66" height="46" rx="6"/><path d="M33 44h14M11 25v4"/></svg>iPad<span>大摇杆 · 宽布局</span></button><button onclick="deviceM(false)"><svg viewBox="0 0 80 54" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="11" width="62" height="32" rx="7"/><path d="M14 22v10M32 38h16"/></svg>手机<span>紧凑布局 · 双手操作</span></button><button onclick="deviceM('pc')"><svg viewBox="0 0 80 54" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="9" width="70" height="36" rx="5"/><path stroke-dasharray="2 7" d="M14 19h54M14 27h54"/><path d="M23 36h34"/></svg>键盘<span>电脑 · 自定义键位</span></button></div><footer>支持自定义键位　·　可随时在菜单中切换</footer></section></div><canvas id=glass8 hidden></canvas><div id=title><section><div class=code><span class=logo>⇆</span>NORTHBOUND　 /　 08<button id=swap onclick="$('device').hidden=false">设备</button></div><h1>末班列车</h1><small>L A S T　 T R A I N</small>
+<div id=device hidden></div><canvas id=glass8 hidden></canvas><div id=title><section><div class=code><span class=logo>⇆</span>NORTHBOUND　 /　 08.7　PC EDITION<button hidden id=swap disabled>PC</button></div><h1>末班列车</h1><small>L A S T　 T R A I N</small><p>上车默认第一人称。点击画面后移动鼠标转向，按 Alt 释放光标。</p>
 <div id=boarding7><b id=ticket7></b><span id=date7></span></div>
 <input id=nick maxlength=10 placeholder="旅客昵称" value="小旅人"><div class=row id=colors></div>
 <button id=solo7 class=red onclick="start()">开始单人旅行　→</button>
@@ -300,9 +368,16 @@ body.layoutEdit #drive button{touch-action:none}
 <button class=subtle onclick="room(false)">加入好友房间</button>
 <div class=row id=backup7><button id=customStart onclick="customize9()">自定义键位</button><button onclick="$('load7').click()">导入存档</button><button id=export7 onclick="exportSave7()" hidden>导出备份</button></div>
 <input type=file id=load7 accept=".json,application/json" hidden onchange="importSave7(this)">
-<p>打开原文件继续旅行。换文件或设备前请导出备份。<br>单人可离线游玩，双人进度由车主保存。</p></section><div id=ticket class=code>V.08　/　尸潮北线　● ━━━ ● ━━━ ●</div></div>
-<div id=hud hidden><div id=drive><nav><button id=fork9 onclick="routes8()">选路</button><button id=bagM onclick="bag()">仓库</button><button id=cam9 onclick="pressM(players[me].land?'c':'h')">视角</button><button id=menu9 onclick="menuM()">菜单</button></nav>
-<div id=stick><div id=knob></div></div><aside><button id=aux onclick="auxM()">地图</button><button id=jump9 onclick="pressM(' ')">跳跃</button><button id=use onclick="useM()" style="grid-column:2;grid-row:2">下车</button></aside><div id=touchTip></div></div><div id=mapWrap hidden><canvas id=radar width=270 height=162></canvas><div>橙条 列车　◆ 物资　● 队员</div></div><div class="chip ink" id=left><div id=route></div><div id=line><div id=bar></div></div><div id=info></div><div id=goal></div><div id=climate8></div><button id=danger5 onclick="map5()"></button><button id=autosave7 onclick="showSave7()">自动保存</button></div><div id=tools5><button id=fork8 onclick="routes8()">岔路 Y</button><button onclick="map5()">沦陷地图 M</button><button onclick="toggle5(cinema===1?2:cinema===2?0:1)">观景 N</button><button onclick="toggle5(3)">车尾 J</button><button id=vol5 onclick="music5(true)">♫ 35%</button></div><button id=exit5 hidden onclick="cinema=0">返回</button>
+<p>打开原文件继续旅行。换文件或设备前请导出备份。<br>单人可离线游玩，双人进度由车主保存。</p></section><div id=ticket class=code>V.08.7　/　尸潮北线　● ━━━ ● ━━━ ●</div></div>
+<div id=hud hidden><span id=mousePC hidden></span><span id=dotPC hidden></span><div id=drive><nav><button id=fork9 onclick="routes8()">选路</button><button id=bagM onclick="bag()">仓库</button><button id=cam9 onclick="pressM(players[me].land?'c':'h')">视角</button><button id=menu9 onclick="menuM()">菜单</button></nav>
+<div id=stick><div id=knob></div></div><aside><button id=aux onclick="auxM()">地图</button><button id=jump9>跳跃</button><button id=use onclick="useM()" style="grid-column:2;grid-row:2">下车</button></aside><div id=touchTip></div></div><section id="panel86" hidden>
+<div class="row between"><strong id="speed86"></strong><small id="dest86"></small><button onclick="cab86=false">退出</button></div>
+<div class="gauges86"><progress id="meter86" max="1"></progress><progress id="tank86" max="100"></progress></div>
+<div class="row"><button onclick="routes8()">选路</button><label>牵引 <input id="lever86" type="range" min="0" max="100" step="10" value="0" onpointerdown="drag86=true" onpointercancel="drag86=false" onpointerup="drag86=false" onchange="drag86=false;cmd86('power',+this.value/100)"></label><button class="red" onclick="cmd86('power',0)">制动</button></div>
+<div class="row"><button onclick="cmd86('horn')">鸣笛</button><button id="beam86" onclick="cmd86('lamp')">远光</button><button id="rain86" onclick="cmd86('wipe')">雨刷</button><button onclick="fuelInfo83()">加油</button></div>
+<div id="tow86" hidden><button id="link86" onclick="cmd86('hook')"></button><button id="pull86" onclick="cmd86('reel')"></button></div>
+</section>
+<div id=mapWrap hidden><canvas id=radar width=270 height=162></canvas><div>橙条 列车　◆ 物资　● 队员</div></div><div class="chip ink" id=left><div id=route></div><div id=line><div id=bar></div></div><div id=info></div><div id=goal></div><div id=climate8></div><button id="book87" onclick="action87()">旅途手册</button><div id=car83></div><button hidden id="context86" onclick="locate86()"></button><button id=oil83 onclick="fuelInfo83()"></button><button id=danger5 onclick="map5()"></button><button id=autosave7 onclick="showSave7()">自动保存</button></div><div id=tools5><button id=fork8 onclick="routes8()">岔路 Y</button><button onclick="map5()">沦陷地图 M</button><button onclick="toggle5(cinema===1?2:cinema===2?0:1)">观景 N</button><button onclick="toggle5(3)">车尾 J</button><button id=vol5 onclick="music5(true)">♫ 35%</button></div><button id=exit5 hidden onclick="exitView82()"><span id=viewHint82>轻触任意位置返回</span></button>
 <div id=right class=row><button id=lvl6 onclick="upgrades6()">列车升级 L</button><button id=store6 onclick="storage6()">仓库 B</button><button onclick="workshop()">工坊 · K</button><button class=red onclick="enterBuild()">创造 · U</button><button onclick="guide()">手册</button><button id=invite onclick="room(true)">线上邀请</button><button onclick="leave()">退出</button></div><div id=tags></div><div id=hint class=chip></div><div id=keys class="chip ink">WASD 移动　Shift 跑　Q 上下车　E 搜箱　B 背包 / 仓库　L 升级　H 切视角　V 外景　C 归位 手册
 </div></div>
 <div id=studio hidden><div class=toolbar><b>创造模式</b><button id=back6 onclick="car6(1)">◀</button><button id=overview6 onclick="car6(0)">放大车厢</button><button id=next6 onclick="car6(-1)">▶</button><button id=placeM onclick="commitEdit()">放置</button><button id=cancelM onclick="choose(0)">取消</button><button id=turnIt onclick="spin()">旋转</button><button id=packIt onclick="commitEdit('pack')">收回</button><button class=red onclick="exitBuild()">完成</button></div><div><div id=editStatus></div><div id=pageNav4><button onclick="page4By(-1)">◀</button><span id=page4></span><button onclick="page4By(1)">▶</button><button onclick="exitBuild();workshop(shelfPage)">去制作</button></div><div id=shelf></div></div></div>
@@ -444,16 +519,84 @@ function wornFloor(p,n){
  let mesh=new T.Mesh(new T.PlaneGeometry(154,64.6),new T.MeshBasicMaterial({map,transparent:true,depthWrite:false}))
  mesh.rotation.x=-pi/2;mesh.position.set(0,1.74,34.5);p.add(mesh)
 }
-function grain(col){
- let c=document.createElement('canvas');c.width=c.height=192
- let g=c.getContext('2d')
- g.fillStyle='#fbfbfb';g.fillRect(0,0,192,192)
- for(let j=0;j<3650;j++){g.fillStyle=j%5?'#2928220f':'#42332127';g.fillRect(Math.random()*192,Math.random()*192,Math.random()*2,Math.random()*3)}
- for(let j=0;j<36;j++){g.fillStyle='#482e1615';g.fillRect(Math.random()*192,0,Math.random()*3,Math.random()*34)}
- let t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace
- for(let v of col)mats[v]=new T.MeshStandardMaterial({map:t,color:v,flatShading:true})
+// Periodic value noise. Material channels share the same height field and UVs.
+function tex85(data,n,m=n,color=false){
+ let t=new T.DataTexture(data,n,m,T.RGBAFormat)
+ if(color)t.colorSpace=T.SRGBColorSpace
+ t.wrapS=t.wrapT=T.RepeatWrapping;t.magFilter=T.LinearFilter;t.minFilter=T.LinearMipmapLinearFilter
+ t.anisotropy=4;t.generateMipmaps=true;t.needsUpdate=true;return t
 }
-grain([steel,rust,iron,dust,sand,olive,bricky,teal,wood,red,0x24464a,0xb3a385])
+function surface85(kind){
+ const n=128,size=n*n,heights=new Float32Array(size),tint=new Uint8ClampedArray(size*4),normal=new Uint8ClampedArray(size*4),arm=new Uint8ClampedArray(size*4)
+ let seed=4521+kind
+ const grid=Float32Array.from({length:size},()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)-.5)
+ function noise(u,v,k,l=k){
+ let a=u*k,b=v*l,x=Math.floor(a),y=Math.floor(b),f=a-x,g=b-y
+ f=f*f*(3-2*f);g=g*g*(3-2*g)
+ let i=x%k,j=(x+1)%k,m=y%l*n,r=(y+1)%l*n
+ return (grid[m+i]*(1-f)+grid[m+j]*f)*(1-g)+(grid[r+i]*(1-f)+grid[r+j]*f)*g
+ }
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+ let i=y*n+x,u=x/n,v=y/n,grain=grid[i],cloud=noise(u,v,4)+.52*noise(u,v,8)+.26*noise(u,v,16)+.13*noise(u,v,32)
+ let h,rough,light
+ if(kind===0){
+ let ring=Math.sin(Math.PI*2*(u*11+cloud*.83+.25*noise(u,v,16,4))),fibre=noise(u,v,64,4)
+ h=.13*ring+.29*fibre+.07*grain+.12*cloud;rough=168+35*fibre-24*ring;light=226+17*ring+27*cloud+23*fibre
+ }else if(kind===1||kind===2){
+ let brush=noise(u,v,4,128),pit=Math.max(0,-cloud-.23)*(kind===2?1.6:.48)
+ h=.1*brush+.045*grain-pit;rough=(kind===2?161:94)+brush*65+cloud*33+pit*130;light=238+brush*16+cloud*19-pit*82
+ }else{
+ let seam=kind===4&&(y%32<2||(x+(Math.floor(y/32)%2)*32)%64<2)?.52:0
+ h=.27*cloud+.24*grain+.17*noise(u,v,64)-seam;rough=209+grain*44+cloud*30;light=229+cloud*36+grain*32-seam*64
+ }
+ heights[i]=h;arm[4*i+1]=rough;arm[4*i+3]=255
+ tint.set([light,light,light,255],4*i)
+ }
+ const at=(x,y)=>heights[(x&127)+n*(y&127)]
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+ let i=4*(x+y*n),dx=at(x-1,y)-at(x+1,y),dy=at(x,y-1)-at(x,y+1),s=127/Math.hypot(dx,dy,1)
+ normal.set([128+dx*s,128+dy*s,128+s,255],i)
+ let occlusion=0,h=at(x,y)
+ for(let r of [1,3,7])occlusion+=(Math.max(0,at(x+r,y)-h)+Math.max(0,at(x-r,y)-h)+Math.max(0,at(x,y-r)-h)+Math.max(0,at(x,y+r)-h))/Math.sqrt(r)
+ arm[i]=255-Math.min(139,occlusion*72)
+ }
+ let packed=tex85(new Uint8Array(arm.buffer),n)
+ return {map:tex85(new Uint8Array(tint.buffer),n,n,true),normalMap:tex85(new Uint8Array(normal.buffer),n),aoMap:packed,roughnessMap:packed}
+}
+const surfaces85=[0,1,2,3,4].map(surface85)
+function coat85(kind,colors,x=1,y=1){
+ let maps={...surfaces85[kind]}
+ if(x!==1||y!==1){
+ for(let k of ['map','normalMap','aoMap']){
+ let t=maps[k]=maps[k].clone();t.repeat.set(x,y);t.needsUpdate=true
+ }
+ maps.roughnessMap=maps.aoMap
+ }
+ for(let color of colors)mats[color]=new T.MeshStandardMaterial({...maps,color,roughness:1,aoMapIntensity:.86,normalScale:new T.Vector2(.72,.72),metalness:[0,.38,.14,0,0][kind],flatShading:true})
+}
+coat85(0,[wood,0x805139,0xd5a36b])
+coat85(0,[0x84624b,0x997257],1,3)
+coat85(1,[steel,iron,brass])
+coat85(2,[rust,teal,red,0x24464a,0xb3a385,olive])
+coat85(3,[dust,sand,asphalt])
+coat85(4,[bricky],2,2)
+coat85(3,[0x80776b,0x74685e,0x787662,0x918774,0xe5ebef,0x806966],46,19)
+// Bake proximity to static occluders on the top surface of each platform.
+function platform85(mesh){
+ let w=512,h=256,a=new Uint8Array(w*h*4).fill(255)
+ for(let [l,r,t,b] of barriers){
+ for(let y=Math.max(0,Math.floor((66.8-b-2)*h/64.6));y<Math.min(h,(66.8-t+2)*h/64.6);y++){
+ let z=66.8-(y+.5)*64.6/h,dz=Math.max(0,t-z,z-b)
+ for(let x=Math.max(0,Math.floor((l+75.5)*w/155));x<Math.min(w,(r+79.5)*w/155);x++){
+ let u=(x+.5)*155/w-77.5,dx=Math.max(0,l-u,u-r),i=4*(x+y*w)
+ a[i]=Math.min(a[i],255-189*Math.exp(-2.3*(dx*dx+dz*dz)))
+ }
+ }
+ }
+ let ao=tex85(a,w,h);ao.wrapS=ao.wrapT=T.ClampToEdgeWrapping
+ mesh.material=mesh.material.clone();mesh.material.aoMap=ao;mesh.material.aoMapIntensity=1
+}
+const shadow85=tex85(Uint8Array.from({length:64*64*4},(_,i)=>i%4!==3?255:255*Math.max(0,1-((Math.floor(i/4)%64-31.5)**2+(Math.floor(i/256)-31.5)**2)/1024)**1.6),64)
 
 scene.fog=new T.FogExp2(0xc29a7d,.018)
 sun.color.set(0xffd4a2);sun.intensity=2.25;sun.position.set(-30,37,12)
@@ -638,7 +781,7 @@ batch(cabin);batch(topShell)
 for(let i of [0,1]){
  let w=walls[i],s=i?1:-1
  for(let x of [-7,0]){
- let tag=sign(w,x?'北  07':'北  06',x+2,2.29,s*2.2,1.1,.43);if(!i)tag.rotation.y=pi
+ let tag=sign(w,x?'北  02':'北  01',x+2,2.29,s*2.2,1.1,.43);if(!i)tag.rotation.y=pi
  }
 }
 function cutaway(){
@@ -650,22 +793,22 @@ function cutaway(){
  topShell.visible=show
  for(let i=0;i<2;i++){
  let s=i?1:-1
- walls[i].visible=show||s*cam.position.z<1.8&&!(active&&players[me].land&&s===1&&cam.position.z<2.1)
- caps[i].visible=show||s*(cam.position.x+3.5)<6.8+(i?0:7*trainLength())
+ walls[i].visible=show||s*cam.position.z<2.28&&!(active&&players[me].land&&s===1&&cam.position.z<2.1)
+ caps[i].visible=show||s*(cam.position.x+5)<9.7+(i?0:10*trainLength())
  }
- for(let e of doors){let goal=e.x+e.t*(.33+(e.s>0&&active&&world.d===0&&!world.speed&&!world.throttle?.63:0));e.d.position.x+=(goal-e.d.position.x)*.13}
+ for(let e of doors){let goal=e.x+e.t*(.33+(e.s>0&&active&&!busy85(world)?.63:0));e.d.position.x+=(goal-e.d.position.x)*.13}
 }
 
-batch(train);sign(scene,'N° 01',5,2.27,1.81,1.4,.45)
+batch(train);const baseWheels83=wheels.slice(),trim83=[sign(scene,'N° 01',5,2.27,1.81,1.4,.45)]
 for(let c of [-7,0]){
  let l=new T.PointLight(0xffbb79,6.2,5)
- l.position.set(c,4.64,0);scene.add(l)
+ l.position.set(c,4.64,0);scene.add(l);trim83.push(l)
 }
 let puff=Array.from({length:12},()=>b(scene,0x777169,0,0,0,1,1,1,ball))
 const leg5=450
 const towns5=['灰烬总站','锈港码头','松溪林场','白塔风场','霜湖哨站','灯川旧城']
 const extra5=[10,12,9,11,8,13],traits5=['钟楼广场 · 旧站布料','集装箱吊港 · 钢板','湖畔木场 · 木板','海岸风机 · 蓄电池','雪山观测台 · 齿轮组','河畔商街 · 镜头模组']
-const city8=(w,j=w.stop)=>j<=w.stop?Number(w.path8?.[j]??(j%6)):j===w.stop+1?w.next8??-1:-1
+const city8=(w,j=w.stop)=>j<=w.stop?Number(w.path8?.[j]??(j%6)):Number(w.plan85?.[j-w.stop-1]??(j===w.stop+1?w.next8??-1:-1))
 const stopName=(j,w=world)=>city8(w,j)<0?'待选线路':towns5[city8(w,j)]+(j>=6?' · '+(1+Math.floor(j/6))+'区':'')
 const choices8=w=>(w.stop%2?[1,3,5]:[1,2,4]).map(k=>(city8(w)+k)%6)
 const heading8=['左线','直行','右线']
@@ -678,48 +821,290 @@ function pattern8(city,t){
  if(city===1&&k%3===0)return 3
  return h
 }
-let choosing8=false,viaF8=false,key8=''
+let cab86=false,mode86=0,heard86=0,focus86=0
+const lines86=['常规','山岭','海岸','工业'],tips86=['原有路网 · 自由选终点','左道爬坡 · 限速 80% · 到站齿轮 ×2','中道沿海 · 到站玻璃 ×2','右道货运 · 发车前绞盘清障 · 到站钢板 ×4']
+const loads86=[37,34,1,44,42,45]
+const obstacles86=['倒木','废弃货车','倒木','废弃货车','倒木','废弃货车']
+function state86(){return {line:0,clear:false,pull:0,hook:false,reel:false,lamp:false,wipe:false,horn:0,power:1,load:false,x:-3,z:11,clean:0}}
+function check86(w){
+ let a=w.rail86??=state86()
+ if(!a||typeof a!=='object'||Array.isArray(a)||!Number.isInteger(a.line)||!lines86[a.line])return false
+ for(let k of ['clear','hook','reel','lamp','wipe','load'])if(typeof a[k]!=='boolean')return false
+ for(let [k,min,max] of [['x',-76,76],['z',2.8,66],['horn',0,1e10],['clean',0,1e10],['power',.2,1],['pull',0,1]])if(!Number.isFinite(a[k])||a[k]<min||a[k]>max)return false
+ a.reel=false;return true
+}
+function resetStation86(w){
+ Object.assign(w.trip87,{taken:0,open:false,fitted:false,stamps:w.trip87.stamps|1<<city8(w)})
+ let a=w.rail86
+ if(a.line){let i=[0,8,28,12][a.line],n=a.line===3?4:2;w.bank[i]+=n;for(let k in players)msg(k,lines86[a.line]+'线到站 · '+names[i]+' ×'+n)}
+ Object.assign(a,{line:0,clear:false,pull:0,hook:false,reel:false,x:-3,z:11,load:false,power:1})
+ for(let p of Object.values(players))p.lift86=false
+}
+const blocked86=w=>w.rail86.line===3&&!w.rail86.clear
+const nearLoad86=(p,a)=>p.land&&!a.load&&Math.hypot(p.x-a.x,p.z-a.z)<2.55
+function cmd86(action,value){command83({op:'rail86',at:world.stop,action,value})}
+function handle86(id,c){
+ let w=world,a=w.rail86,p=players[id],k=c.action
+ if(c.run!==w.run||c.at!==w.stop||p.seat||p.design)return
+ if(k==='lift'){
+ if(p.lift86){p.lift86=false;return msg(id,'已松手')}
+ if(!nearLoad86(p,a)||busy85(w))return msg(id,'先靠近黄色重货箱')
+ p.lift86=true;w.armed=true
+ return msg(id,'握住把手 · 等另一人握住后一起走回站台')
+ }
+ if(p.land||p.x<4.18)return msg(id,'在车头操作')
+ if(k==='lamp'||k==='wipe')a[k]=!a[k]
+ else if(k==='horn'){a.horn++}
+ else if(k==='power'){
+ if(!Number.isFinite(c.value))return
+ if(c.value<=0){w.throttle=0;a.power=1}
+ else{
+ if(!w.throttle)act(id,'f')
+ if(w.throttle){a.power=clamp(c.value,.2,1);w.throttle=2}
+ }
+ }else if(k==='hook'&&blocked86(w)&&!busy85(w)){a.hook=!a.hook;a.reel=false}
+ else if(k==='reel'&&a.hook&&blocked86(w)&&!busy85(w)){a.reel=!a.reel;w.armed=true}
+ else return
+ save()
+}
+function work86(w,dt){
+ let a=w.rail86
+ if(!a)return
+ if(blocked86(w)&&a.hook&&a.reel){
+ a.pull=Math.min(1,a.pull+dt/(city8(w)%2?9:6))
+ if(a.pull>=1){
+ a.reel=a.hook=false;a.clear=true
+ for(let id in players)msg(id,'轨道已清空 · 可以发车')
+ save()
+ }
+ }
+ let team=Object.values(players).filter(p=>p.lift86)
+ if(a.load||!team.length)return
+ if(team.some(p=>!nearLoad86(p,a))){team.forEach(p=>p.lift86=false);return}
+ if(team.length!==2)return
+ let [l,r]=team
+ if(Math.hypot(l.x-r.x,l.z-r.z)>4){l.lift86=r.lift86=false;return}
+ a.x=(l.x+r.x)/2;a.z=(l.z+r.z)/2
+ if(a.z<6.25&&Math.abs(a.x)<14){
+ a.load=true;l.lift86=r.lift86=false
+ let t=loads86[city8(w)];w.bank[t]++
+ for(let id in players)msg(id,'合力装车 · '+names[t]+' 已入库')
+ save()
+ }
+}
+function cabin86(){
+ let p=players[me],a=world.rail86
+ if(p.land)return cmd86('lift')
+ if(p.x<4.18||p.seat)return note('走到车头操纵杆旁打开驾驶台')
+ pcRelease();cab86=!cab86;cinema=0;stopM();keys={}
+ if(cab86){eyes=true;outside=false;yaw=-pi/2;tilt=.19}
+}
+function whistle86(){
+ try{
+ let ctx=beepCtx??=new AudioContext()
+ for(let f of [[185,232],[118,149],[294,370]][world.trip87.horn]){
+ let o=ctx.createOscillator(),v=ctx.createGain(),t=ctx.currentTime
+ o.type='sawtooth';o.frequency.value=f;o.frequency.linearRampToValueAtTime(f-4,t+.7)
+ v.gain.value=.0001;v.gain.linearRampToValueAtTime(.047,t+.055);v.gain.exponentialRampToValueAtTime(.0001,t+.89)
+ o.connect(v);v.connect(ctx.destination);o.start();o.stop(t+.92)
+ }
+ }catch{}
+}
+function extraUse86(t){
+ if(t===37)return command83({op:'use83',obj:focus86,action:'drink'})
+ if([17,36,40].includes(t))return storage6()
+ if(t===24)return toggle5(3)
+ if(t===18)return guide()
+ if(t===38)return command83({op:'use83',obj:focus86,action:'wash'})
+ if(t===44)return game86()
+ if(t===16||t===34)return command83({op:'rest86',obj:focus86})
+}
+let reflex86=0,stamp86=0
+function game86(){
+ closeBox();reflex86=0;stamp86=performance.now()
+ modal('<div class="row between"><h2>街机 · 精准停车</h2><button onclick="closeBox()">离开</button></div><p>让车头停进橙色站台，连续挑战 3 次。</p><div id="lane86"><b id="dot86">▸</b></div><p id="score86">第 1 趟</p><button class="red" onclick="hit86()">制动</button>')
+}
+function pointer86(){return 50-48*Math.cos((performance.now()-stamp86)*.0038)}
+let points86=0
+function hit86(){
+ if(reflex86>=3)return game86()
+ if(!reflex86)points86=0
+ let hit=Math.abs(pointer86()-50)<=9;points86+=+hit;reflex86++
+ tickSound(hit?720:196)
+ $('score86').textContent=(hit?'精准靠站':'错过站台')+' · '+points86+' / '+reflex86+(reflex86===3?'　再按一次重新开始':'')
+ if(reflex86<3)stamp86=performance.now()
+}
+const lamp86=new T.SpotLight(0xffe3ac,0,115,.37,.52,1.25)
+lamp86.position.set(15.8,3.8,0);lamp86.target.position.set(58,.1,0);scene.add(lamp86,lamp86.target)
+const log86=group(scene),wagon86=group(scene),box86=group(scene),line86=group(scene)
+for(let j=0;j<3;j++){
+ b(log86,0x67452e,j*.45,.64,0,.87,7,.87,cyl,pi/2,.16*j)
+ b(log86,wood,j*.45,.64,3.52,.77,.08,.77,cyl,pi/2)
+}
+b(wagon86,rust,0,2,0,5.8,2.8,3.6)
+for(let s of [-1,1]){
+ b(wagon86,steel,0,.73,s*1.6,6,.35,.3)
+ for(let x of [-2,2])b(wagon86,iron,x,.58,s*1.46,1,.32,1,cyl,pi/2)
+ for(let x=-2.6;x<=2.6;x+=.65)b(wagon86,bricky,x,2.08,s*1.83,.09,2.68,.12)
+}
+b(box86,0xd59934,0,.54,0,1.88,1,.98)
+for(let s of [-1,1]){
+ b(box86,iron,s*.63,.55,0,.13,1.12,1.04)
+ b(box86,brass,s*1.04,.57,0,.28,.12,.55)
+}
+for(let g of [box86,log86,wagon86])batch(g)
+sign(box86,'双人重货  /  02',0,1.45,0,2.28,.54).rotation.y=pi
+const rope86=b(line86,brass,0,0,0,1,.085,.085)
+function draw86(){
+ let on=active&&!world.dead,p=on&&players[me],a=on&&world.rail86
+ if(!on||config9||editing||cinema||!$('modal').hidden||p.land||p.x<4.18||p.seat)cab86=false
+ $('panel86').hidden=!cab86
+ $('context86').hidden=!on||!!cinema||editing||p.seat||(!p.land&&p.x<4.18)||(p.land&&a.load)
+ box86.visible=on&&!a.load&&!busy85(world)&&!editing
+ wagon86.visible=log86.visible=line86.visible=false
+ lamp86.intensity=on&&a.lamp?175:0
+ if(!on)return
+ if(a.horn!==heard86){if(a.horn>heard86)whistle86();heard86=a.horn}
+ let dot=$('dot86')
+ if(dot&&!$('modal').hidden&&reflex86<3)dot.style.left=pointer86()+'%'
+ let attached=Object.values(players).filter(v=>v.lift86).length
+ box86.position.set(a.x,1.73+(attached===2?.65:0),a.z)
+ if(blocked86(world)){
+ let g=city8(world)%2?wagon86:log86
+ g.visible=true;g.position.set(34-6*a.pull,0,-8*a.pull);g.rotation.y=a.pull*.8
+ line86.visible=a.hook
+ let dx=g.position.x-15,dz=g.position.z
+ rope86.position.set(15+dx/2,1.15,dz/2);rope86.scale.x=Math.hypot(dx,dz);rope86.rotation.y=-Math.atan2(dz,dx)
+ }
+ labelM('context86',p.land?(p.lift86?(attached===2?'合搬中 · 往列车走 / 松手':'等待队友 · 松手'):nearLoad86(p,a)?'握住重货 · '+attached+'/2':'重货 '+Math.ceil(Math.hypot(p.x-a.x,p.z-a.z))+' m · 点定位'):cab86?'退出驾驶台':blocked86(world)?'驾驶台 · 绞盘清障':'驾驶台')
+ if(!cab86)return
+ let w=world
+ labelM('speed86',Math.round(w.speed*3.6)+' km/h')
+ labelM('dest86',(w.plan85?end85(w)+' · '+Math.ceil(remaining85(w))+' m':'请选择线路')+'　⛽ '+w.fuel.toFixed(1)+' L')
+ $('meter86').value=w.speed/speeds6[w.tech[0]]
+ $('tank86').value=w.fuel
+ if(!drag86)$('lever86').value=w.throttle===2?a.power*100:w.throttle?50:0
+ labelM('beam86',a.lamp?'远光 ●':'远光')
+ labelM('rain86',a.wipe?'雨刷 ●':'雨刷')
+ $('tow86').hidden=!blocked86(w)
+ labelM('link86',a.hook?'解钩':'连接绞盘')
+ labelM('pull86',(a.reel?'暂停':'收缆')+' '+Math.floor(a.pull*100)+'%')
+ $('pull86').disabled=!a.hook
+}
+let drag86=false
+function locate86(){
+ let p=players[me],a=world.rail86
+ if(p.land&&a.load)return note('本站重货已入库')
+ if(p.land&&!p.lift86&&!nearLoad86(p,a)){
+ yaw=Math.atan2(p.x-a.x,p.z-a.z);tilt=.42
+ return note('面向黄色货箱 · 两人靠近后分别握住，一起走回站台')
+ }
+ cabin86()
+}
+
+let choosing8=false,viaF8=false,key8='',count85=1,draft85=''
+const remaining85=w=>leg5*Math.max(1,w.plan85?.length||0)-w.d
+const busy85=w=>!!(w.d||w.speed||w.throttle||w.passed85)
+const end85=w=>stopName(w.stop+w.plan85.length,w)
+const links85=(at,id)=>(at%2?[1,3,5]:[1,2,4]).map(k=>(id+k)%6)
+function valid85(w,path){
+ if(typeof path!=='string'||!/^[0-5]{1,99}$/.test(path))return false
+ let last=city8(w)
+ for(let i=0;i<path.length;i++){
+ if(!links85(w.stop+i,last).includes(+path[i]))return false
+ last=+path[i]
+ }
+ return true
+}
+// Keep one shortest-by-hops itinerary for each reachable terminal at the chosen depth.
+function plans85(w,len,mode=0){
+ let layer=new Map([[city8(w),'']])
+ for(let i=0;i<len;i++){
+ let next=new Map()
+ for(let [id,line] of layer)for(let n of (i===0&&mode?[links85(w.stop,id)[mode-1]]:links85(w.stop+i,id)))if(!next.has(n))next.set(n,line+n)
+ layer=next
+ }
+ return layer
+}
 function routes8(fromF=false){
  if(!active||world.dead||editing)return
- if(world.d||world.throttle||world.speed)return note('驶向'+stopName(world.stop+1)+'，靠站后可换线')
- closeBox();cinema=0;choosing8=true;viaF8=fromF;key8='';modal('');drawRoute8()
+ if(busy85(world))return map5()
+ closeBox();cinema=0;choosing8=true;viaF8=fromF;key8=''
+ mode86=world.rail86.line;draft85=world.plan85||players[me].vote85||''
+ count85=draft85.length||1
+ modal('');drawRoute8()
 }
+function length85(n){
+ count85=clamp(n,1,99);draft85='';drawRoute8()
+}
+function branch86(at,id){
+ let path=draft85.slice(0,at)+id
+ for(let i=path.length;i<count85;i++){
+ let choices=links85(world.stop+i,+path[i-1])
+ path+=choices.includes(+draft85[i])?draft85[i]:choices[0]
+ }
+ preview85(path)
+}
+function preview85(path){draft85=path;drawRoute8()}
 function drawRoute8(){
  if(!choosing8)return
  let w=world
- if(w.throttle||w.speed||w.d||w.dead){closeBox();return}
- let other=Object.values(players).find(p=>p!==players[me]),key=[w.stop,w.next8,other?.vote8,players[me].vote8,!!other,Math.floor(w.elapsed/84)].join('|')
+ if(busy85(w)||w.dead){closeBox();return}
+ let other=Object.values(players).find(p=>p!==players[me]),vote=other?.vote85
+ if(!valid85(w,vote))vote=''
+ let key=[w.stop,w.plan85,vote,mode86,other?.mode86,count85,draft85,w.fuel,w.bank[46],Math.floor(w.elapsed/84)].join('|')
  if(key8===key)return
- key8=key
- let h='<div class="row between"><h2>北线道岔　<small>'+stopName(w.stop)+'</small></h2><button onclick="closeBox()">关闭</button></div><div class="lines8">'
- choices8(w).forEach((n,i)=>{
- let picked=w.next8===n
- h+='<button style="--tone:'+hues8[n]+'" onclick="pickRoute8('+n+')" class="'+(picked?'picked8':'')+'"><small>'+['↖','↑','↗'][i]+'　'+heading8[i]+' · 450 m</small><b>'+towns5[n]+'</b><span>'+landmarks8[n]+' · '+climate8[pattern8(n,w.elapsed)]+'</span>'+icon(extra5[n])+'<span>特产　'+names[extra5[n]]+'</span><strong>'+(picked?'✓ 已选定':host?viaF8?'选择并发车':'选这条线':players[me].vote8===n?'已推荐':'推荐给车主')+'</strong>'+(other?.vote8===n?'<em>队友推荐</em>':'')+'</button>'
- })
- h+='</div><p>'+(host?viaF8?'点选目的地立即发车。':'选好方向后，全员上车，在车头点发车。':'选择路线向车主推荐。由车主确认，选定后可在车头点发车。')+'天气为目的地当前状况，途中可能变化。</p>'
- $('card').innerHTML=h
+ let options=plans85(w,count85,mode86)
+ if(!valid85(w,draft85)||mode86&&+draft85[0]!==choices8(w)[mode86-1]||draft85.length!==count85)draft85=options.values().next().value
+ key8=[w.stop,w.plan85,vote,mode86,other?.mode86,count85,draft85,w.fuel,w.bank[46],Math.floor(w.elapsed/84)].join('|')
+ let dest=+draft85.slice(-1),need=count85*45,stock=w.bank[46],missing=Math.max(0,Math.ceil((need-w.fuel-1e-6)/25)-stock)
+ let h='<div class="row between"><h2>北线直达　<small>'+stopName(w.stop)+' 出发</small></h2><button onclick="closeBox()">关闭</button></div><div class="row range85"><button onclick="length85(count85-1)" '+(count85===1?'disabled':'')+'>−</button><b>第 '+count85+' 站</b><button onclick="length85(count85+1)" '+(count85===99?'disabled':'')+'>＋</button>'
+ for(let i of [1,2,3,5,10])h+='<button class="'+(i===count85?'on85':'')+'" onclick="length85('+i+')">'+i+' 站</button>'
+ h+='</div><div class="mode86">'+lines86.map((v,i)=>'<button class="'+(mode86===i?'on85':'')+'" onclick="mode86='+i+';preview85(&quot;&quot;)">'+v+(i?' · '+towns5[choices8(w)[i-1]]:' · 全线')+'</button>').join('')+'</div><p>'+tips86[mode86]+(mode86===3?' / '+(w.rail86.clear?'已清障':obstacles86[city8(w)]):'')+'</p><div class="lines8 direct85">' 
+ for(let [id,path] of options){
+ h+='<button style="--tone:'+hues8[id]+'" class="'+(dest===id?'picked8':'')+'" onclick="preview85(&quot;'+path+'&quot;)"><small>'+(dest===id?'✓ ':'')+climate8[pattern8(id,w.elapsed)]+' · '+landmarks8[id]+'</small><b>'+towns5[id]+'</b><span>'+names[extra5[id]]+'　/　第 '+(1+Math.floor((w.stop+count85)/6))+' 区</span></button>'
+ }
+ h+='</div>'
+ if(vote&&host)h+='<button onclick="mode86='+(other.mode86||0)+';count85='+vote.length+';preview85(&quot;'+vote+'&quot;)">采用好友推荐 · 第 '+vote.length+' 站 '+towns5[+vote.slice(-1)]+'</button>'
+ h+='<div class="strip85">'+[...draft85].map((id,i)=>'<span>'+(i===count85-1?'停靠':'经 '+(i+1))+'　'+towns5[id]+'</span>').join(' → ')+'</div>'
+ if(count85>1){
+ h+='<details id="change86"><summary style="cursor:pointer;color:#ffc570;padding:6px 0">调整途中道岔 · 更改后终点可能变化</summary><div style="max-height:164px;overflow:auto">'
+ for(let i=mode86?1:0;i<count85;i++){
+ let row=links85(w.stop+i,i?+draft85[i-1]:city8(w))
+ h+='<div class="mode86" style="margin:6px 0"><b>'+(i+1)+'</b>'+row.map(id=>'<button class="'+(+draft85[i]===id?'on85':'')+'" onclick="branch86('+i+','+id+')">'+towns5[id]+'</button>').join('')+'</div>'
+ }
+ h+='</div></details>'
+ }
+ h+='<div class="row between"><b>'+count85*450+' m　/　需 '+need+' L</b><span>油箱 '+Math.floor(w.fuel*10+1e-6)/10+' L　库存 '+stock+' 罐</span></div><p>'+(missing?'还差 '+missing+' 罐燃料，补足后才能发车。':w.fuel<=0?'油箱已空，请先手动加油。':'')+(count85>1?'途中不停靠，低油量时自动从仓库加油，每罐 25 L。':'单站行驶需手动加油。')+'</p>'
+ h+='<button class="red" style="width:100%" onclick="pickRoute8(+draft85[0],draft85,mode86)">'+(host?viaF8&&!missing&&w.fuel>0&&(mode86!==3||w.rail86.clear)?'确认发车':'设为终点':'推荐给车主')+'　→　'+towns5[dest]+'</button>'
+ let card=$('card'),sc=card.scrollTop,open=$('change86')?.open,scroll=$('change86')?.lastElementChild?.scrollTop
+ card.innerHTML=h
+ if(open&&$('change86')){$('change86').open=true;$('change86').lastElementChild.scrollTop=scroll||0}
+ card.scrollTop=sc
 }
-function pickRoute8(n){
+function pickRoute8(n,path=String(n),mode=0){
+ if(!Number.isInteger(mode)||!lines86[mode]||mode&&choices8(world)[mode-1]!==n)return
  let w=world
- if(!choices8(w).includes(n)||w.d||w.throttle||w.speed||w.dead)return
- if(!host){send(dc,{run:w.run,branch8:n,at8:w.stop});return}
- let depart=viaF8
- w.next8=n
+ if(!valid85(w,path)||+path[0]!==n||busy85(w)||w.dead)return
+ if(!host){send(dc,{run:w.run,branch8:n,mode86:mode,plan85:path,at8:w.stop});closeBox();note('已推荐路线');return}
+ let depart=viaF8&&w.fuel>0&&w.fuel+25*w.bank[46]+.00001>=45*path.length
+ w.rail86.line=mode;w.rail86.reel=false;w.rail86.hook=false;w.next8=n;w.plan85=path;w.passed85=0
  closeBox()
- for(let id in players)msg(id,'线路已定 · '+towns5[n])
- if(depart)act(me,'f')
+ for(let id in players)msg(id,'终点 · '+end85(w)+'　'+path.length*450+' m')
+ if(blocked86(w)){note('工业线 · 去车头驾驶台连接绞盘并收缆');if(players[me].x>=4.18&&!players[me].land)cab86=true}else if(depart)act(me,'f')
  save()
 }
-function vote8(id,n,at){
- if(world.stop!==at||!choices8(world).includes(n)||world.d||world.throttle||world.speed)return
- players[id].vote8=n
- note('好友推荐 '+towns5[n]+' · 点选路')
+function vote8(id,n,at,path=String(n),mode=0){
+ if(!Number.isInteger(mode)||!lines86[mode]||mode&&choices8(world)[mode-1]!==n)return
+ if(world.stop!==at||!valid85(world,path)||+path[0]!==n||busy85(world)||!players[id])return
+ players[id].mode86=mode;players[id].vote85=path
+ note('好友推荐 '+towns5[+path.slice(-1)]+' · 点选路')
 }
 function arrive8(w){
- let goal=city8(w,w.stop+1)
- w.path8+=String(goal<0?(city8(w)+1)%6:goal)
- w.stop++;w.next8=-1
- for(let p of Object.values(players))delete p.vote8
+ w.path8+=String(w.next8);w.stop++
+ w.plan85=w.plan85.slice(1);w.next8=w.plan85?+w.plan85[0]:-1
+ w.passed85=w.plan85?w.passed85+1:0
+ for(let p of Object.values(players))delete p.vote85
 }
 
 const progress5=w=>w.stop*leg5+w.d, gap5=w=>Math.max(0,progress5(w)-w.front),pace5=w=>Math.min(3.8,2.25+.11*w.stop)
@@ -748,20 +1133,20 @@ function chase5(w,dt){
  while(dt>0&&!w.dead){
  let t=Math.min(dt,.06);dt-=t
  let speed=pace5(w)
- w.front+=speed*t;w.elapsed+=t
+ work86(w,t);w.front+=speed*t;w.elapsed+=t
  traction(w,t)
  if(gap5(w)<=.00001){w.dead=true;w.throttle=w.speed=0;save();break}
  }
  
 }
 function death5(){
- if(config9)endControls(false);if(seenEnd)return
- seenEnd=true;keys={};velX=velZ=vy=0
+ if(config9)endControls(false);if(seenEnd)return;stopGyro82()
+ pcRelease();seenEnd=true;keys={};velX=velZ=vy=0
  if(editing)exitBuild()
  closeBox();cinema=3;chart5=false
  $('hud').hidden=true;$('warning5').hidden=true;$('note').hidden=true
  $('final5').hidden=false
- $('record5').textContent='行驶 '+Math.floor(progress5(world))+' 米　 /　到访 '+(world.stop+1)+' 站　 /　坚持 '+clock5(world.elapsed)
+ $('record5').textContent='行驶 '+Math.floor(progress5(world))+' 米　 /　途经 '+(world.stop+1)+' 站　 /　坚持 '+clock5(world.elapsed)
  $('restart5').hidden=!host;$('wait5').hidden=host
  soundtrack.volume=vol5*.23
 }
@@ -775,24 +1160,34 @@ function retry5(){
 }
 function reset5(){if(config9)endControls(false);
  seenEnd=false;cinema=0;visual=travel=prevStation=warn5=nextSave=0
- $('final5').hidden=true;velX=velZ=jump=vy=0;showSector(0)
+ $('final5').hidden=true;velX=velZ=jump=vy=pendingJump82=0;showSector(0)
  closeBox();begin()
 }
 function toggle5(mode){
  if(world.dead||editing)return
  if(players[me].land)return note('上车后可以切换观景和追踪镜头')
  $('note').hidden=true
- cinema=cinema===mode?0:mode;keys={}
+ pcRelease();cinema=cinema===mode?0:mode;keys={};stopM();velX=velZ=0;pendingJump82=0
+ $('exit5').hidden=!cinema
 }
+function exitView82(){
+ if(!cinema||!active||world.dead)return
+ cinema=0;keys={};stopM();drag=false
+ $('hud').classList.remove('film');$('exit5').hidden=true;$('glass8').hidden=true
+}
+window.addEventListener('pointerdown',e=>{
+ if(!active||!cinema||world.dead||config9||!$('modal').hidden)return
+ e.preventDefault();e.stopImmediatePropagation();exitView82()
+},true)
 function view5(p){
- let x=-10.4-trainLength()*7
+ let x=-15-trainLength()*10
  if(cinema===3){
  cam.position.set(x-1.3,3.17,1.65)
  cam.lookAt(x-21,1.73,2)
  }else if(cinema){
  let s=cinema===1?-1:1
  cam.position.set(-1.574,3.364,s*1.407)
- cam.lookAt(-1.565,3.433,s*4)
+ cam.lookAt(-1.565,cinema===1&&[0,1,2].includes(event87(world))?3.87:3.433,s*4)
  }
 }
 function hud5(){
@@ -805,16 +1200,16 @@ function hud5(){
  if(hot&&time>warn5){tickSound(eta<10?235:385);warn5=time+(eta<10?1.35:5)}
  $('hud').classList.toggle('film',!!cinema)
  $('exit5').hidden=!cinema
- $('exit5').textContent=(cinema===3?(world.armed&&gap5(w)>22?'尸潮特写 · 距车尾 '+Math.ceil(dist)+' m':'车尾追踪'):cinema===1?'左窗观景':'右窗观景')+'　·　点击返回'
+ labelM('viewHint82',(cinema===3?(world.armed&&gap5(w)>22?'尸潮特写 · 距车尾 '+Math.ceil(dist)+' m':'车尾追踪'):cinema===1?'左窗观景':'右窗观景')+(device9==='pc'?' · 点击画面或按任意键返回':' · 轻触任意位置返回'))
  if(chart5)refresh5();if(choosing8)drawRoute8()
 }
 function map5(pg=Math.floor(world.stop/6)){
  if(world.dead)return
- sheet5=Math.max(0,Math.min(pg,Math.floor(world.stop/6)+1))
+ sheet5=Math.max(0,Math.min(pg,Math.max(Math.floor(world.stop/6)+1,Math.floor((world.stop+world.plan85.length)/6))))
  closeBox();chart5=true;chartKey='';modal('');refresh5()
 }
 function refresh5(){
- let w=world,t=Math.ceil(gap5(w)/pace5(w)),key=[Math.floor(w.front),Math.floor(w.d),sheet5,w.stop,w.next8,w.armed].join()
+ let w=world,t=Math.ceil(gap5(w)/pace5(w)),key=[Math.floor(w.front),Math.floor(w.d),sheet5,w.stop,w.plan85,w.armed].join()
  if(chartKey===key)return
  chartKey=key
  let start=sheet5*6,f=(w.front-start*leg5)/leg5,train=(progress5(w)-start*leg5)/leg5
@@ -823,14 +1218,15 @@ function refresh5(){
  h+='<svg width="100%" viewBox="0 0 580 370" class="map5"><defs><pattern id="net5" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#aee7d6" opacity=".08" fill="none"/></pattern></defs><rect width="580" height="370" fill="url(#net5)"/><path d="'+line+'" stroke="#6f857e" stroke-width="5" stroke-dasharray="7 4"/>'
  if(f>=0)h+='<path d="M72 36V'+(36+60*Math.min(f,5))+'" stroke="#f16450" stroke-width="6"/>'
  for(let j=0;j<6;j++){
- let n=start+j,town8=city8(w,n),y=36+j*60,here=n===w.stop&&w.d===0
- let state=town8<0?'待选':f>=j?'沦陷':here?'停靠中':n<=w.stop?'已驶离':n===w.stop+1?'下一站':'未抵达'
+ let n=start+j,town8=city8(w,n),y=36+j*60,here=n===w.stop&&!busy85(w)
+ let state=town8<0?'待选':f>=j?'沦陷':here?'停靠中':n<=w.stop?'已驶离':n===w.stop+w.plan85.length?'终点':'通过'
  let color=f>=j?'#ff806e':here?'#ffc673':n<=w.stop?'#83daca':'#b3c0bd'
  h+='<g transform="translate(0 '+y+')" fill="'+color+'"><circle cx="72" r="9" stroke="'+color+'" stroke-width="3" fill="#152423"/><text x="12" y="5" font-size="14">'+String(n+1).padStart(2,'0')+'</text><text x="102" y="6" font-size="20">'+(town8<0?'未定站点':towns5[town8])+'</text><text x="221" y="5" font-size="16">'+(town8<0?'到站选择线路':traits5[town8])+'</text><text x="505" y="5">'+state+'</text></g>'
  }
  if(f>=-.4&&f<6)h+='<path transform="translate(72 '+(36+60*Math.min(5.43,f))+')" d="M-10 -6L0 9L10 -6Z" fill="#fa5c4d"/>'
  if(train>=0&&train<6)h+='<rect x="65" y="'+(28+60*Math.min(5.43,train))+'" width="14" height="16" rx="2" fill="#ffc065"/>'
- h+='</svg><div class="row between"><button '+(!sheet5?'disabled':'')+' onclick="map5(sheet5-1)">上一区</button><small>▼ 尸潮　■ 列车　每段 450 m</small><button '+(sheet5>Math.floor(w.stop/6)?'disabled':'')+' onclick="map5(sheet5+1)">下一区</button></div>'
+ h+='</svg><div class="row between"><button '+(!sheet5?'disabled':'')+' onclick="map5(sheet5-1)">上一区</button><small>▼ 尸潮　■ 列车　每段 450 m</small><button '+(sheet5>=Math.max(Math.floor(w.stop/6)+1,Math.floor((w.stop+w.plan85.length)/6))?'disabled':'')+' onclick="map5(sheet5+1)">下一区</button></div>'
+ if(w.plan85)h+='<p>'+lines86[w.rail86.line]+'线　→　'+end85(w)+'　·　剩余 '+Math.ceil(remaining85(w))+' m'+(blocked86(w)?'　·　等待清障':'')+'</p>'
  let sc=$('card').scrollTop;$('card').innerHTML=h;$('card').scrollTop=sc
 }
 
@@ -918,8 +1314,11 @@ function outskirts6(p,g,n){
 
 const segments=[],crates=[],barriers=[],skins=[]
 function blockUnit(x,z,w,d){barriers.push([x-w/2-.39,x+w/2+.39,z-d/2-.39,z+d/2+.39])}
-function passable(x,z){return !barriers.some(v=>x>v[0]&&x<v[1]&&z>v[2]&&z<v[3])}
+function passable(x,z){return !locked87(x,z)&&!barriers.some(v=>x>v[0]&&x<v[1]&&z>v[2]&&z<v[3])}
 function cabinFree(p,x,z){
+ if(crosses83(x,.12,trainLength())&&Math.abs(z)>.74&&(!crosses83(p.x,.12,trainLength())||Math.abs(z)>Math.abs(p.z)))return false
+ if(x>4.68&&Math.abs(z)>.65)return false
+
  for(let o of world.goods){
  if(o.land||o.by||!isF(o.type))continue
  let [sx,sz]=size(o.type,Math.round(o.rot/(pi/2)))
@@ -929,10 +1328,11 @@ function cabinFree(p,x,z){
  }
  return true
 }
-const isChair=o=>o&&[1,6,19,21,35].includes(o.type)
+const isChair=o=>o&&[1,6,19,21,35,16,34].includes(o.type)
 function seatAt(p){
  let o=p.seat&&world.goods.find(o=>o.id===p.seat&&isChair(o)&&!o.by&&!o.land)
  if(!o||p.land)return null
+ if(o.type===16||o.type===34)return {x:o.x,z:o.z,r:o.rot,h:.11,bed:true}
  let x=p.side||0,z=o.type===1||o.type===6?.19:.04
  return {x:o.x+Math.cos(o.rot)*x+Math.sin(o.rot)*z,z:o.z+Math.cos(o.rot)*z-Math.sin(o.rot)*x,r:o.rot,h:o.type===19?.106:.182}
 }
@@ -949,7 +1349,7 @@ function seatAction(id,k){
 function occupied(o){return o&&Object.values(players).some(a=>a.seat===o.id)}
 const lamps4=Array.from({length:2},()=>{let l=new T.PointLight(0xffc375,0,3.8);scene.add(l);return l})
 function warmLights(){
- let nearLights=world.goods.filter(o=>[3,23,25].includes(o.type)&&!o.by&&!o.land)
+ let nearLights=world.goods.filter(o=>[3,23,25,48].includes(o.type)&&!o.off&&!o.by&&!o.land)
  let distance=o=>Math.hypot(o.x-cam.position.x,o.z-cam.position.z)
  nearLights.sort((a,b)=>distance(a)-distance(b))
  lamps4.forEach((l,i)=>{
@@ -963,10 +1363,10 @@ function warmLights(){
 }
 
 function move(p,x,z){
- let a=clamp(x,p.land?-76:-9.9-7*trainLength(),p.land?76:4.28),c=clamp(z,p.land?2.8:-1.33,p.land?66:1.33)
+ let a=clamp(x,p.land?-76:-14.3-10*trainLength(),p.land?76:6.12),c=clamp(z,p.land?2.8:-1.94,p.land?66:1.94)
  if(p.land?passable(a,p.z):cabinFree(p,a,p.z))p.x=a
  if(p.land?passable(p.x,c):cabinFree(p,p.x,c))p.z=c
- if(!p.land&&(p.x< -8.05&&p.x> -10.47||p.x>1.02&&p.x<3.25))p.z=clamp(p.z,-.88,.88)
+ if(!p.land&&(p.x< -11.54&&p.x> -14.94||p.x>1.55&&p.x<4.66))p.z=clamp(p.z,-1.12,1.12)
 }
 function hideWall(m,x,z,w,d){segments.push({m,x,z,w,d})}
 function sight(m,x,z,w,d,p){
@@ -1183,10 +1583,69 @@ function roomFrame8(p){
  }
 }
 
+// The siding and archive use the free strip along the southern cross street.
+const sites87=[],key87=['站长铜钥匙','船坞磁卡','林场银钥匙','风塔门禁卡','天文台钥匙','207 房卡'],room87=['站长密室','海关保税库','守林人阁楼','风场控制室','天文台暗室','旅馆 207']
+const pets87=['橘猫','牧羊犬','仓鼠'],views87=['极光','流星雨','雨后彩虹','海面鲸鱼','萤火虫','云海','樱花雨','列车交会']
+function places87(root,n){
+ let rear=group(root),wall=group(root),roof=group(root),inside=group(root),door=group(root,22,1.75,42),items=[]
+ const make=(g,c,x,y,z,w,h,d,geo=cube)=>b(g,c,x,y+1.74,z,w,h,d,geo)
+ const fence=(g,c,x,z,w,d)=>{make(g,c,x,1.66,z,w,3.32,d);blockUnit(x,z,w,d)}
+ for(let [x,w,d,tone] of [[-22,18,5,[0x794840,0x346371,olive,0x38556d,0x655879,red][n]],[22,9,6,0x596c68]]){
+ let wreck=x<0
+ make(inside,wreck?wood:steel,x,.03,45,w,.065,d)
+ make(roof,tone,x,3.42,45,w+.31,.28,d+.26)
+ make(roof,iron,x,3.61,45,w*.88,.18,d*.74)
+ for(let s of [-1,1]){
+ fence(rear,tone,x+s*w/2,45,.21,d)
+ let len=w/2-1.35,q=x+s*(1.35+len/2)
+ for(let k of [-1,1]){
+ let z=45+k*d/2,face=k===1?rear:wall
+ if(wreck){
+ make(face,tone,q,.67,z,len,1.34,.18);make(face,tone,q,3,z,len,.77,.18)
+ make(face,glass,q,2,z,len,1.36,.084)
+ for(let j=-3;j<=3;j+=1.5)make(face,iron,q+j,2,z,.16,1.49,.22)
+ make(face,brass,q,1.12,z,len,.08,.23)
+ blockUnit(q,z,len,.18)
+ }else fence(face,tone,q,z,len,.25)
+ }
+ make(inside,brass,x+s*1.28,1.6,45-d/2,.1,3.2,.18)
+ if(wreck){
+ for(let j of [-1,1])make(wall,iron,x+s*6+j*.6,.36,42.34,.8,.8,.21,ball)
+ make(inside,0x815747,x+6*s,.48,46.77,4,.94,.97)
+ make(inside,0x563c32,x+6*s,1.14,47.13,4,1.15,.24)
+ }else{
+ for(let j=0;j<4;j++)make(inside,wood,x+s*3.78,.42+j*.67,45,.84,.13,4)
+ for(let j=0;j<12;j++)make(inside,j%3?teal:rust,x+s*3.78,.68+Math.floor(j/4)*.67,43.7+j%4*.82,.57,.44,.67)
+ }
+ }
+ if(!wreck)fence(rear,tone,x,48,2.7,.25)
+ let label=sign(wall,wreck?'遗落号  /  0'+(n+1):room87[n],x,4.77,44.83-d/2,4.8,.95);label.rotation.y=pi
+ }
+ make(inside,iron,-30.37,.69,45,.91,1.32,3.5)
+ for(let i=0;i<4;i++)make(inside,amber,-29.94,1.14,44+i*.61,.09,.21,.29)
+ make(inside,rust,-32,.97,45,1.94,1.96,3.74)
+ for(let x of [-33,-11])make(inside,steel,x,.25,45,.9,.33,2)
+ for(let s of [-1,1])make(inside,iron,-22,.025,45+s*1.2,25,.045,.14)
+ b(door,iron,0,1.55,0,2.73,3.1,.25)
+ for(let y of [.2,2.85])b(door,brass,0,y,-.15,2.64,.12,.1)
+ b(door,amber,.77,1.52,-.19,.29,.38,.12)
+ for(let [x,z,c] of [[-29,45,brass],[-25,45,red],[-16,45,teal],[22,46,brass]]){
+ let g=group(root,x,1.8,z)
+ b(g,c,0,.46,0,1.05,.92,.67)
+ for(let s of [-1,1])b(g,iron,s*.34,.46,0,.09,.98,.71)
+ b(g,0xffdb84,0,1.48,0,.26,.26,.26,cube,0,.785);batch(g);items.push(g)
+ }
+ for(let g of [roof,wall,rear,inside,door])batch(g)
+ sites87[n]={roof,wall,rear,door,items}
+}
+function locked87(x,z){
+ return active&&world?.trip87&&!world.trip87.open&&Math.abs(x-22)<1.74&&Math.abs(z-42)<.53
+}
+
 function buildSector(n){
  let p=group(town),land=group(p),points=plans[n],roofTone=[bricky,rust,olive,0x537896,0x995149,0xa85841][n]
  barriers.length=0;segments.length=0
- b(land,[0x80776b,0x74685e,0x787662,0x918774,0xe5ebef,0x806966][n],0,.84,34.5,155,1.72,64.6)
+ let ground85=b(p,[0x80776b,0x74685e,0x787662,0x918774,0xe5ebef,0x806966][n],0,.84,34.5,155,1.72,64.6)
  b(land,[dust,steel,wood,0x92b1ac,0xc7dee1,bricky][n],0,1.7,5,154,.04,5.6)
  for(let x=-76;x<=76;x+=2)b(land,brass,x,1.724,2.65,1.88,.017,.2)
  for(let z of [24,45]){
@@ -1238,10 +1697,10 @@ function buildSector(n){
  }
  roomModel8(p,land,n,i,x,z)
  }
- local5(p,land,n);outskirts6(p,land,n)
+ local5(p,land,n);outskirts6(p,land,n);places87(p,n)
  batch(land)
  for(let [x,z] of points)blockUnit(x,z,1.51,1.02)
- wornFloor(p,n)
+ platform85(ground85);wornFloor(p,n)
  skins[n]={p,home,stationSign,segments:segments.slice(),barriers:barriers.slice()};return p
 }
 function chest(i){
@@ -1293,17 +1752,17 @@ let color=0,me='0',active=false,host=true,world,players={},views={},objects={},k
 function pick(i){color=i;$('colors').innerHTML=palette.map((v,j)=>'<button class="'+(j===i?'pick':'')+'" style="background:'+v+'" onclick="pick('+j+')"></button>').join('')}
 pick(0)
 function shade(parent,x,y,z,width,depth){
- let m=new T.Mesh(new T.CircleGeometry(1,18),new T.MeshBasicMaterial({color:0x442515,transparent:true,opacity:.23,depthWrite:false}))
+ let m=new T.Mesh(new T.CircleGeometry(1,18),new T.MeshBasicMaterial({map:shadow85,color:0x291a12,transparent:true,opacity:.43,depthWrite:false}))
  m.position.set(x,y,z);m.rotation.x=-pi/2;m.scale.set(width,depth,1);parent.add(m);return m
 }
-shade(scene,0,.21,0,11.5,2.5)
+shade(scene,0,.21,0,16,2.9)
 function furniture(i){
  let g=group(scene),part=(...a)=>b(g,...a)
  if(i===0){part(wood,0,.38,0,1,.76,.66);for(let s of [-1,1])part(brass,s*.34,.38,0,.08,.8,.68);part(dark,0,.81,0,.28,.11,.1)}
  if(i===1||i===6){let w=i===1?1.85:1,c=i===1?0xe89042:0x428779
  part(wood,0,.22,0,w,.4,.85);part(c,0,.51,0,w,.26,.92);part(c,0,.86,-.4,w,.88,.23)
  for(let s of [-1,1])part(c,s*w*.47,.58,0,.19,.58,1);part(cream,.12,.84,-.15,.44,.42,.18,cube,-.24)}
- if(i===2){part(red,0,.22,0,.63,.44,.63,cyl);part(wood,0,.61,0,.1,.6,.1);for(let k=-1;k<=1;k++)part(k?0x378757:0x95bf58,.22*k,1-Math.abs(k)*.13,0,.47,.78,.51,ball,0,-k*.57)}
+ if(i===2){part(red,0,.22,0,.63,.44,.63,cyl);part(0xd58f58,0,.409,0,.725,.104,.725,cyl);part(0x44281e,0,.466,0,.598,.023,.598,cyl);part(brass,0,.133,0,.65,.04,.65,cyl)}
  if(i===3){part(dark,0,.07,0,.63,.14,.63,cyl);part(brass,0,.84,0,.08,1.68,.08,cyl);part(0xffdc94,0,1.58,0,.77,.53,.77,cyl);part(brass,0,1.84,0,.78,.042,.78,cyl);part(brass,0,1.32,0,.79,.044,.79,cyl)}
  if(i===4){part(wood,0,.68,0,1.32,.14,.86);for(let x of [-.52,.52])for(let z of [-.31,.31])part(dark,x,.34,z,.09,.66,.09)}
  if(i===5){part(teal,0,.33,0,.94,.65,.4);part(cream,-.16,.34,.22,.48,.08,.48,cyl,pi/2);part(brass,.26,.3,.24,.17,.1,.17,cyl,pi/2);part(dark,.29,.89,0,.03,.74,.03,cyl,0,-.34)}
@@ -1401,6 +1860,20 @@ if(i===36){
  feet(.629,.268);part(W,0,.572,0,1.45,.887,.64)
  pair(s=>{part(wood,s*.352,.592,.346,.678,.802,.053);part(0x86b2af,s*.352,.63,.381,.569,.51,.036);part(brass,s*.089,.61,.412,.045,.159,.052)})
  part(P,0,1.056,0,1.52,.085,.716)
+}
+if(i===47){
+ part(W,0,.85,0,.67,1.7,.5);part(brass,0,1.4,.27,.61,.1,.61,cyl,pi/2);part(cream,0,1.4,.33,.51,.03,.51,cyl,pi/2)
+ part(iron,0,1.49,.36,.04,.19,.03);part(iron,.06,1.4,.36,.15,.04,.03);part(brass,0,.73,.27,.035,.58,.03);part(brass,0,.45,.27,.21,.21,.08,ball)
+}
+if(i===48){
+ part(steel,0,.1,0,.72,.16,.72,cyl);part(brass,0,.54,0,.08,.88,.08,cyl)
+ part(0xffdb84,0,1,0,.52,.52,.52,ball)
+ for(let j=0;j<14;j++)part(brass,.38*Math.sin(j*.449),1+.21*Math.sin(j*.449),.38*Math.cos(j*.449),.08,.08,.08,ball)
+}
+if(i===49){
+ part(wood,0,.09,0,1.14,.18,.91);part(0xcc674c,0,.21,.04,1,.22,.82,ball)
+ for(let x of [-.5,.5])part(cream,x,.21,0,.14,.24,.91)
+ part(cream,0,.23,-.4,1,.28,.13)
 }
 if(i===37){
  feet(.32,.28,.14);part(cream,0,1.036,0,.872,1.892,.761)
@@ -1527,6 +2000,153 @@ Object.assign(recipes,{
  34:{9:4,10:3,30:2},35:{9:1,33:2},36:{9:2,28:2,30:1},37:{11:1,12:2,29:1,31:1},38:{7:1,12:1,32:2},39:{7:1,28:1,31:1,32:1},
  40:{0:1,9:2,33:1},41:{9:2,32:2,33:1},42:{7:2,8:1,29:1},43:{12:1,13:1,28:2,30:1},44:{11:1,14:1,29:1,31:2},45:{7:2,15:1,28:1,31:2}
 })
+names.push('燃料罐');prices.push(0)
+names.push('遗落号站钟','星轨灯','宠物窝');prices.push(150,180,24)
+dims.length=47;dims.push([.81,.64],[.87,.87],[1.18,.99])
+groups4[3].push(49);recipes[49]={9:1,10:2}
+const fuel83=46
+const themes83=[
+ ['北线经典','#326767','#e2b66f','胡桃木 · 黄铜饰边',0xffce96],
+ ['森野温室','#386b50','#a9cc7b','垂藤 · 叶片地毯',0xd2ffbc],
+ ['星夜观测','#283a68','#94c5f6','星轨 · 蓝色灯带',0xb0cdff],
+ ['暮色茶屋','#903e35','#ffbf7f','纸灯笼 · 樱花纹',0xffae69],
+ ['海岸假日','#236682','#91e5dc','救生圈 · 浪花纹',0xb0f3ff],
+ ['工业工坊','#504c45','#f3a74b','齿轮 · 警示条纹',0xffce7a]]
+const flower83=[['雏菊',0xffefcb],['虞美人',0xff6249],['矢车菊',0x899cff],['向日葵',0xffc536]]
+const tools83={16:'休息',34:'休息',17:'收纳',36:'收纳',40:'收纳',37:'冷饮',24:'监控',18:'手册',38:'洗漱',44:'街机',2:'种花',3:'灯光',5:'音乐',20:'工坊',23:'炉火',25:'缸灯',26:'报时',27:'工坊',39:'咖啡',42:'音乐',43:'观景',45:'线路'}
+const seam83=x=>Math.round((-x-5)/10)
+function crosses83(x,width,n){
+ let j=seam83(x)
+ return j>=0&&j<=n&&Math.abs(x+5+10*j)<width/2+.37
+}
+function migrate83(w,p){
+ if(w.layout83!==undefined)return
+ if(!Array.isArray(w.bank)||w.bank.length!==46||!Array.isArray(w.goods)||!w.tech||!Array.isArray(w.boxes)||!Array.isArray(w.boxes[0]?.slots))return
+ w.layout83=1;w.bank.push(0);w.fuel=50;w.themes=Array(2+w.tech[0]).fill(0)
+ w.boxes[0].slots.unshift(46,46)
+ for(let i of [2,6,12,17,22])w.boxes[i].slots.push(46)
+ if(!p.land){p.x*=10/7;p.z*=1.22;if(p.x>4.5)p.z=clamp(p.z,-.6,.6)}
+ w.goods=w.goods.filter(o=>{
+ if(!isF(o.type))return true
+ o.x*=10/7;o.z*=1.22
+ let [sx,sz]=size(o.type,Math.round(o.rot/(pi/2)));if(crosses83(o.x,sx,w.tech[0])||o.x+sx/2>4.45||(crosses83(o.x,sx+1.4,w.tech[0])&&Math.abs(o.z)<.8+sz/2)){
+ w.bank[o.type]++;if(p.seat===o.id)p.seat=0;return false
+ }
+ return true
+ })
+ if(!p.land&&crosses83(p.x,.4,w.tech[0]))p.z=0
+}
+function command83(cmd){
+ cmd.run=world.run
+ if(host)manage(me,cmd)
+ else send(dc,{run:world.run,pos:pose(players[me]),cmd})
+}
+function fuelInfo83(){
+ closeBox();cinema=0
+ modal('<div class="row between"><h2>燃料站</h2><button onclick="closeBox()">返回</button></div><div id="tank83"></div><p>每 10 米用 1 升，一站 45 升。站台 01 号箱有两罐，货运箱和远郊补给箱也有燃料。取出后直接存入共享仓库。</p><p>多站直达会在低油量时自动使用库存燃料罐。燃料耗尽会停车。补给后到车头重新发车，尸潮不会停下。</p>')
+ updateTank83()
+}
+function updateTank83(){
+ let a=$('tank83')
+ if(!a||$('modal').hidden)return
+ let w=world,n=w.bank[fuel83],litres=Math.ceil(w.fuel*10-1e-6)/10,need=Math.ceil((remaining85(w))/10-1e-6),land=players[me].land
+ let key=[litres,n,land,need,w.plan85].join()
+ if(a.dataset.key===key)return
+ a.dataset.key=key
+ a.innerHTML='<div class="tank83">'+icon(46)+'<div><b>'+litres+' / 100 L</b>　库存 '+n+' 罐<progress max="100" value="'+w.fuel+'"></progress>剩余约 '+Math.floor(w.fuel*10+1e-6)+' 米 · 到终点需 '+need+' L</div></div><button class="red" '+(land||!n||w.fuel>75.000001?'disabled':'')+' onclick="command83({op:&quot;refill&quot;})">'+(land?'上车后可加油':!n?'先去宝箱取燃料':w.fuel>75.000001?'油箱空间不足 25 L':'加入一罐　＋25 L')+'</button>'
+}
+function fuelHud83(){
+ let w=world,p=players[me],low=(w.fuel+(w.passed85+w.plan85.length>1?25*w.bank[46]:0))*10+1e-6<remaining85(w)
+ labelM('oil83','⛽ '+Math.ceil(w.fuel*10-1e-6)/10+' L · '+w.bank[46]+' 罐'+(low?(w.bank[46]?' › 加油':' › 搜箱'):''))
+ $('oil83').classList.toggle('low83',low)
+ $('oil83').style.setProperty('--level',w.fuel+'%')
+ updateTank83()
+ let part=clamp(Math.round(-p.x/10),0,trainLength()+1)
+ let coffee=w.coffee>w.elapsed?' · ☕ '+Math.ceil(w.coffee-w.elapsed)+'s':''
+ labelM('car83',(p.land?'':p.x>4.18?'驾驶室':'0'+(part+1)+' · '+themes83[w.themes[part]][0])+coffee+(w.rail86.clean>w.elapsed?' · 清爽 '+Math.ceil(w.rail86.clean-w.elapsed)+'s':''))
+}
+function chooseTheme83(){
+ let level=world.tech[0]
+ if(level>=4)return
+ closeBox()
+ modal('<div class="row between"><h2>第 '+(3+level)+' 节车厢 · 选择主题</h2><button onclick="upgrades6()">取消</button></div><p>本次只装饰新车厢，已有车厢保留原样。任选一种，费用相同。</p><div class="themes83">'+themes83.map(([name,c,d,desc],j)=>'<button data-theme="'+j+'" style="--wall:'+c+';--edge:'+d+'"><div><i></i><i></i><i></i></div><b>'+name+'</b><small>'+desc+'</small></button>').join('')+'</div><button class="upgrade6 red" id="confirm83" disabled>请选择一种主题</button>')
+ for(let btn of $('card').querySelectorAll('[data-theme]'))btn.onclick=()=>{
+ let i=Number(btn.dataset.theme)
+ for(let b of $('card').querySelectorAll('[data-theme]'))b.classList.toggle('sel83',b===btn)
+ let ok=$('confirm83');ok.disabled=false;ok.textContent='确认升级 · '+themes83[i][0]
+ ok.onclick=()=>{ok.disabled=true;command83({op:'train',t:0,level,theme:i});upgrades6()}
+ }
+}
+function interactive83(p){
+ if(!p||p.land||p.seat)return null
+ return world.goods.filter(o=>tools83[o.type]&&!o.land&&!o.by&&Math.hypot(o.x-p.x,o.z-p.z)<2.25&&Math.round(-o.x/10)===Math.round(-p.x/10)).sort((a,b)=>Math.hypot(a.x-p.x,a.z-p.z)-Math.hypot(b.x-p.x,b.z-p.z))[0]
+}
+function growth83(o){
+ return o.plant?clamp((world.elapsed-o.plant.at+(o.plant.water?25:0))/60,0,1):0
+}
+function interact83(o){
+ if(!o)return note('走近盆栽、灯或其他互动家具')
+ let t=o.type
+ if([16,34,17,36,40,37,24,18,38,44].includes(t)){focus86=o.id;return extraUse86(t)}
+ if([3,23,25].includes(t))return command83({op:'use83',obj:o.id,action:'light'})
+ if(t===5||t===42){music5(true);return note('音乐 · '+$('vol5').textContent)}
+ if(t===20||t===27)return workshop()
+ if(t===26)return note($('climate8').textContent)
+ if(t===39)return command83({op:'use83',obj:o.id,action:'coffee'})
+ if(t===43)return toggle5(1)
+ if(t===45)return map5()
+ if(t!==2)return
+ closeBox()
+ modal('<div class="row between"><h2>窗边花园</h2><button onclick="closeBox()">返回</button></div><div id="pot83" data-obj="'+o.id+'"></div>')
+ drawPot83()
+}
+function drawPot83(){
+ let el=$('pot83')
+ if(!el||$('modal').hidden)return
+ let o=world.goods.find(v=>v.id===+el.dataset.obj&&v.type===2)
+ if(!o)return closeBox()
+ let n=growth83(o),a=o.plant,key=JSON.stringify([Math.floor(n*100),Math.ceil((1-n)*60),a])
+ if(el.dataset.key===key)return
+ el.dataset.key=key
+ let h=a?'<p>正在种植 · '+flower83[a.kind][0]+'　'+Math.floor(n*100)+'%</p><progress value="'+n+'" max="1"></progress>'+(n>=1?'<p>已经开花！可以留作装饰，或者采花腾出花盆。</p><button class="red" data-action="pick">采花 · 全队 +12 物资点</button>':a.water?'<p>已浇水 · 还有 '+Math.ceil((1-n)*60)+' 秒开花</p>':'<button data-action="water">浇水 · 缩短 25 秒</button>'):'<p>花盆自带种子。种下后 60 秒开花，可以浇水一次。</p><div class="flowers83">'+flower83.map(([s,c],i)=>'<button data-action="plant" data-kind="'+i+'"><span style="color:#'+c.toString(16)+'">✿</span>'+s+'</button>').join('')+'</div>'
+ if(a&&el.dataset.phase===String(n>=1)+'/'+a.water){
+ let bar=el.querySelector('progress');if(bar){bar.value=n;el.querySelector('p').textContent='正在种植 · '+flower83[a.kind][0]+'　'+Math.floor(n*100)+'%';if(a.water&&n<1)el.querySelectorAll('p')[1].textContent='已浇水 · 还有 '+Math.ceil((1-n)*60)+' 秒开花';return}
+ }
+ el.dataset.phase=a?String(n>=1)+'/'+a.water:'empty';el.innerHTML=h
+ for(let b of el.querySelectorAll('button'))b.onclick=()=>{command83({op:'use83',obj:o.id,action:b.dataset.action,kind:+b.dataset.kind});closeBox()}
+}
+function do83(id,c){
+ let w=world,p=players[id]
+ if(p.land||c.run!==w.run)return
+ if(c.op==='refill'){
+ if(w.fuel>75.000001||!w.bank[46])return msg(id,'请检查油箱余量和库存')
+ w.fuel=Math.min(100,w.fuel+25);w.bank[46]--;save()
+ for(let k in players)msg(k,'已加油 25 L · 余量 '+Math.ceil(w.fuel*10-1e-6)/10+' L')
+ return
+ }
+ let o=w.goods.find(v=>v.id===c.obj&&!v.land&&!v.by)
+ if(!o||Math.hypot(o.x-p.x,o.z-p.z)>2.45||Math.round(-o.x/10)!==Math.round(-p.x/10))return msg(id,'请靠近家具')
+ if(o.type===2){
+ let g=growth83(o)
+ if(c.action==='plant'&&!o.plant&&Number.isInteger(c.kind)&&flower83[c.kind]){
+ o.plant={kind:c.kind,at:w.elapsed,water:false};w.armed=true;msg(id,flower83[c.kind][0]+' 已播种')
+ }else if(c.action==='water'&&o.plant&&g<1&&!o.plant.water){o.plant.water=true;msg(id,'已浇水 · 生长加快')}
+ else if(c.action==='pick'&&g>=1){delete o.plant;w.credit+=12;msg(id,'收获鲜花 · +12 物资点')}
+ else return
+ }else if(o.type===38&&c.action==='wash'){
+ if(w.rail86.clean>w.elapsed)return msg(id,'清爽效果中')
+ w.rail86.clean=w.elapsed+60;msg(id,'洗漱完毕 · 全队 60 秒移速 +12%')
+ }else if(o.type===37&&c.action==='drink'){
+ if(w.coffee>w.elapsed)return msg(id,'已享用饮品')
+ w.coffee=w.elapsed+30;msg(id,'冰饮 · 全队 30 秒跑速 +20%')
+ }else if([3,23,25].includes(o.type)&&c.action==='light'){o.off=!o.off;msg(id,names[o.type]+(o.off?'已关闭':'已点亮'))}
+ else if(o.type===39&&c.action==='coffee'){
+ if(w.coffee>w.elapsed)return msg(id,'咖啡效果还剩 '+Math.ceil(w.coffee-w.elapsed)+' 秒')
+ w.coffee=w.elapsed+45;msg(id,'热咖啡 · 全队 45 秒跑速 +20%')
+ }else return
+ save()
+}
+
 const speeds6=[12,15,18,21,24]
 const tech4=[
  [['轻型牵引','加挂第 3 节客车厢',{9:3,12:2,8:1},45],
@@ -1542,6 +2162,7 @@ const sum6=(f=()=>true)=>world.bank.reduce((s,n,i)=>s+(f(i)?n:0),0)
 const canPay=(bill,price=0)=>world.credit>=price&&Object.entries(bill).every(([i,n])=>world.bank[i]>=n)
 let work=null,shelfPage=0
 function sendCraft(op,t){
+ if(op==='train'&&t===0)return chooseTheme83()
  let cmd={op,t,level:world.tech[t]}
  if(host)manage(me,cmd);else send(dc,{pos:pose(players[me]),cmd})
 }
@@ -1554,16 +2175,17 @@ function buildRecipe(id,cmd){
  }
  if(p.land)return msg(id,'请先回车')
  let item=cmd.op==='craft'&&isF(i),mod=cmd.op==='train'&&i>=0&&i<3&&w.tech[i]===cmd.level&&tech4[i][cmd.level]
+ if(mod&&i===0&&(!Number.isInteger(cmd.theme)||!themes83[cmd.theme]))return msg(id,'请先选择新车厢主题')
  if(!item&&!mod)return msg(id,'该项目已更新')
- if(mod&&(w.speed||w.throttle||w.d))return msg(id,'请在车站停稳后改装')
+ if(mod&&(busy85(w)))return msg(id,'请在车站停稳后改装')
  let bill=item?recipes[i]:mod[2],price=item?0:mod[3]
  if(!bill||!canPay(bill,price))return msg(id,'共享仓库材料不足')
  for(let [t,n] of Object.entries(bill))w.bank[t]-=n
  w.credit-=price
  if(item)w.bank[i]++
- else{w.tech[i]++;if(i===0)w.tech[1]=w.tech[0]}
+ else{w.tech[i]++;if(i===0){w.tech[1]=w.tech[0];w.themes.push(cmd.theme)}}
  save()
- for(let k in players)msg(k,item?names[i]+' 已制作入库 · 在创造模式摆放':'改装完成 · '+mod[0])
+ for(let k in players)msg(k,item?names[i]+' 已制作入库 · 在创造模式摆放':'改装完成 · '+mod[0]+(i===0?' · '+themes83[cmd.theme][0]:''))
 }
 const bill6=(bill,cost)=>'<div class="needs6">'+Object.entries(bill).map(([j,n])=>'<span class="'+(world.bank[j]<n?'lack6':'')+'">'+icon(+j)+names[j]+'<b>'+world.bank[j]+' / '+n+'</b></span>').join('')+(cost?'<span class="'+(world.credit<cost?'lack6':'')+'">♦ 物资点<b>'+world.credit+' / '+cost+'</b></span>':'')+'</div>'
 function upgrades6(t=0){
@@ -1572,7 +2194,7 @@ function upgrades6(t=0){
 }
 function showRail6(i){
  const l=trainLength(),w=world,a=w.tech[i],n=tech4[i][a],car=i===0
- let full=!n,blocked=players[me].land||w.d||w.speed||w.throttle
+ let full=!n,blocked=players[me].land||busy85(w)
  let h='<div class="between row"><h2>列车升级　<small>Lv. '+(l+1)+' / 5</small></h2><button onclick="closeBox()">关闭</button></div>'
  h+='<div class="rail6">'+[0,1,2,3,4].map(v=>'<div class="'+(v===l?'now6':v<l?'past6':'')+'"><small>'+(v===l?'当前':v<l?'已完成':'Lv. '+(v+1))+'</small><b>'+(v+2)+' 节</b>'+km6(v)+' km/h</div>').join('')+'</div>'
  h+='<div class="row nav6"><button class="'+(car?'red':'')+'" onclick="workSelect(0)">整车升级</button><button class="'+(!car?'red':'')+'" onclick="workSelect(2)">货运改装 '+w.tech[2]+'/2</button><button onclick="bag()">列车仓库</button></div>'
@@ -1580,9 +2202,9 @@ function showRail6(i){
  else{
  let [title,desc,bill,cost]=n,ok=canPay(bill,cost)
  h+='<h3>'+title+'　<span>'+desc+(car?'　·　'+km6(l)+' → '+km6(l+1)+' km/h':'')+'</span></h3>'+bill6(bill,cost)
- h+='<button class="red upgrade6" '+(blocked||!ok?'disabled':'')+' onclick="sendCraft(&quot;train&quot;,'+i+')">'+(blocked?'靠站并上车后可以升级':!ok?'材料不足，红色为缺少的物资':car?'升级至 Lv. '+(l+2)+'　＋ 1 节车厢':'安装货运改装')+'</button>'
+ h+='<button class="red upgrade6" '+(blocked||!ok?'disabled':'')+' onclick="sendCraft(&quot;train&quot;,'+i+')">'+(blocked?'靠站并上车后可以升级':!ok?'材料不足，红色为缺少的物资':car?'升级至 Lv. '+(l+2)+'　·　选择车厢主题 →':'安装货运改装')+'</button>'
  }
- h+='<div class="tip6">消耗共享仓库中的材料和物资点。每次整车升级增加 7 米可装修空间，并提高极速、加速和制动能力。</div>'
+ h+='<div class="tip6">消耗共享仓库中的材料和物资点。每次整车升级增加 10 米可装修空间，可单独选择主题，并提高极速、加速和制动能力。</div>'
  $('card').innerHTML=h
 }
 function makeAt6(i){
@@ -1598,7 +2220,7 @@ function workshop(tab=0){
 function workSelect(i){work.sel=i;work.stamp='';drawWork()}
 function drawWork(){
  if(!work||$('modal').hidden)return
- let w=world,{tab,sel:i}=work,key=JSON.stringify([w.tech,w.bank,w.credit,!!(w.speed||w.d||w.throttle),players[me].land])
+ let w=world,{tab,sel:i}=work,key=JSON.stringify([w.tech,w.bank,w.credit,!!(busy85(w)),players[me].land])
  if(work.stamp===key)return
  work.stamp=key
  if(tab===5)return showRail6(i)
@@ -1612,12 +2234,13 @@ function drawWork(){
  h+='</div></div><p class=foot4>数量为库存 / 消耗。在仓库中查看材料的用途。两位玩家共享材料和家具。</p>'
  $('card').innerHTML=h
 }
+function shelf87(i){return i===4?[...groups4[i],47,48]:groups4[i]}
 function paintShelf(){
  let str=world.bank.join('/')+'-'+choice+'-'+shelfPage
  if(str===shelfKey)return
  shelfKey=str
  $('page4').textContent=tabs6[shelfPage]+'  '+(shelfPage+1)+'/5'
- $('shelf').innerHTML=groups4[shelfPage].map(i=>'<button class="'+(choice===i?'sel':'')+'" '+(world.bank[i]?'':'disabled')+' onclick="choose('+i+')">'+icon(i)+names[i]+' ×'+world.bank[i]+'</button>').join('')
+ $('shelf').innerHTML=shelf87(shelfPage).map(i=>'<button class="'+(choice===i?'sel':'')+'" '+(world.bank[i]?'':'disabled')+' onclick="choose('+i+')">'+icon(i)+names[i]+' ×'+world.bank[i]+'</button>').join('')
 }
 function page4By(d){shelfPage=(shelfPage+5+d)%5;choose(0)}
 let focusCar6=-1
@@ -1632,10 +2255,11 @@ function size(t,a){let [x,z]=dims[t];return a%2?[z,x]:[x,z]}
 function fits(w,t,x,z,a,skip){
  if(!isF(t)||![x,z].every(Number.isFinite)||!Number.isInteger(a)||a<0||a>3)return false
  let [sx,sz]=size(t,a)
- if(x-sx/2< -10.18-7*trainLength()||x+sx/2>3.25||Math.abs(z)+sz/2>1.82)return false
+ if(x-sx/2< -14.55-10*trainLength()||x+sx/2>4.45||Math.abs(z)+sz/2>2.24||crosses83(x,sx,trainLength()))return false
  function overlaps(u,v,dx,dz){return Math.abs(u-x)<(dx+sx)*.5+.024&&Math.abs(z-v)<(dz+sz)*.5+.024}
- for(let u of [-9.28,2.1])for(let v of [-1.55,1.55])if(overlaps(u,v,1.85,.86))return false
- for(let u of [0,-7,-14,-21,-28,-35])if(overlaps(u,1.5,1.65,.78))return false
+ for(let u of [-13.26,3])for(let v of [-1.88,1.88])if(overlaps(u,v,2.67,1.06))return false
+ for(let u of [0,-10,-20,-30,-40,-50])if(overlaps(u,1.45,2.12,1.85))return false
+ for(let j=0;j<=trainLength();j++)if(overlaps(-5-j*10,0,2.1,1.58))return false
  return !w.goods.some(o=>!o.by&&!o.land&&o.id!==skip&&isF(o.type)&&overlaps(o.x,o.z,...size(o.type,Math.round(o.rot/(Math.PI/2)))))
 }
 function editReply(id,ok,s){
@@ -1655,6 +2279,7 @@ function applyEdit(id,c){
  if(occupied(old))return no('有人坐在这里，请等对方起身')
  if(c.op==='pack'){
  if(!old)return no('请先选中车内家具')
+ if(old.plant)return no('等花开后先采花，再收回盆栽')
  w.bank[old.type]++;w.goods.splice(w.goods.indexOf(old),1)
  }else{
  if(!old&&!(w.bank[c.t]>0))return no('这件家具已经被取走了')
@@ -1675,7 +2300,7 @@ function commitEdit(op='place'){
 function choose(t,o=null){
  if(!editing||pendingBuild)return
  if(ghost){editGroup.remove(ghost);ghost.traverse(m=>{if(m.isMesh){m.material.dispose();if(m.isInstancedMesh)m.dispose()}});ghost=null}
- if(t)shelfPage=groups4.findIndex(a=>a.includes(t));choice=t;fromId=o?.id||0;revision=o?.rev||0;angle=o?Math.round(o.rot/(pi/2))%4:0
+ if(t)shelfPage=t===47||t===48?4:groups4.findIndex(a=>a.includes(t));choice=t;fromId=o?.id||0;revision=o?.rev||0;angle=o?Math.round(o.rot/(pi/2))%4:0
  if(o)aim={x:o.x,z:o.z}
  $('placeM').disabled=$('cancelM').disabled=!choice;$('packIt').disabled=!o;$('turnIt').disabled=!choice
  $('editStatus').textContent=t?names[t]+'　·　拖动预览 · 绿色时点放置':world.bank.some((q,t)=>isF(t)&&q>0)?'选择下方库存，或点击车内家具移动':'仓库暂无家具 · 去站台搜箱，或点击车内家具收回'
@@ -1689,7 +2314,7 @@ function enterBuild(t=0){
  if(players[me].land)return note('回到列车再进入创造模式')
  if(players[me].seat)return note('请先点起身')
  
- closeBox();cinema=0;editing=true;focusCar6=clamp(Math.round(-players[me].x/7),0,trainLength()+1);players[me].design=true;if(!host)send(dc,{design:true,run:world.run});editGroup.visible=true;pendingBuild=false;keys={};drag=false
+ pcRelease();closeBox();cinema=0;editing=true;focusCar6=clamp(Math.round(-players[me].x/10),0,trainLength()+1);players[me].design=true;if(!host)send(dc,{design:true,run:world.run});editGroup.visible=true;pendingBuild=false;keys={};drag=false
  $('hud').hidden=true;$('studio').hidden=false;choose(isF(t)&&world.bank[t]>0?t:0)
 }
 function exitBuild(){
@@ -1715,18 +2340,18 @@ function hitEdit(e){
 }
 function spin(){angle=(angle+1)%4}
 function car6(step){
- let nearest=clamp(Math.round(-players[me].x/7),0,trainLength()+1)
+ let nearest=clamp(Math.round(-players[me].x/10),0,trainLength()+1)
  if(!step)focusCar6=focusCar6<0?nearest:-1
  else focusCar6=clamp((focusCar6<0?nearest:focusCar6)+step,0,trainLength()+1)
- if(focusCar6>=0)aim={x:-focusCar6*7,z:0}
+ if(focusCar6>=0)aim={x:-focusCar6*10,z:0}
 }
 function renderEdit(){
  $('overview6').textContent=focusCar6<0?'放大车厢':'第 '+(focusCar6+1)+' 节 · 看全列'
  $('back6').disabled=focusCar6===trainLength()+1
  $('next6').disabled=focusCar6===0
- let span=focusCar6<0?Math.max(16+trainLength()*7,10.1*cam.aspect):Math.max(9,8.3*cam.aspect),height=span/cam.aspect
+ let span=focusCar6<0?Math.max(22+trainLength()*10,11*cam.aspect):Math.max(11.5,10*cam.aspect),height=span/cam.aspect
  Object.assign(planCam,{left:-span/2,right:span/2,top:height/2,bottom:-height/2})
- let mid=-3.5*(trainLength()+1);meshFloor.scale.x=1+trainLength()/2;meshFloor.position.x=mid;if(focusCar6>=0)mid=-focusCar6*7;planCam.position.set(mid,23,3);planCam.lookAt(mid,1.75,0);let dyM=height*(innerHeight-$('studio').lastElementChild.getBoundingClientRect().top-$('studio').firstElementChild.getBoundingClientRect().bottom)/(2*innerHeight);planCam.top-=dyM;planCam.bottom-=dyM;planCam.updateProjectionMatrix();planCam.updateMatrixWorld()
+ let mid=-5*(trainLength()+1);meshFloor.scale.x=(20+trainLength()*10)/14;meshFloor.scale.z=.34;meshFloor.position.x=mid;if(focusCar6>=0)mid=-focusCar6*10;planCam.position.set(mid,23,3);planCam.lookAt(mid,1.75,0);let dyM=height*(innerHeight-$('studio').lastElementChild.getBoundingClientRect().top-$('studio').firstElementChild.getBoundingClientRect().bottom)/(2*innerHeight);planCam.top-=dyM;planCam.bottom-=dyM;planCam.updateProjectionMatrix();planCam.updateMatrixWorld()
  for(let w of walls)w.visible=false
  for(let c of caps)c.visible=false
  topShell.visible=false
@@ -1750,7 +2375,7 @@ function stock(w){
  w.boxes=plans[city8(w)].map((_,i)=>{
  let pool=i<5?[9,9,9,7,10,10,12]:i<9?[7,8,8,11,12,12,13]:[8,11,12,13,14,15]
  let slots=Array.from({length:i===0?2:4},()=>roll(pool))
- if(i===0)slots.unshift(0,9,9);if(i===0||i===4||i===7)slots.push(extra5[city8(w)])
+ if(i===0)slots.unshift(46,46,0,9,9);if([2,6,12,17,22].includes(i)||i>0&&Math.random()<.12)slots.push(46);if(i===1)slots.push(2);if(i===0||i===4||i===7)slots.push(extra5[city8(w)])
  if(i===1)slots.push(10,9,30);if(i===2)slots.push(29);if(i===3)slots.push(32);if(i===4)slots.push(33);if(i===5)slots.push(28);if(i===6)slots.push(31)
  if(i===2)slots.push(7,11)
  if(i===5||i===6)slots.push(8,12)
@@ -1766,7 +2391,7 @@ function stock(w){
  return {seen:false,slots}
  })
 }
-function fresh(){let w={path8:"0",next8:-1,run:1,dead:false,armed:false,elapsed:0,front:-540,stop:0,d:0,speed:0,seq:0,score:0,goods:[],bank:Array(names.length).fill(0),tech:[0,0,0],shipped:0,throttle:0,credit:0,up:0};stock(w);return w}
+function fresh(){let w={trip87:new87(),rail86:state86(),plan85:"",passed85:0,fuel:50,layout83:1,themes:[0,0],path8:"0",next8:-1,run:1,dead:false,armed:false,elapsed:0,front:-540,stop:0,d:0,speed:0,seq:0,score:0,goods:[],bank:Array(names.length).fill(0),tech:[0,0,0],shipped:0,throttle:0,credit:0,up:0};stock(w);return w}
 const capacity=()=>8+4*world.up
 function nearestBox(p){
  if(!p.land)return -1
@@ -1790,6 +2415,15 @@ function search(id,bx){
 function manage(id,cmd){
  let p=players[id],w=world
  if(!p||!cmd||w.dead)return
+ if(cmd.op==='trip87')return handle87(id,cmd)
+ if(cmd.op==='rest86'){
+ let bed=w.goods.find(o=>o.id===cmd.obj&&[16,34].includes(o.type)&&!o.land&&!o.by)
+ if(!bed||p.land||p.seat||p.design||cmd.run!==w.run||Math.hypot(p.x-bed.x,p.z-bed.z)>2.3)return
+ if(occupied(bed))return msg(id,'床位有人')
+ p.seat=bed.id;p.side=0;return msg(id,'休息中 · 移动即可起身')
+ }
+ if(cmd.op==="rail86")return handle86(id,cmd)
+ if(cmd.op==='refill'||cmd.op==='use83')return do83(id,cmd)
  if(['craft','train','freight'].includes(cmd.op))return buildRecipe(id,cmd)
  if(cmd.op==='place'||cmd.op==='pack')return applyEdit(id,cmd)
  if(!Number.isInteger(cmd.t)||cmd.t< -1||cmd.t>=names.length)return
@@ -1803,7 +2437,8 @@ function manage(id,cmd){
  if(cmd.op==='take'){
  for(let v of [...arr]){
  if(t!==-1&&v!==t)continue
- if(isF(v)){w.bank[v]++;w.credit+=prices[v];msg(id,names[v]+' 已存入共享仓库　·　车上在创造模式摆放')}
+ if(v===46){w.bank[46]++;msg(id,'燃料罐已入库 · 点左上角油量加油')}
+ else if(isF(v)){w.bank[v]++;w.credit+=prices[v];msg(id,names[v]+' 已存入共享仓库　·　车上在创造模式摆放')}
  else {if(p.bag.length>=capacity())continue;p.bag.push(v)}
  arr.splice(arr.indexOf(v),1)
  if(t!==-1)break
@@ -1838,9 +2473,11 @@ function displayBank6(){
  if(i===-1)h+=bankTab6===1?'还没有家具。搜箱或在工坊制作后，家具会存进这里。':'还没有材料。下车搜箱，回到站台按 Q 上车，整包自动入库。'
  else{
  h+='<h3>'+names[i]+'　× '+w.bank[i]+'</h3>'
- if(isF(i)){
+ if(i===46){h+='<p>每罐 25 L。01 号箱保底两罐。</p><button onclick="fuelInfo83()">查看油箱 / 加油</button>'}
+ else if(isF(i)){
  h+='进入创造模式摆放。选中车内家具后，按 收回仓库。'
- if(!p.land)h+='<button class=red onclick="enterBuild('+i+')">摆放家具</button><button onclick="makeAt6('+i+')">查看配方</button>'
+ if(!p.land&&(i===47||i===48))h+='<button class=red onclick="enterBuild('+i+')">摆放限定家具</button>'
+ else if(!p.land)h+='<button class=red onclick="enterBuild('+i+')">摆放家具</button><button onclick="makeAt6('+i+')">查看配方</button>'
  }else{
  h+='<small>'+source6(i)+'</small><p>可用于</p>'
  if(i===0)h+='<small>入库自动计入行李委托</small>'
@@ -1933,12 +2570,16 @@ function icon(t){
  if(t===42)s=rect(21,44,57,18,rust)+line('M32 45V26L68 11V39L32 30',gold)+rect(42,50,15,6,tan)
  if(t===43)s=line('M29 64L50 34L70 64M50 34V64')+rotate(-24,rect(22,20,53,18,pale)+rect(68,16,11,26,steel))
  if(t===44)s=rect(30,9,41,56,rust)+rect(35,17,31,22,aqua)+rect(26,41,49,9,steel)+dot(59,46,3,gold)
+ if(t===47)s=rect(30,6,40,60,rust)+dot(50,24,14,tan)+line('M50 14V24H59M50 40V55')+dot(50,55,6,gold)
+ if(t===48)s=rect(29,59,42,6,steel)+rect(47,30,6,30,gold)+dot(50,25,17,tan)+line('M20 33L80 17',gold)
+ if(t===49)s=rect(16,30,68,28,tan)+rect(24,32,52,17,rust,8)
+ if(t===46)s=rect(29,7,38,19,steel,5)+rect(36,11,23,9,ink,3)+rect(65,12,12,13,gold)+rect(22,19,56,46,rust,6)+rect(26,24,48,36,'#ed8330',3)+line('M50 29Q68 50 50 55Q32 50 50 29',ink)+line('M30 29L40 37M70 29L60 37M30 56L40 47M70 56L60 47')
  if(t===45)s=rect(13,13,74,40,steel)+rect(19,18,62,29,aqua)+line('M22 38L40 25L57 36L72 25')+rect(23,54,53,9,tan)
  return '<svg aria-label="'+names[t]+'" viewBox="0 0 100 74" class="lootPic"><ellipse cx="50" cy="65" rx="33" ry="4" fill="#0004"/><g stroke="'+ink+'" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+s+'</g></svg>'
 }
 function tile(t,op='',count=0){
  let action=op==='build'?'enterBuild('+t+')':op?'lootCmd(\''+op+'\','+t+')':''
- return '<button class="tile q'+rank(t)+'" '+(action?'onclick="'+action+'"':'disabled')+'><small>'+quality[rank(t)]+'　'+(t?'♦ '+prices[t]:'★')+'</small>'+icon(t)+names[t]+(count?' ×'+count:'')+(op==='take'&&isF(t)?'<span>直接入库</span>':'')+'</button>'
+ return '<button class="tile q'+rank(t)+'" '+(action?'onclick="'+action+'"':'disabled')+'><small>'+quality[rank(t)]+'　'+(t===46?'25 L':t?'♦ '+prices[t]:'★')+'</small>'+icon(t)+names[t]+(count?' ×'+count:'')+(op==='take'&&(isF(t)||t===46)?'<span>直接入库</span>':'')+'</button>'
 }
 function drawLoot(){
  if(!inspect||$('modal').hidden)return
@@ -1954,8 +2595,8 @@ function drawLoot(){
  if(bx===-2)return displayBank6()
  let h='<div class="row between"><h2>'+(box?(indoor8.includes(bx)?shops8[kind8(city8(w),bx)]:bx>=13?area6[city8(w)][+(bx>=18)]:['站台箱','货运箱','加固箱'][bx>=9?2:bx>=5?1:0])+'　'+String(bx+1).padStart(2,'0'):p.land?'随身背包':'列车仓库')+'</h2><button onclick="closeBox()">关闭</button></div>'
  if(box){
- h+='<p>'+(ready?n?'家具直接存入共享仓库。其他物品放进背包，可点尽量装入。':'箱子已经空了。':'正在翻找…')+'</p><div class=grid>'+box.slots.map((v,i)=>i<seen?tile(v,ready?'take':''):'<div class=unknown>···</div>').join('')+'</div>'
- if(ready&&n)h+='<button class=red '+(p.bag.length>=capacity()&&!box.slots.some(isF)?'disabled':'')+' onclick="lootCmd(\'take\',-1)">尽量装入</button>'
+ h+='<p>'+(ready?n?'燃料和家具直接存入共享仓库。其他物品放进背包，可点尽量装入。':'箱子已经空了。':'正在翻找…')+'</p><div class=grid>'+box.slots.map((v,i)=>i<seen?tile(v,ready?'take':''):'<div class=unknown>···</div>').join('')+'</div>'
+ if(ready&&n)h+='<button class=red '+(p.bag.length>=capacity()&&!box.slots.some(v=>v===46||isF(v))?'disabled':'')+' onclick="lootCmd(\'take\',-1)">尽量装入</button>'
  }
  if(p.land)h+='<p>背包　'+p.bag.length+' / '+capacity()+(box?'　·　点击背包物品放回箱子':'　·　带回车门点上车入库')+'</p><div class=grid>'+p.bag.map(t=>tile(t,box?'back':'')).join('')+'</div>'
  if(p.land&&!box)h+='<button onclick="storage6()">查看列车仓库 · ∞</button>'
@@ -1967,32 +2608,22 @@ function drawLoot(){
  $('card').innerHTML=h
 }
 let eyes=false,revX=1,revY=1,outside=false
-let gyroEnabled9=false,gyroBase9=null,gyroLast9=null,gyroPermission9='unknown'
-try{revX=+localStorage.railX||1;revY=+localStorage.railY||1;gyroEnabled9=localStorage.railGyro==='1'}catch{}
-function invert(a){if(a)revX*=-1;else revY*=-1;try{localStorage.railX=revX;localStorage.railY=revY}catch{}guide()}
-function gyroNorm9(v){while(v>180)v-=360;while(v< -180)v+=360;return v}
-function gyroRead9(e){
- if(!gyroEnabled9||device9==='pc'||!active||!$('modal').hidden||editing||cinema||world.dead)return
- const beta=e.beta,gamma=e.gamma
- if(beta==null||gamma==null)return
- if(!gyroBase9){gyroBase9={beta,gamma};gyroLast9={beta,gamma};return}
- const db=gyroNorm9(beta-gyroLast9.beta),dg=gyroNorm9(gamma-gyroLast9.gamma)
- gyroLast9={beta,gamma}
- if(Math.abs(db)<.12&&Math.abs(dg)<.12)return
- // Relative device tilt: tilt right/left to look horizontally; tilt forward/back to look vertically.
- yaw+=dg*.018*revX
- tilt=clamp(tilt-db*.014*revY,eyes?-.56:.14,1.16)
+try{revX=+localStorage.railX||1;revY=+localStorage.railY||1}catch{}
+function directionKey9(axis){return device9==='pc'?'pc87.look.'+axis:'northbound.look.v2.'+device9+'.'+axis}
+function readLook9(){
+ revX=revY=1
+ try{
+ revX=localStorage.getItem(directionKey9('X'))==='-1'?-1:1
+ revY=localStorage.getItem(directionKey9('Y'))==='-1'?-1:1
+ }catch{}
 }
-function gyroToggle9(){
- if(device9==='pc')return note('陀螺仪仅支持手机和 iPad')
- if(gyroEnabled9){gyroEnabled9=false;gyroBase9=gyroLast9=null;window.removeEventListener('deviceorientation',gyroRead9);try{localStorage.railGyro='0'}catch{}note('陀螺仪已关闭');menuM();return}
- const enable=()=>{gyroEnabled9=true;gyroBase9=gyroLast9=null;window.addEventListener('deviceorientation',gyroRead9);try{localStorage.railGyro='1'}catch{}note('陀螺仪已开启 · 缓慢转动设备调整视角');menuM()}
- if(typeof DeviceOrientationEvent==='undefined')return note('此设备或浏览器不支持陀螺仪')
- if(typeof DeviceOrientationEvent.requestPermission==='function'){
-  DeviceOrientationEvent.requestPermission().then(v=>{if(v==='granted')enable();else note('未获得陀螺仪权限，请在浏览器设置中允许')}).catch(()=>note('无法启用陀螺仪，请确认使用 HTTPS 并允许传感器权限'))
- }else enable()
+function invert(a){
+ if(a)revX*=-1;else revY*=-1
+ try{localStorage.setItem(directionKey9(a?'X':'Y'),String(a?revX:revY))}catch{}
+ guide()
 }
-function guide(){if(device9==='pc'){modal('<div class="row between"><h2>键盘生存手册</h2><button onclick="closeBox()">返回</button></div><p>拖动鼠标或双指滑动转向，Shift + 滚轮缩放。Esc 打开菜单，创造模式中单击选择家具，再单击放置，右键取消。</p><p>下车探索亮标箱，返回橙色列车旁上车自动入库。到车头选择路线并发车。单人改键时暂停，联机时尸潮继续前进。</p><button class="red" onclick="customize9()">查看或修改全部键位</button> <button onclick="invert(1)">水平反转</button> <button onclick="invert(0)">垂直反转</button>');return}modal('<div class="row between"><h2>触屏生存手册</h2><button onclick="closeBox()">返回</button></div><p>左手摇杆移动，推到外圈跑步。右手在场景上滑动转向，跟随或外景视角可双指捏合缩放。坐下后推动摇杆起身。</p><p>点下车探索，每站 23 箱。走近金色标记点搜箱。沿小地图橙色列车返回站台，点上车自动入库。家具直接存入共享仓库。</p><p>菜单内可制作家具、升级列车或进入创造模式。选家具，拖动到绿色位置，点放置。点已摆放的家具可收回。每升一级多一节车厢，最高 5 级。</p><p>点选路查看特产和天气。好友推荐，车主决定。全员上车后，向驾驶室的红色操纵杆移动，点发车。开车后可以调速，靠站自动刹车。点按左上角尸潮距离可查看路线图。</p><p>移动、下车或发车后尸潮开始追赶，搜箱和看菜单时仍会前进。单人切到后台暂停。双人由车主保存进度，换设备前从存档菜单导出备份。</p><button onclick="invert(1)">水平反转　'+(revX<0?'开':'关')+'</button> <button onclick="invert(0)">垂直反转　'+(revY<0?'开':'关')+'</button>')}
+const handbook83='<p><b>北线驾驶</b>　车头点驾驶台，拖动牵引杆调速。工业线先连接绞盘，再收缆至 100%。山岭线限速，海岸线沿水而行。在选路中展开「调整途中道岔」可以逐段改线。</p><p><b>双人重货</b>　下车点重货定位。两人靠近黄色箱子，各自握住把手，保持 4 米内一起走回橙色站台。每站可得一件家具。</p><p>点左上角油量加油。每站消耗 45 L，站台 01 号箱有两罐。靠近连接门会自动打开。升级时为新车厢选主题。</p><p>在工坊制作盆栽，在创造模式摆放，走近点种花或按搜箱键。灯具、咖啡机、收音机、航线终端等也可互动。</p>'
+function guide(){if(device9==='pc'){modal('<div class="row between"><h2>键盘生存手册</h2><button onclick="closeBox()">返回</button></div>'+handbook83+'<p>单击画面后移动鼠标或单指划触控板转向，无需按住。Alt 释放光标，单击画面继续。上车默认第一人称，H 切换跟随，V 查看外景。Shift + 滚轮缩放。Esc 退出鼠标锁定后再按一次打开菜单，创造模式中单击选择家具，再单击放置，右键取消。</p><p>下车探索亮标箱，返回橙色列车旁上车自动入库。到车头选择路线并发车。单人改键时暂停，联机时尸潮继续前进。</p><button class="red" onclick="customize9()">查看或修改全部键位</button> <button onclick="invert(1)">水平反转</button> <button onclick="invert(0)">垂直反转</button>');return}modal('<div class="row between"><h2>触屏生存手册</h2><button onclick="closeBox()">返回</button></div>'+handbook83+'<p>左手摇杆移动，推到外圈跑步，保持推动同时点跳跃即可跑跳。观景时轻触任意位置或按任意键返回。右手左滑向左看，上滑向上看。可在下方单独反转两个方向，跟随或外景视角可双指捏合缩放。坐下后推动摇杆起身。</p><p>点下车探索，每站 23 箱。走近金色标记点搜箱。沿小地图橙色列车返回站台，点上车自动入库。燃料和家具直接存入共享仓库。</p><p>菜单内可制作家具、升级列车或进入创造模式。选家具，拖动到绿色位置，点放置。点已摆放的家具可收回。每升一级多一节车厢，最高 5 级。</p><p>点选路查看特产和天气。好友推荐，车主决定。全员上车后，向驾驶室的红色操纵杆移动，点发车。开车后可以调速，靠站自动刹车。点按左上角尸潮距离可查看路线图。</p><p>移动、下车或发车后尸潮开始追赶，搜箱和看菜单时仍会前进。单人切到后台暂停。双人由车主保存进度，换设备前从存档菜单导出备份。</p><button onclick="invert(1)">水平反转　'+(revX<0?'开':'关')+'</button> <button onclick="invert(0)">垂直反转　'+(revY<0?'开':'关')+'</button>')}
 const reserve7=saveKey+'.previous'
 let last7=null,loaded7=null,waiting7=null,savedAt7=0,warning7='',lost7=false,paused7=false
 const nowLabel7=t=>new Date(t).toLocaleTimeString('zh-CN',{hour12:false})
@@ -2004,14 +2635,21 @@ function check7(s){
  const inRange=(v,a,b)=>Number.isFinite(v)&&v>=a&&v<=b
  const list=(v,n,f)=>Array.isArray(v)&&v.length===n&&v.every(f)
  if(!w||!p||!c||!int(w.stop,1000000)||!int(w.run)||!int(w.score)||!int(w.seq)||!int(w.credit)||!int(w.up,2)||!int(w.shipped,3)||!int(w.throttle,2))return null
- if(w.path8==null){w.path8='012345'.repeat(Math.ceil((w.stop+1)/6)).slice(0,w.stop+1);w.next8=w.d||w.speed||w.throttle?(w.stop+1)%6:-1}
- if(typeof w.path8!=='string'||w.path8.length!==w.stop+1||!/^[0-5]+$/.test(w.path8)||!Number.isInteger(w.next8)||w.next8< -1||w.next8>5||(w.d||w.speed||w.throttle)&&w.next8<0)return null
+ if(w.path8==null){w.path8='012345'.repeat(Math.ceil((w.stop+1)/6)).slice(0,w.stop+1);w.next8=busy85(w)?(w.stop+1)%6:-1}
+ if(typeof w.path8!=='string'||w.path8.length!==w.stop+1||!/^[0-5]+$/.test(w.path8)||!Number.isInteger(w.next8)||w.next8< -1||w.next8>5||(busy85(w))&&w.next8<0)return null
+ if(!check86(w))return null
+ if(w.plan85==null){w.plan85=w.next8<0?'':String(w.next8);w.passed85=0}
+ if(typeof w.plan85!=='string'||!int(w.passed85,98)||w.passed85+w.plan85.length>99||(w.plan85?(!/^[0-5]+$/.test(w.plan85)||+w.plan85[0]!==w.next8||w.plan85.length>1&&!valid85(w,w.plan85)):w.next8!==-1||w.passed85))return null
  if(typeof w.armed!=='boolean'||typeof w.dead!=='boolean'||!inRange(w.front,-1000000,5e8)||!inRange(w.elapsed,0,1e10)||!inRange(w.d,0,450)||!inRange(w.speed,0,25))return null
+ if(!list(w.tech,3,x=>int(x,4)))return null
+ migrate83(w,p)
+ if(!verify87(w))return null
+ if(w.layout83!==1||!inRange(w.fuel,0,100.00001)||!list(w.themes,2+w.tech[0],n=>int(n,5))||(w.coffee!==undefined&&!inRange(w.coffee,0,1e10)))return null
  if(!list(w.tech,3,x=>int(x,4))||w.tech[1]!==w.tech[0]||w.tech[2]>2||!list(w.bank,names.length,x=>int(x)))return null
  if(!list(w.boxes,23,b=>b&&typeof b.seen==='boolean'&&Array.isArray(b.slots)&&b.slots.length<=5000&&b.slots.every(item7)))return null
- if(!Array.isArray(w.goods)||w.goods.length>512||!w.goods.every(o=>o&&int(o.id,w.seq)&&o.id>0&&isF(o.type)&&!o.by&&!o.land&&inRange(o.x,-39,4)&&inRange(o.z,-2,2)&&Number.isFinite(o.rot)&&int(o.rev||0)))return null
- if(typeof p.n!=='string'||!palette.includes(p.c)||typeof p.land!=='boolean'||!Number.isFinite(p.r)||!inRange(p.x,p.land?-76:-9.9-7*w.tech[0],p.land?76:4.28)||!inRange(p.z,p.land?2.8:-1.65,p.land?66:1.33))return null
- if(p.land&&(w.d||w.speed||w.throttle)||!Array.isArray(p.bag)||p.bag.length>8+4*w.up||!p.bag.every(item7))return null
+ if(!Array.isArray(w.goods)||w.goods.length>512||!w.goods.every(o=>o&&int(o.id,w.seq)&&o.id>0&&isF(o.type)&&!o.by&&!o.land&&inRange(o.x,-55,5)&&inRange(o.z,-2.5,2.5)&&(!o.plant||o.type===2&&int(o.plant.kind,3)&&inRange(o.plant.at,0,w.elapsed)&&typeof o.plant.water==='boolean')&&Number.isFinite(o.rot)&&int(o.rev||0)))return null
+ if(typeof p.n!=='string'||!palette.includes(p.c)||typeof p.land!=='boolean'||!Number.isFinite(p.r)||!inRange(p.x,p.land?-76:-14.3-10*w.tech[0],p.land?76:6.12)||!inRange(p.z,p.land?2.8:-2.04,p.land?66:1.94))return null
+ if(p.land&&(busy85(w))||!Array.isArray(p.bag)||p.bag.length>8+4*w.up||!p.bag.every(item7))return null
  if(!Number.isFinite(c.yaw)||!Number.isFinite(c.tilt)||!inRange(c.dist,4,16)||!int(c.cinema,3))return null
  return s
 }
@@ -2141,15 +2779,15 @@ function start(){
  prevStation=world.stop;nextSave=world.elapsed+3
  if(s){
  const v=s.view
- yaw=v.yaw;tilt=v.tilt;dist=v.dist;eyes=!p.land&&!!v.eyes;outside=!p.land&&!!v.outside;cinema=p.land?0:v.cinema
+ dist=v.dist;if(p.land){yaw=v.yaw;tilt=clamp(v.tilt,.14,1.16)}else if(v.eyes&&!v.outside&&!v.cinema){yaw=v.yaw;tilt=clamp(v.tilt,-.56,1.16)}
  note(s.time?'已续上次旅行 · '+stopName(world.stop):'已接续 V6，旧背包物品可到 01 号箱查看')
  }
  save()
 }
-function begin(){status7();music5();active=true;prev=performance.now();showSector(city8(world));let player8=players[me];if(player8.land&&!passable(player8.x,player8.z)){player8.x=0;player8.z=4};$('modal').hidden=$('title').hidden=true;$('hud').hidden=false;$('invite').hidden=!host;keys={};eyes=true;outside=false;yaw=-pi/2;tilt=eyes?.19:.48;visual=world.d;$('note').hidden=true;if(device9!=='pc')measure9()}
+function begin(){status7();music5();active=true;prev=performance.now();showSector(city8(world));let player8=players[me];if(player8.land&&!passable(player8.x,player8.z)){player8.x=0;player8.z=4};$('modal').hidden=$('title').hidden=true;$('hud').hidden=false;$('invite').hidden=!host;keys={};boardPC(player8);visual=world.d;$('note').hidden=true;if(device9!=='pc')measure9()}
 function note(s){$('note').textContent=s;$('note').hidden=false;clearTimeout(alarm);alarm=setTimeout(()=>$('note').hidden=true,3100)}
-function modal(s){stopM();$('card').scrollTop=0;keys={};$('card').innerHTML=s;$('modal').hidden=false}
-function closeBox(){stopM();choosing8=false;chart5=false;work=null;if(!$('modal').hidden&&$('roomCode')&&!roomCode&&!active&&!dc)cancelNet();inspect=null;if(pending){pending.close();pending=null}$('modal').hidden=true}
+function modal(s){pcRelease();stopM();resetGyro82();$('card').scrollTop=0;keys={};$('card').innerHTML=s;$('modal').hidden=false}
+function closeBox(){stopM();resetGyro82();choosing8=false;chart5=false;work=null;if(!$('modal').hidden&&$('roomCode')&&!roomCode&&!active&&!dc)cancelNet();inspect=null;if(pending){pending.close();pending=null}$('modal').hidden=true}
 
 function leave(){showSave7(true)}
 function held(id){return world.goods.find(o=>o.by===id)}
@@ -2164,11 +2802,11 @@ function act(id,k){
  if(p.seat&&k!=='t')return msg(id,'请先点起身')
  if(k==='t'){p.wave=3;return}
  if(k==='q'){
- if(w.d>0||w.speed||w.throttle)return msg(id,'请等列车靠站')
- if(p.land&&(p.z>=6.3||p.x>11||p.x< -11-7*trainLength()))return msg(id,'靠近雷达上的橙色站台再上车')
- p.design=false;if(p.land)deposit(p,id)
- p.land=!p.land;p.x=-7*clamp(Math.round(-p.x/7),0,1+trainLength());p.z=p.land?4.45:.58;p.r=p.land?0:pi
- if(id===me){if(eyes||outside){yaw=pi;tilt=.19}eyes=false;outside=false;velX=velZ=jump=vy=0;if(p.land){$('note').hidden=true;yaw=pi;tilt=.45}else{yaw=-pi/2;eyes=true;tilt=.19}}
+ if(busy85(w))return msg(id,'请等列车靠站')
+ if(p.land&&(p.z>=6.3||p.x>15||p.x< -15-10*trainLength()))return msg(id,'靠近雷达上的橙色站台再上车')
+ p.design=false;p.lift86=false;if(p.land)deposit(p,id)
+ p.land=!p.land;p.x=-10*clamp(Math.round(-p.x/10),0,1+trainLength());p.z=p.land?4.45:.58;p.r=p.land?0:pi
+ if(id===me){boardPC(p);if(p.land)$('note').hidden=true}
  if(id!==me)send(links[id],{warp:p})
  }
  if(k==='e'){
@@ -2178,10 +2816,18 @@ function act(id,k){
  return msg(id,'靠近亮标箱点搜箱，点背包查看')
  }
  if(k==='f'||k==='g'){
- if(p.land||p.x<2.45)return msg(id,'去车头的红色操纵杆旁驾驶')
+ if(p.land||p.x<4.18)return msg(id,'去车头的红色操纵杆旁驾驶')
  if(Object.values(players).some(v=>v.land))return msg(id,'还有朋友在站台上')
+ if(blocked86(w))return msg(id,'工业线有障碍 · 打开驾驶台操作绞盘')
+ if(k==='f'&&!w.throttle){
+ if(w.fuel<=0||w.fuel+25*w.bank[46]+.00001<(remaining85(w))/10){
+ if(id===me)fuelInfo83()
+ return msg(id,w.fuel<=0&&w.bank[46]?'油箱已空 · 点油量加油':'燃料不足 · 搜索站台 01 号箱')
+ }
+ if(w.passed85+w.plan85.length===1&&w.fuel+.00001<(remaining85(w))/10)msg(id,'途中将耗尽燃料 · 点左上角油量加油')
+ }
  if(k==='f'&&!w.d&&!w.throttle&&!w.speed&&w.next8<0){if(id===me)routes8(true);else {msg(id,'请推荐路线，等待车主确认');send(links[id],{askRoute8:true});note('好友请求发车 · 点选路')}return}
- if(k==='f') {w.armed=true;w.throttle=w.throttle?0:1}
+ w.rail86.power=1; if(k==='f') {w.armed=true;w.throttle=w.throttle?0:1}
  else if(w.throttle)w.throttle=w.throttle===1?2:1
  }
  save()
@@ -2191,7 +2837,7 @@ function send(d,v){if(d?.readyState==='open'&&d.bufferedAmount<65536)d.send(JSON
 const pose=p=>({x:p.x,z:p.z,r:p.r,y:p.y,land:p.land})
 function updatePose(p,v){if(!v||v.land!==p.land)return
  for(let k of ['x','z','r','y'])if(!Number.isFinite(v[k]))return
- Object.assign(p,{x:clamp(v.x,p.land?-76:-9.9-7*trainLength(),p.land?76:4.28),z:clamp(v.z,p.land?2.8:-1.65,p.land?66:1.33),r:v.r,y:clamp(v.y,0,2)})}
+ Object.assign(p,{x:clamp(v.x,p.land?-76:-14.3-10*trainLength(),p.land?76:6.12),z:clamp(v.z,p.land?2.8:-2.04,p.land?66:1.94),r:v.r,y:clamp(v.y,0,2)})}
 let peerNode=null,roomCode='',connecting=null,roomTimeout,connectedAt=0
 const alphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
 function newCode(){return Array.from(crypto.getRandomValues(new Uint8Array(8)),n=>alphabet[n%32]).join('')}
@@ -2243,7 +2889,7 @@ function launchPeer(owner,code=newCode()){
  }
  }
  netText('正在连接房间服务…')
- try{p=peerNode=new Peer('lasttrain08-'+(owner?code:'p-'+newCode()),{secure:true,debug:0})}
+ try{p=peerNode=new Peer('lasttrain87-'+(owner?code:'p-'+newCode()),{secure:true,debug:0})}
  catch{netText('无法初始化，请使用支持 WebRTC 的浏览器。');if($('joinNow'))$('joinNow').disabled=false;return}
  roomTimeout=setTimeout(()=>failed('连接超时，请检查网络或改用手动直连。'),22000)
  p.on('error',err=>{
@@ -2252,7 +2898,7 @@ function launchPeer(owner,code=newCode()){
  })
  p.on('disconnected',()=>{if(p===peerNode&&!dc&&!Object.keys(links).length)failed('房间服务已断开，请重新创建或加入。')})
  p.on('connection',conn=>{
- if(!owner||peerNode!==p||!roomCode||Object.keys(links).length||connecting||conn.metadata?.v!==8){
+ if(!owner||peerNode!==p||!roomCode||Object.keys(links).length||connecting||conn.metadata?.v!==87){
  conn.on('open',()=>{conn.send('{"full":true}');setTimeout(()=>conn.close(),500)});return
  }
  attach(conn)
@@ -2287,7 +2933,7 @@ function launchPeer(owner,code=newCode()){
  clearTimeout(roomTimeout);roomCode=code
  if($('roomCode'))$('roomCode').value=code
  netText('等待好友加入 · 可以关闭面板继续玩')
- }else attach(p.connect('lasttrain08-'+code,{reliable:true,serialization:'raw',metadata:{v:8}}))
+ }else attach(p.connect('lasttrain87-'+code,{reliable:true,serialization:'raw',metadata:{v:87}}))
  })
 }
 function wire(ch,pc,owner,online=false){
@@ -2296,7 +2942,7 @@ function wire(ch,pc,owner,online=false){
  if(!online&&pending!==pc||owner&&(world.dead||Object.keys(players).length>1)){pc.close();return}
  if(!online)pending=null
  if(owner){
- links[id]=ch;players[id]=player('乘客',palette[1]);players[id].x=-4-Object.keys(links).length
+ links[id]=ch;players[id]=player('乘客',palette[1]);players[id].x=-10
  send(ch,{id,world,players});if($('roomCode')||$('inp'))closeBox();note('有好友上车了！')
  }else{dc=ch;rtc=pc;send(ch,{hello:$('nick').value.trim()||'乘客',c:palette[color]})}
  }
@@ -2309,7 +2955,7 @@ function wire(ch,pc,owner,online=false){
  if(m.pos&&Math.hypot(p.x-m.pos.x,p.z-m.pos.z)>.001)world.armed=true
  updatePose(p,m.pos)
  if(typeof m.design==='boolean')p.design=m.design&&!p.land&&!p.seat
- if(m.branch8!==undefined)vote8(id,m.branch8,m.at8)
+ if(m.branch8!==undefined)vote8(id,m.branch8,m.at8,m.plan85,m.mode86)
  if(m.cmd)manage(id,m.cmd)
  if(['e','q','r','f','g','t','z','stand'].includes(m.key))act(id,m.key)
  }else if(m.id){me=m.id;players=m.players;world=m.world;host=false;begin()}
@@ -2317,7 +2963,7 @@ function wire(ch,pc,owner,online=false){
  else if(!config9&&m.askRoute8&&$('modal').hidden&&!editing)routes8()
  else if(m.loot)openLoot(m.loot)
  else if(m.note)note(m.note)
- else if(m.warp){if(eyes||outside){yaw=pi;tilt=.39}eyes=false;outside=false;Object.assign(players[me],m.warp);eyes=!m.warp.land;yaw=eyes?-pi/2:pi;tilt=eyes?.19:.45;velX=velZ=jump=vy=0}
+ else if(m.warp){Object.assign(players[me],m.warp);boardPC(players[me])}
  else if(m.world){let old=players[me];players=m.players;Object.assign(players[me],pose(old));world=m.world;if(m.build)handleEdit(m.build)}
  }
  ch.onclose=()=>{
@@ -2382,30 +3028,110 @@ function gameKey9(e){
  return
  }
  let k=e.key.toLowerCase();if(k===' ')e.preventDefault();if(e.repeat)return;keys[k]=true
+ if(k==='escape'&&cab86){cab86=false;return}
+ if(k==='e'&&target87(players[me]))return interact87()
+ if(k==='i')return locate86()
  if(k==='y')return routes8()
  if(k==='m')return map5()
  if(k==='n')return toggle5(cinema===1?2:cinema===2?0:1)
  if(k==='j')return toggle5(3)
- if(cinema){cinema=0;if(k==='escape')return}
+ if(cinema){exitView82();return}
  if(k==='z'||players[me].seat&&['w','a','s','d',' '].includes(k)){
  let key=k==='z'?'z':'stand'
  if(host)act(me,key);else send(dc,{pos:pose(players[me]),key})
  return
  }
+ if(k==='e'&&!players[me].land&&!players[me].seat)return interact83(interactive83(players[me]))
  if(k==='l')return upgrades6();if(k==='k')return workshop();if(k==='u')return enterBuild();if(k==='b')return bag()
  if(k==='h'&&!players[me].land){eyes=!eyes;outside=false;tilt=eyes?.19:.48;note(eyes?'车内视角　·　点视角返回':'跟随视角');return}
  if(k==='v'&&!players[me].land){eyes=false;outside=!outside;tilt=outside?.26:.48;yaw=outside?.73:2.78;return}
- if(k==='c'){yaw=2.78;tilt=.48;dist=8;eyes=false;outside=false;return}
- if(k===' '){e.preventDefault();if(jump===0)vy=players[me].land?5.45:3.05}
+ if(k==='c'){dist=8;eyes=!players[me].land;outside=false;yaw=eyes?-pi/2:pi;tilt=eyes?.19:.45;return}
+ if(k===' '){e.preventDefault();requestJump82()}
  if(['q','e','f','r','t','g'].includes(k)){if(host)act(me,k);else send(dc,{pos:pose(players[me]),key:k})}
  if(k==='escape')menuM()
 }
 onkeyup=e=>delete keys[e.key.toLowerCase()];onblur=()=>{keys={};drag=false}
 const view=ren.domElement
-view.oncontextmenu=e=>{if(editing)e.preventDefault()};view.onpointerdown=e=>{if(editing)return hitEdit(e);drag=true};onpointerup=()=>drag=false
-function turn(x,y){if(config9||!active||!$('modal').hidden)return;yaw+=x*.005*revX;tilt=clamp(tilt-y*.004*revY,eyes?-.56:.14,1.16)}
-view.onpointermove=e=>{if(editing)return aimAt(e);if(drag)turn(e.movementX,e.movementY)}
-view.addEventListener('wheel',e=>{e.preventDefault();if(editing)return;if(e.shiftKey||e.ctrlKey)dist=clamp(dist+(e.deltaY||e.deltaX)*.025,4,16);else turn(e.deltaX,e.deltaY)},{passive:false})
+// A canvas click requests relative movement. Embedded browsers can reject it.
+let pcWanted=false,pcHover=false,pcTicket=0
+const pcLocked=()=>document.pointerLockElement===view
+function pcPlayable(){
+ return active&&!world.dead&&!editing&&!cinema&&!cab86&&!config9&&$('modal').hidden&&!document.hidden
+}
+function pcRelease(){
+ pcWanted=pcHover=false;pcTicket++
+ if(pcLocked())document.exitPointerLock?.()
+}
+function pcFallback(ticket){
+ if(ticket!==pcTicket||!pcWanted||pcLocked()||!pcPlayable())return
+ pcHover=true
+}
+function pcCapture(){
+ if(!pcPlayable()||pcLocked())return
+ pcWanted=true;pcHover=false
+ let ticket=++pcTicket
+ if(!view.requestPointerLock)return pcFallback(ticket)
+ try{
+ let promise=view.requestPointerLock()
+ promise?.catch(()=>pcFallback(ticket))
+ setTimeout(()=>pcFallback(ticket),650)
+ }catch{pcFallback(ticket)}
+}
+function pcLockChange(){
+ if(pcLocked()){
+ pcHover=false
+ if(!pcWanted||!pcPlayable())pcRelease()
+ }else{pcWanted=pcHover=false;pcTicket++}
+}
+document.addEventListener('pointerlockchange',pcLockChange)
+document.addEventListener('pointerlockerror',()=>pcFallback(pcTicket))
+function pcMove(e){
+ if(!pcWanted||!pcPlayable()||(!pcLocked()&&!(pcHover&&e.target===view)))return
+ if(Number.isFinite(e.movementX)&&Number.isFinite(e.movementY))turn(e.movementX,e.movementY)
+}
+document.addEventListener('mousemove',pcMove)
+window.addEventListener('blur',pcRelease)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pcRelease()})
+function pcStatus(){
+ if(pcWanted&&!pcPlayable())pcRelease()
+ let looking=pcWanted&&(pcLocked()||pcHover)
+ $('mousePC').hidden=!pcPlayable()
+ $('dotPC').hidden=!looking||!pcPlayable()||outside
+ labelM('mousePC',looking?(pcHover?'窗口内转向 · Alt 释放鼠标':'Alt 释放鼠标'):'单击画面 · 自由转向')
+}
+function boardPC(p){
+ cab86=false;cinema=0;outside=false;eyes=!p.land
+ yaw=eyes?-pi/2:pi;tilt=eyes?.19:.45
+ velX=velZ=jump=vy=pendingJump82=0
+}
+
+view.oncontextmenu=e=>{if(editing)e.preventDefault()}
+function turn(x,y){if(config9||!active||!$('modal').hidden)return;yaw-=x*.003*revX;tilt=clamp(tilt+y*.003*revY,eyes?-.56:.14,1.16)}
+const scroll84={last:-Infinity,x:0,y:0,peak:0,fall:0,tail:false,zoom:false}
+function coast84(e){
+ // Only filter pixel-based gestures. Mouse notches and pointer drags stay direct.
+ if(e.deltaMode!==0)return false
+ if(Number(e.webkitMomentumPhase)>0||Number(e.momentumPhase)>0)return true
+ const st=scroll84,x=e.deltaX,y=e.deltaY,m=Math.hypot(x,y),prev=Math.hypot(st.x,st.y)
+ const zoom=!!(e.shiftKey||e.ctrlKey),gap=e.timeStamp-st.last
+ if(!m)return true
+ if(gap>105||gap<0||st.tail&&m>=prev&&m>2||zoom!==st.zoom||x*st.x+y*st.y<.55*m*prev||m>prev*1.25+.8){
+  st.peak=m;st.fall=0;st.tail=false
+ }else{
+  st.peak=Math.max(st.peak,m)
+  if(m<prev-.01)st.fall++
+  else if(m>prev+.2)st.fall=0
+  if(st.peak>=9&&st.fall>=3&&m<st.peak*.67&&gap<42)st.tail=true
+ }
+ Object.assign(st,{last:e.timeStamp,x,y,zoom})
+ return st.tail
+}
+view.addEventListener('wheel',e=>{
+ e.preventDefault()
+ if(editing||cinema||config9||!active||!$('modal').hidden||!$('device').hidden||coast84(e))return
+ if(e.shiftKey||e.ctrlKey)dist=clamp(dist+(e.deltaY||e.deltaX)*.025,4,16)
+ else turn(e.deltaX,e.deltaY)
+},{passive:false})
 let visual=0,travel=0,prevStation=0
 const far=scenery.clone(),behind5=scenery.clone();scene.add(far,behind5)
 const radar=$('radar').getContext('2d')
@@ -2418,7 +3144,9 @@ function mapHUD(p){
  for(let z of [24,45])c.fillRect(-77,z-3,154,6)
  c.fillRect(-3,2,6,65)
  c.fillStyle='#282f2c';for(let [x,u,z,v] of barriers)c.fillRect(x,z,u-x,v-z)
- c.fillStyle='#fc884c';c.fillRect(-10-7*trainLength(),-1,20+7*trainLength(),4)
+ c.fillStyle='#fc884c';c.fillRect(-15-10*trainLength(),-1,30+10*trainLength(),4)
+ for(let [x,z,t] of [[-22,45,'#5ad4ff'],[22,45,'#ed84ff'],[5,10,'#b4f27b']]){c.fillStyle=t;c.fillRect(x-1.8,z-1.8,3.6,3.6)}
+ if(!w.rail86.load){c.fillStyle='#ffbb32';c.fillRect(w.rail86.x-2,w.rail86.z-2,4,4)}
  for(let i of indoor8){let [x,z]=plans[city8(w)][i];c.fillStyle="#589e94";c.fillRect(x-5,z-3.8,10,7.6);c.fillStyle="#b4eed6";c.fillRect(x-1,z-4,2,1)}
  plans[city8(w)].forEach(([x,z],i)=>{c.fillStyle=w.boxes[i].slots.length?i>=9?'#ffb95b':'#fff1bc':'#534c41';c.fillRect(x-1,z-1,2,2)})
  for(let [id,a] of Object.entries(players)){
@@ -2435,29 +3163,29 @@ function promptFor(id){
  let p=players[id],n=near(p),h=held(id),b=nearestBox(p),[E,Q,F]=id==='local'?['O','I','L']:['E','Q','F']
  if(h)return E+' 放下'+names[h.type]
  if(p.seat)return 'Z 起身　·　也可以直接移动'
- if(n&&!p.land&&p.x<=2.45)return names[n.type]+'　·　U 管理家具'+(near(p,true)?'　·　Z 坐下':'')
+ if(n&&!p.land&&p.x<=4.18)return names[n.type]+'　·　U 管理家具'+(near(p,true)?'　·　Z 坐下':'')
  if(p.land){
  if(b>=0)return E+(world.boxes[b].slots.length?' 搜索物资':' 空箱 / 放回物品')
- if(p.x<=11&&p.x>=-11-7*trainLength()&&p.z<6.3)return Q+' 上车入库'
- return '距站台 '+Math.ceil(Math.hypot(Math.max(0,p.x-11,-11-7*trainLength()-p.x),Math.max(0,p.z-6.3)))+' m'
+ if(p.x<=15&&p.x>=-15-10*trainLength()&&p.z<6.3)return Q+' 上车入库'
+ return '距站台 '+Math.ceil(Math.hypot(Math.max(0,p.x-15,-15-10*trainLength()-p.x),Math.max(0,p.z-6.3)))+' m'
  }
- if(p.x>2.45)return F+(world.throttle?' 刹车':' 发车')
+ if(p.x>4.18)return F+(world.throttle?' 刹车':' 发车')
  if(outside)return 'V 回到车内'
- return eyes?(world.d||world.speed?'H 跟随视角　·　V 外景':'Q 下车　·　H 跟随视角　·　V 外景'):world.d||world.speed?'到驾驶室点发车 启停':Q+' 下车搜索　·　车头 F 发车'
+ return eyes?(busy85(world)?'H 跟随视角　·　V 外景':'Q 下车　·　H 跟随视角　·　V 外景'):busy85(world)?'到驾驶室点发车 启停':Q+' 下车搜索　·　车头 F 发车'
 }
 function hud2(p){
  let j=world.stop
  $('lvl6').textContent='列车升级 L · '+(trainLength()+1)+'/5'
  $('store6').textContent='仓库 ∞ · '+sum6()
- $('route').textContent=stopName(j)+' → '+(world.next8<0?'选路':towns5[world.next8])
- $('bar').style.width=world.d/4.5+'%'
- $('info').textContent=(world.speed||world.throttle?Math.round(world.speed*3.6)+' km/h · '+(world.throttle?'G 调速':'制动') :world.d?'途中停车':'已靠站')+'　 /　'+Object.keys(players).length+' 人'
+ $('route').textContent=stopName(j)+' → '+(world.next8<0?'选路':end85(world)+' · '+Math.ceil(remaining85(world))+'m')
+ $('bar').style.width=(world.passed85*450+world.d)/(4.5*Math.max(1,world.passed85+world.plan85.length))+'%'
+ $('info').textContent=(world.speed||world.throttle?Math.round(world.speed*3.6)+' km/h · '+(world.throttle?'G 调速':'制动') :busy85(world)?'途中停车':'已靠站')+'　 /　'+Object.keys(players).length+' 人'
  $('goal').textContent=(world.score>=3?'★ 委托达成':'行李 '+world.score+'/3')+'　'+(p.land?'背包 '+p.bag.length+'/'+capacity():'物资点 '+world.credit)
  $('hint').textContent=promptFor(me)
  $('mapWrap').hidden=!p.land
  if(!$('mapWrap').hidden)mapHUD(p)
  if(host)$('invite').textContent=Object.keys(players).length>1?'好友在线':roomCode?'房间 '+roomCode:'线上邀请'
- drawLoot();drawWork()
+ drawLoot();drawWork();fuelHud83();drawPot83()
 }
 
 let velX=0,velZ=0
@@ -2475,15 +3203,16 @@ function animate4(r,p,dt,id){
  }
  if(vel>10)vel=0
  const ease=1-Math.exp(-12*dt)
- r.speed+=(vel-r.speed)*ease
+ if(id===me&&vel===0)r.speed=0;else r.speed+=(vel-r.speed)*ease
  let rate=Math.min(1,r.speed/3.5),run=Math.max(0,Math.min(1,(r.speed-3.8)/2.8))
  r.phase+=dt*rate*(9.7+run*4.3)
- let phase=r.phase,air=p.y>.025
+ let phase=r.phase,air=T.MathUtils.smoothstep(p.y,0,p.land?.36:.17)
+ const flight82=(walk,pose)=>walk+(pose-walk)*air
  let crouch=p.search>0&&p.land?1:0
  r.bend+=(crouch-r.bend)*ease
  let dip=r.bend
  let chair=seatAt(p),desired=chair?chair.r:p.r
- g.rotation.y+=Math.atan2(Math.sin(desired-g.rotation.y),Math.cos(desired-g.rotation.y))*(1-Math.exp(-18*dt))
+ if(id===me&&!chair)g.rotation.y=desired;else g.rotation.y+=Math.atan2(Math.sin(desired-g.rotation.y),Math.cos(desired-g.rotation.y))*(1-Math.exp(-18*dt))
  let bodyBob=.009*Math.sin(time*2.35)+Math.sin(phase*2)*.031*rate
  r.body.position.y=bodyBob-.265*dip
  r.body.rotation.x=.086*rate+.085*run+.32*dip
@@ -2493,34 +3222,48 @@ function animate4(r,p,dt,id){
  let swing=Math.sin(phase+k*pi),s=k?1:-1,l=r.legs[k],arm=r.arms[k]
  let raise=Math.max(0,Math.cos(phase+k*pi))
  l.position.y=.575-.235*dip+bodyBob*.6
- l.rotation.x=air?-.42+s*.45:-swing*(.54+.24*run)*rate-.96*dip-.15*raise*rate
- l.knee.rotation.x=air?.82:.07+raise*rate*(.59+.48*run)+1.36*dip
+ l.rotation.x=flight82(-swing*(.54+.24*run)*rate-.96*dip-.15*raise*rate,-.42+s*.45)
+ l.knee.rotation.x=flight82(.07+raise*rate*(.59+.48*run)+1.36*dip,.82)
  l.ankle.rotation.x=-(l.rotation.x+l.knee.rotation.x)*.77
  arm.position.y=1.06+bodyBob-.25*dip
  arm.position.z=.105*dip
- arm.rotation.x=air?-.88:swing*(.414+.29*run)*rate-.12-1.02*dip+.13*dip*Math.sin(time*14+s*1.5)
- arm.rotation.z=s*(air?.76:.09)
+ arm.rotation.x=flight82(swing*(.414+.29*run)*rate-.12-1.02*dip+.13*dip*Math.sin(time*14+s*1.5),-.88)
+ arm.rotation.z=s*flight82(.09,.76)
  arm.elbow.rotation.x=-.11-.24*rate-.51*run-.26*dip
- if(chair){
+ if(chair&&!chair.bed){
  l.rotation.x=-1.45;l.knee.rotation.x=1.53;l.ankle.rotation.x=-.08
  arm.rotation.x=-.46;arm.elbow.rotation.x=-.99
  }
+ if(p.lift86){arm.rotation.x=-1.21;arm.rotation.z=s*.24;arm.elbow.rotation.x=-.29}
  if(p.wave>0&&k===1){arm.rotation.z=2.39+.26*Math.sin(time*10);arm.rotation.x=-.19;arm.elbow.rotation.x=-.31}
  }
 }
 function traction(w,dt){
- let top=speeds6[w.tech[0]],target=w.throttle===2?top:w.throttle?top/2:0
+ if(w.throttle&&w.plan85.length+w.passed85>1&&w.fuel<=5&&w.bank[46]>0&&10*w.fuel+.00001<remaining85(w)){
+ w.bank[46]--;w.fuel+=25
+ for(let id in players)msg(id,'直达补给 · 已用 1 罐燃料 ＋25 L')
+ }
+ if(w.fuel<=0||blocked86(w)){w.speed=w.throttle=0;return}
+
+ let top=speeds6[w.tech[0]]*(w.rail86.line===1?.8:1),target=w.throttle===2?top*w.rail86.power:w.throttle?top/2:0
  let brake=4+w.tech[0]*1.5,accel=2.45+.83*w.tech[0]
  let left=leg5-w.d
- target=Math.min(target,Math.sqrt(Math.max(0,2*brake*left)))
+ target=Math.min(target,Math.sqrt(Math.max(0,2*brake*remaining85(w))))
  w.speed=Math.max(0,w.speed+clamp(target-w.speed,-brake*dt,accel*dt))
- w.d+=w.speed*dt
- if(w.d>=leg5-.02){
- w.speed=w.d=w.throttle=w.shipped=0;arrive8(w);stock(w);showSector(city8(w));save()
+ let meters=Math.min(w.speed*dt,left,10*w.fuel)
+ if(left-meters<=.02&&10*w.fuel+.00001>=left)meters=left
+ if(w.d<72&&w.d+meters>=72)w.trip87.sky=roll87(w)
+ w.d+=meters;w.fuel=Math.max(0,w.fuel-meters/10)
+ if(w.fuel<.000001)w.fuel=0
+ if(!w.fuel){w.speed=w.throttle=0;if(w.d<leg5-.00001){save();for(let id in players)msg(id,'燃料耗尽 · 点左上角加油，再到车头发车')}}
+ if(w.d>=leg5-.00001){
+ w.d=0;w.trip87.sky=-1;arrive8(w)
+ if(!w.plan85){w.speed=w.throttle=w.shipped=0;stock(w);resetStation86(w)}
+ showSector(city8(w));save()
  }
 }
 function paintTrain4(){
- let count=trainLength()
+ let count=trainLength();coach83(count)
  caps[0].position.x=-7*count
  for(let [i,part] of extraCars.entries()){
  part.root.visible=i<count
@@ -2629,9 +3372,141 @@ for(let w of walls){
 }
 batch(cabin);batch(topShell)
 
- for(let j=0;j<2;j++){let m=sign(walls[j],'北  '+String(6-i).padStart(2,'0'),x+2,2.29,j?2.2:-2.2,1.1,.43);if(!j)m.rotation.y=pi}
+ for(let j=0;j<2;j++){let m=sign(walls[j],'北  '+String(1-i).padStart(2,'0'),x+2,2.29,j?2.2:-2.2,1.1,.43);if(!j)m.rotation.y=pi}
  let light=new T.PointLight(0xffbc79,6,5);light.position.set(x,4.64,0);root.add(light)
- extraCars.push({root,panels:walls,cover:topShell})
+ extraCars.push({root,panels:walls,cover:topShell,light})
+}
+
+const long83=group(scene)
+for(let item of [train,cabin,topShell,...walls,...caps,...baseWheels83,antenna,...pipes,...extraCars.map(c=>c.root),...trim83])long83.add(item)
+long83.scale.set(10/7,1,1.22)
+const cabDoor83=group(scene,4.95,0,0),cabSlides83=[]
+for(let s of [-1,1]){
+ let door=group(cabDoor83,0,1.75,s*.425)
+ b(door,0x245956,0,1.21,0,.1,2.42,.85)
+ b(door,brass,0,1.66,0,.139,1.14,.67)
+ b(door,0x486574,0,1.66,0,.145,.99,.56)
+ b(door,brass,0,.85,s*-.29,.21,.29,.05)
+ batch(door);cabSlides83.push(door)
+}
+let cabName83=sign(cabDoor83,'驾 驶 室',-.16,4.54,0,1.49,.39)
+cabName83.rotation.y=-pi/2
+const links83=[],styles83=[]
+for(let j=0;j<5;j++){
+ let x=-5-10*j,root=group(scene,x,0,0),rim=group(root),panes=[]
+ for(let s of [-1,1]){
+ b(rim,steel,0,3.23,s*1.74,.27,3.07,1.47)
+ for(let q of [-1,1]){
+ b(rim,teal,q*.151,3.2,s*1.75,.044,2.97,1.34)
+ b(rim,brass,q*.175,2.61,s*1.74,.025,.06,1.34)
+ b(rim,brass,q*.177,3.23,s*1.03,.036,2.98,.068)
+ b(rim,cream,q*.182,3.62,s*1.56,.039,.44,.52)
+ for(let k=0;k<4;k++)b(rim,red,q*.204,3.51+k*.072,s*1.56,.018,.025,.35)
+ }
+ let leaf=group(root,0,1.73,s*.5)
+ b(leaf,0x533727,0,1.28,0,.115,2.56,.994)
+ b(leaf,iron,0,1.69,0,.15,1.14,.74);b(leaf,0x567881,0,1.69,0,.16,.97,.6)
+ b(leaf,brass,0,1.22,-s*.36,.21,.46,.052)
+ b(leaf,brass,0,.16,0,.13,.2,.94);batch(leaf);panes.push(leaf)
+ }
+ b(rim,dark,0,4.66,0,.31,.76,2.22)
+ b(rim,0xffdb84,0,4.34,0,.33,.062,1.57)
+ b(rim,steel,0,1.744,0,.37,.024,4.9)
+ batch(rim)
+ for(let s of [-1,1]){
+ let tag=sign(root,'CAR  0'+(s>0?j+2:j+1),s*.165,4.63,0,1.48,.38);tag.rotation.y=s*pi/2
+ }
+ links83.push({root,panes,x,amount:0})
+}
+function furnish83(i,style){
+ let key=style+'-'+i
+ let old=styles83[i]
+ if(old?.key===key)return old
+ if(old){old.g.removeFromParent();old.g.traverse(o=>{if(o.isInstancedMesh)o.dispose()})}
+ let g=group(scene,-10*i,0,0),carpet=group(g),parts=[],a=themes83[style],color=parseInt(a[1].slice(1),16),edge=parseInt(a[2].slice(1),16)
+ b(carpet,color,0,1.747,0,9.54,.01,1.84)
+ for(let s of [-1,1]){
+ b(carpet,edge,0,1.755,s*.824,9.47,.006,.047)
+ let trim=group(g)
+ parts.push(trim)
+ b(trim,color,0,4.43,s*2.51,9.81,.45,.36)
+ b(trim,edge,0,4.22,s*2.51,9.84,.06,.39)
+ for(let u of [-3.08,3.08]){
+ b(trim,color,u,2.16,s*2.51,3.42,.52,.36)
+ b(trim,edge,u,2.36,s*2.51,3.42,.038,.39)
+ for(let k=-2;k<=2;k++){
+ let x=u+k*.6,z=s*2.19
+ if(style===1){
+ let h=.29+rand(k+u)*.75;b(trim,olive,x,4.22-h/2,z,.034,h,.033)
+ for(let d of [-1,1])b(trim,d<0?edge:0x4d9d63,x+.07*d,4.19-h+.1*d,z,.18,.34,.12,ball,0,-d*.58)
+ }else if(style===2){
+ b(trim,0xffdb84,x,4.36,z,.054,.29,.066);b(trim,0xffdb84,x,4.36,z,.25,.042,.058)
+ }else if(style===3&&k%2===0){
+ b(trim,iron,x,4.13,z,.036,.36,.035);b(trim,0xffa16e,x,3.86,z,.36,.53,.36,ball)
+ for(let d of [-1,1])b(trim,red,x,3.86+d*.21,z,.26,.07,.26,cyl)
+ }else if(style===4&&k===0){
+ for(let t=0;t<16;t++)b(trim,t%4<2?white:0xf36f46,x+.28*Math.cos(t*pi/8),3.98+.28*Math.sin(t*pi/8),z,.164,.124,.094,cube,0,t*pi/8)
+ }else if(style===5)b(trim,edge,x,4.43,z,.18,.35,.08,cube,0,-.56)
+ }
+ }
+ batch(trim)
+ }
+ for(let j=-4;j<=4;j++){
+ let x=j*1.02
+ if(style===3||style===1){for(let t=0;t<5;t++)b(carpet,edge,x+.135*Math.cos(t*1.257),1.758,.135*Math.sin(t*1.257),.19,.008,.19,cyl)}
+ else if(style===4){for(let a of [-1,1])b(carpet,edge,x+a*.16,1.758,0,.08,.006,.42).rotation.y=a*.86}
+ else if(style===5){for(let t=0;t<8;t++)b(carpet,edge,x+.2*Math.cos(t*.785),1.758,.2*Math.sin(t*.785),.09,.009,.108).rotation.y=-t*.785}
+ else{b(carpet,edge,x,1.758,0,.245,.007,.245).rotation.y=pi/4;b(carpet,color,x,1.765,0,.16,.004,.16).rotation.y=pi/4}
+ }
+ batch(carpet)
+ if(i>=2)extraCars[i-2].light.color.set(a[4])
+ return styles83[i]={g,key,parts}
+}
+function coach83(n){
+ for(let j=0;j<6;j++){
+ if(j>n+1){if(styles83[j])styles83[j].g.visible=false;continue}
+ let st=furnish83(j,world?.themes?.[j]??0)
+ st.g.visible=true
+ st.parts.forEach((v,i)=>v.visible=walls[i].visible&&!editing)
+ }
+ let p=active?players[me]:null
+ cabDoor83.visible=!editing&&(!active||eyes||outside||cinema||p.land||((p.x-4.95)*(cam.position.x-4.95)>0&&Math.abs(p.x-4.95)>.75))
+ let cabOpen=active&&Object.values(players).some(a=>!a.land&&a.x>2.45)
+ cabSlides83.forEach((m,i)=>{m.position.z+=((i?1:-1)*(cabOpen?1.32:.425)-m.position.z)*.29})
+ links83.forEach((gate,j)=>{
+ let {root,x,panes}=gate
+ if(j>n){root.visible=false;return}
+ let show=!editing
+ if(p&&!eyes&&!cinema&&!outside&&!p.land&&(Math.abs(p.x-x)<.75||(cam.position.x-x)*(p.x-x)<=0))show=false
+ root.visible=show
+ let open=active&&Object.values(players).some(a=>!a.land&&Math.abs(a.x-x)<2.65&&Math.abs(a.z)<1.8)
+ gate.amount+=(Number(open)-gate.amount)*.29
+ for(let k=0;k<2;k++)panes[k].position.z=(k?1:-1)*(.5+gate.amount*.99)
+ })
+}
+function flowerModel83(g,o){
+ if(o.type===2){
+ let a=o.plant,key=a?.kind??-1
+ if(g.kind83!==key){
+ if(g.sprout){g.sprout.removeFromParent();g.sprout.traverse(m=>{if(m.isInstancedMesh)m.dispose()})}
+ g.kind83=key;g.sprout=null
+ if(a){
+ let sprout=g.sprout=group(g,0,.44,0),bloom=g.bloom=group(sprout,0,.86,0)
+ b(sprout,0x488444,0,.43,0,.04,.86,.04,cyl)
+ for(let s of [-1,1])b(sprout,0x70a344,s*.13,.4+s*.105,0,.21,.42,.14,ball,0,-s*.81)
+ let cnt=[10,5,9,13][key]
+ for(let i=0;i<cnt;i++){
+ let r=i*2*pi/cnt
+ b(bloom,flower83[key][1],.179*Math.cos(r),.179*Math.sin(r),0,key===1?.29:.134,.287,.122,ball,0,r-pi/2)
+ }
+ b(bloom,key===3?0x72452d:brass,0,0,0,.235,.235,.15,ball);batch(bloom)
+ }
+ }
+ if(a){let v=growth83(o);g.sprout.scale.setScalar(.14+.86*v);g.bloom.scale.setScalar(.04+.96*T.MathUtils.smoothstep(v,.54,1));g.sprout.rotation.z=.045*Math.sin(time*1.6+o.id)}
+ }else if([3,23,25].includes(o.type)){
+ if(!g.lit83)g.lit83=b(g,0xffdb84,0,o.type===3?1.58:o.type===23?.57:1.06,o.type===3?0:.348,o.type===3?.79:.38,.075,o.type===3?.79:.11,cyl)
+ g.lit83.visible=!o.off
+ }
 }
 
 const swarm5=group(scene),parts5={},dummy5=new T.Object3D()
@@ -2642,7 +3517,7 @@ for(let c of [0x7f9776,0x485a43,0x273235,0x753e36,0x435a60,0x847755,0x161c1a,0xf
 function horde5(){
  swarm5.visible=active&&world.armed&&(cinema===3||gap5(world)<132)
  if(!swarm5.visible)return
- let gap=cinema===3?Math.min(gap5(world),22):gap5(world),z0=-10.4-7*trainLength()-gap
+ let gap=cinema===3?Math.min(gap5(world),22):gap5(world),z0=-15-10*trainLength()-gap
  for(let m of Object.values(parts5))m.count=0
  function limb(c,x,y,z,w,h,d,r=0,a=0){
  let m=parts5[c];dummy5.position.set(x,y,z);dummy5.rotation.set(a,0,r);dummy5.scale.set(w,h,d);dummy5.updateMatrix();m.setMatrixAt(m.count++,dummy5.matrix)
@@ -2707,6 +3582,17 @@ const sea5=new T.Mesh(new T.PlaneGeometry(350,164),new T.ShaderMaterial({uniform
 sea5.position.set(0,.064,-91);sea5.rotation.x=-pi/2;scene.add(sea5)
 function tile5(key){
  let g=group(scene),n=Math.floor(key/3),j=key%3
+ if(n===4||n===2){
+ for(let i=0;i<24;i++)pine5(g,-74+i*6.3,-38-rand(key+i)*14,4+rand(i*11)*7,n===4)
+ }
+ if(n===3||n===1){
+ for(let i=0;i<3;i++){
+ let x=i*47-48,z=-20-rand(i+key)*10
+ b(g,0x5e4037,x,.57,z,5,.8,1.6)
+ b(g,cream,x,3.04,z,.1,5,.1)
+ for(let k=0;k<8;k++)b(g,i===1?0xe6a053:0xf3e9d4,x+.16+(8-k)*.144,1.36+k*.5,z,.28*(8-k),.51,.09)
+ }
+ }
  if(n===0||n===5||n===1){
  let z=n===1?-57:-39
  b(g,0x474f50,0,.37,z-21,150,1.29,42)
@@ -2778,7 +3664,9 @@ function scenery5(){
  let center=Math.round(absolute/150)
  for(let v of tiles5.values())v.visible=false
  for(let i=center-1;i<=center+1;i++){
- let trip=Math.floor(i/3),n=active?city8(world,trip):((trip%6+6)%6);let key=(n>=0?n:a)*3+((i%3+3)%3)
+ let trip=Math.floor(i/3),n=active?city8(world,trip):((trip%6+6)%6)
+ if(active&&world.plan85&&i%3!==0&&trip>=world.stop&&trip<world.stop+world.plan85.length&&world.rail86.line)n=[0,2,3,1][world.rail86.line]
+ let key=(n>=0?n:a)*3+((i%3+3)%3)
  if(!tiles5.has(key))tiles5.set(key,tile5(key))
  let v=tiles5.get(key);v.visible=true;v.position.x=i*150-absolute
  }
@@ -2835,6 +3723,9 @@ function sky8(){
  $('climate8').textContent='第 '+(Math.floor((16.4+unit/25)/24)+1)+' 天　'+String(Math.floor(minutes/60)).padStart(2,'0')+':'+String(minutes%60).padStart(2,'0')+'　'+climate8[weather]+(place?' · '+shops8[kind8(sector,place)]:'')
  }
  rain8.visible=snow8.visible=false;glass8.hidden=true
+ if(active&&cab86&&world.rail86.wipe&&Math.max(wet8,flakes8)<.02){
+ glass8.hidden=false;pen8.clearRect(0,0,1200,760);blade86()
+ }
  if(!active||editing||Math.max(wet8,flakes8)<.02)return
  const snow=flakes8>wet8,power=snow?flakes8:wet8,count=Math.ceil(drops8.length*power)
  rain8.visible=!snow;snow8.visible=snow
@@ -2843,19 +3734,27 @@ function sky8(){
  let [a,b,c]=drops8[j],x=cx+((a*48+time*.96)%48)-24,z=cz+48*b-24
  let y=cy+15-((c*23+time*(snow?2.2:16))%23)
  if(snow)x+=Math.sin(time*1.3+j)*.64
- if(y<5.75&&x>-11-7*trainLength()&&x<11&&Math.abs(z)<2.5)continue
+ if(y<5.75&&x>-15-10*trainLength()&&x<16&&Math.abs(z)<2.95)continue
  if(town.visible&&y<6.35&&z>6&&roomsAt8(sector,x-town.position.x,z,.38))continue
  rainPoints8[pos++]=x;rainPoints8[pos++]=y;rainPoints8[pos++]=z
  if(!snow){rainPoints8[pos++]=x+.053+world.speed*.018;rainPoints8[pos++]=y+.5;rainPoints8[pos++]=z}
  }
  rainGeo8.setDrawRange(0,pos/3);rainGeo8.attributes.position.needsUpdate=true
- if(snow||!cinema||cinema===3)return
+ if(snow&&cab86&&world.rail86.wipe){glass8.hidden=false;pen8.clearRect(0,0,1200,760);blade86()}
+ if(snow||(!cinema&&!cab86)||cinema===3)return
  glass8.hidden=false;pen8.clearRect(0,0,1200,760);pen8.strokeStyle='#dbf8ff77'
- for(let i=0;i<110*wet8;i++){
+ let sweep86=Math.sin(time*3.8)*1.06
+ for(let i=0;i<(cab86?220:165)*wet8;i++){
  let [a,b,c]=drops8[i],q=(b+time*(.024+.06*c))%1
  let x=(a*1100+33*Math.sin(q*6+i)+1500-world.speed*q*6)%1200,y=q*750
+ if(cab86&&world.rail86.wipe&&Math.hypot(x-600,y-770)<754&&Math.abs(Math.atan2(x-600,770-y)-sweep86)<.49)continue
+ pen8.beginPath();pen8.fillStyle='#dbfcff70';pen8.ellipse(x,y,1.5+c*2,2+c*4,0,0,2*pi);pen8.fill()
  pen8.lineWidth=1.6+c*2;pen8.lineCap='round';pen8.beginPath();pen8.moveTo(x,y);pen8.lineTo(x+1,y-2-c*c*17);pen8.stroke()
  }
+ if(cab86&&world.rail86.wipe)blade86()
+}
+function blade86(){let sweep86=Math.sin(time*3.8)*1.06
+ pen8.save();pen8.translate(600,770);pen8.rotate(sweep86);pen8.strokeStyle='#142126';pen8.lineWidth=10;pen8.beginPath();pen8.moveTo(0,0);pen8.lineTo(0,-704);pen8.stroke();pen8.restore()
 }
 const switch8=group(scene)
 const forks8=[0,1,2].map(line=>{
@@ -2895,61 +3794,74 @@ function frame(now){
  if(!active){
  travel=time*3;cam.position.set(17,7.65,22);cam.lookAt(-4.6,2.95,0);town.visible=false
  }else{
- let p=players[me],u=+!!keys.d-+!!keys.a+mx,v=+!!keys.s-+!!keys.w+mz,f=(keys.shift||sprintM?7:4)*dt/Math.max(1,Math.hypot(u,v))
+ let p=players[me],u=+!!keys.d-+!!keys.a+mx,v=+!!keys.s-+!!keys.w+mz,f=(keys.shift||sprintM?(world.coffee>world.elapsed?8.4:7):4)*dt/Math.max(1,Math.hypot(u,v))
+ if(p.lift86)f*=.49
+ if(cab86){u=v=0;f=0;pendingJump82=0}
+ if(world.rail86.clean>world.elapsed)f*=1.12
  let dx=(u*Math.cos(yaw)+v*Math.sin(yaw))*f,dz=(v*Math.cos(yaw)-u*Math.sin(yaw))*f
  if(u||v)p.r=Math.atan2(dx,dz);if(eyes)p.r=yaw+pi
- let ramp=1-Math.exp(-dt*(u||v?14:22))
- if(dt>0){velX+=(dx/dt-velX)*ramp;velZ+=(dz/dt-velZ)*ramp}
+ velX=dt>0?dx/dt:0;velZ=dt>0?dz/dt:0
  let seat=seatAt(p)
  if(seat||editing||!$('modal').hidden){velX=velZ=0}
  move(p,p.x+velX*dt,p.z+velZ*dt)
- vy-=dt*14;jump=Math.max(0,jump+dt*vy);if(!jump)vy=0;p.y=jump
+ if(seat||editing||cinema||!$('modal').hidden)pendingJump82=0
+ jump=Math.max(0,jump+vy*dt-7*dt*dt)
+ vy=jump>0||!dt&&vy>0?vy-14*dt:0
+ if(!jump&&pendingJump82>0)requestJump82()
+ pendingJump82=Math.max(0,pendingJump82-dt);p.y=jump
  if(host){
  if(u||v)world.armed=true;chase5(world,elapsed5)
  for(let k in players){let a=players[k];a.wave=Math.max(0,a.wave-dt);a.search=Math.max(0,(a.search||0)-dt)}
  }
  netStep(now)
  if(world.dead)death5()
- if(prevStation!==world.stop){prevStation=world.stop;visual=0;note('已靠站　·　'+stopName(world.stop)+' · '+traits5[city8(world)])}
+ if(prevStation!==world.stop){prevStation=world.stop;visual=0;note((world.passed85?'通过　·　':'已靠站　·　')+stopName(world.stop)+' · '+traits5[city8(world)])}
  visual=host?world.d:visual+(world.d-visual)*Math.min(1,dt*14);travel=visual
  town.visible=true;town.position.x=visual<225?-visual:leg5-visual
- if(!eyes)tilt=Math.max(.14,tilt);let ext=outside&&!p.land,radius=ext?Math.max(dist+12+trainLength()*5,(13+trainLength()*3.7)/(Math.tan(cam.fov*pi/360)*cam.aspect)*1.13):dist,x0=ext?-3.5*trainLength():p.x,z0=ext?0:p.z
+ if(!eyes)tilt=Math.max(.14,tilt);let ext=outside&&!p.land,radius=ext?Math.max(dist+17+trainLength()*6,(18+trainLength()*5.2)/(Math.tan(cam.fov*pi/360)*cam.aspect)*1.13):dist,x0=ext?-5*trainLength():p.x,z0=ext?0:p.z
  if(seat&&!ext){x0=seat.x;z0=seat.z}
- cam.position.set(x0+radius*Math.sin(yaw)*Math.cos(tilt),2.88+radius*Math.sin(tilt)+jump*.4,z0+radius*Math.cos(yaw)*Math.cos(tilt));if(p.land&&cam.position.z<.12&&Math.abs(p.x)<14+7*trainLength()){
+ cam.position.set(x0+radius*Math.sin(yaw)*Math.cos(tilt),2.88+radius*Math.sin(tilt)+jump*.4,z0+radius*Math.cos(yaw)*Math.cos(tilt));if(p.land&&cam.position.z<.12&&Math.abs(p.x)<17+10*trainLength()){
  let dz=cam.position.z-p.z,dx=cam.position.x-p.x,f=Math.max(.045,(.12-p.z)/dz)
  cam.position.set(p.x+dx*f,Math.max(5.15,3.12+radius*Math.sin(tilt)*Math.sqrt(f)),p.z+dz*f)
  }
  cam.lookAt(x0,2.67+jump*.4,z0);
  if(eyes){
- cam.position.set(x0,3.17+jump*.72+(seat?.h||0),z0)
+ cam.position.set(x0,seat?.bed?2.87:3.17+jump*.72+(seat?.h||0),z0)
  cam.lookAt(x0-Math.sin(yaw),cam.position.y-Math.tan(tilt-.19),z0-Math.cos(yaw))
  }
- view5(p);cam.updateMatrixWorld();displayField(p)
+ view5(p)
+ if(cab86&&!p.land&&!cinema){
+ cam.position.set(15.35,3.68,0);cam.lookAt(54,1.48,0)
+ cam.rotateZ(.012*Math.sin(visual*.034)*world.speed/20)
+ }
+ cam.updateMatrixWorld();displayField(p)
  for(let id in views)if(!players[id]){scene.remove(views[id].g);views[id].el.remove();delete views[id]}
  for(let id in players){
  let a=players[id],r=views[id]??=person(a),g=r.g,target=new V(a.x,1.7+a.y,a.z),moving=id===me?u||v:g.position.distanceTo(target)>.13
  let chair=seatAt(a)
  if(chair)target.set(chair.x,1.7+chair.h,chair.z)
  g.visible=!(eyes&&id===me)&&!cinema;g.position.lerp(target,(!chair&&!r.seated&&id===me)||g.position.distanceTo(target)>4?1:1-Math.exp(-18*dt));r.shadow.position.y=.038-a.y;r.shadow.visible=!chair
+ g.rotation.z=chair?.bed?1.5:0
+ if(chair?.bed){g.position.set(chair.x+.84*Math.cos(chair.r),2.38,chair.z-.84*Math.sin(chair.r))}
  r.seated=!!chair||r.seated&&g.position.distanceTo(target)>.035
  animate4(r,a,dt,id)
  let pt=g.position.clone().add(new V(0,2.28,0)).project(cam)
  r.el.hidden=outside||pt.z>1||id===me&&!a.wave;r.el.textContent=(a.wave?'👋 嗨！ ':'')+a.n;r.el.style.left=(pt.x+1)*50+'%';r.el.style.top=(1-pt.y)*50+'%'
  }
- for(let k in objects)if(!world.goods.some(o=>o.id==k)){scene.remove(objects[k]);delete objects[k]}
+ for(let k in objects)if(!world.goods.some(o=>o.id==k&&o.type===objects[k].kindOf83)){scene.remove(objects[k]);delete objects[k]}
  for(let o of world.goods){
  let g=objects[o.id]??=furniture(o.type),a=players[o.by]
- g.shadow.visible=!a;g.visible=!!a||!o.land||visual<65
+ g.kindOf83=o.type;g.shadow.visible=!a;g.visible=!!a||!o.land||visual<65
  if(a){let pos=views[o.by].g.position;g.position.set(pos.x+Math.sin(a.r)*.85,pos.y+.75,pos.z+Math.cos(a.r)*.85)}
  else g.position.set(o.x-(o.land?visual:0),1.71,o.z)
- g.rotation.y=o.rot
+ g.rotation.y=o.rot;flowerModel83(g,o)
  }
  warmLights();if(!world.dead){hud2(p);hud5();hudM(p)}
  }
- cutaway();paintTrain4();dome.position.copy(cam.position);scenery5();sky8();switchView8();horde5()
+ cutaway();paintTrain4();dome.position.copy(cam.position);scenery5();sky8();switchView8();horde5();draw86();draw87();pcStatus()
  let d=travel%150;scenery.position.x=-d;far.position.x=150-d;behind5.position.x=-150-d
  for(let g of wheels)g.rotation.z=-travel/.55
- puff.forEach((m,i)=>{let t=(time*.28+i/12)%1;m.position.set(9.4-t*(active&&!world.speed?1.7:9),5.18+t*5.7,.32*Math.sin(8*t));m.position.z+=.4*Math.sin(i*39);m.position.y+=.22*Math.sin(37*i);m.scale.setScalar(.16+Math.sin(pi*t)*(1.24+.37*Math.cos(i*17)))})
+ puff.forEach((m,i)=>{let t=(time*.28+i/12)%1;m.position.set(13.43-t*(active&&!world.speed?1.7:9),5.18+t*5.7,.32*Math.sin(8*t));m.position.z+=.4*Math.sin(i*39);m.position.y+=.22*Math.sin(37*i);m.scale.setScalar(.16+Math.sin(pi*t)*(1.24+.37*Math.cos(i*17)))})
 
  if(editing)renderEdit();else ren.render(scene,cam)
 }
@@ -2973,9 +3885,8 @@ function stopM(){
  $('knob').style.transform='none';$('stick').classList.remove('fast')
 }
 function deviceM(pad){
- device9=pad==='pc'?'pc':pad?'pad':'phone'
- if(gyroEnabled9&&device9!=='pc'){gyroBase9=gyroLast9=null;window.addEventListener('deviceorientation',gyroRead9)}else window.removeEventListener('deviceorientation',gyroRead9)
- document.body.classList.toggle('pc',device9==='pc')
+ device9='pc'
+ stopGyro82('默认关闭。只在本机处理转动数据。');readGyro82();readLook9();document.body.classList.toggle('pc',device9==='pc')
  pad=device9==='pad';keys={};$('touchTip').dataset.text=''
  for(let id of ids9){$(id).style.transform='';$(id).style.opacity=''}
  stopM();document.body.classList.toggle('pad',pad)
@@ -2991,24 +3902,27 @@ function mainM(){
  let p=players[me],w=world
  if(p.seat)return ['起身','z']
  if(p.land){
+ let spot=target87(p);if(spot)return [spot.i===5?'修复':spot.i===6?'领养':spot.i===4?'开门':'搜取','e']
  if(nearestBox(p)>=0)return ['搜箱','e']
- if(p.z<6.3&&p.x<=11&&p.x>=-11-7*trainLength())return ['上车','q']
+ if(p.z<6.3&&p.x<=15&&p.x>=-15-10*trainLength())return ['上车','q']
  return ['找车','return']
  }
- if(p.x>=2.45)return [w.throttle?'刹车':'发车','f']
+ if(p.x>=4.18)return w.fuel<=0?['加油','fuel']:[w.throttle?'刹车':'发车','f']
+ let o=interactive83(p);if(o&&(!near(p,true)||near(p)===o))return [tools83[o.type],'e']
  if(near(p,true))return ['坐下','z']
- return w.d||w.speed||w.throttle?['外景','v']:['下车','q']
+ return busy85(w)?['外景','v']:['下车','q']
 }
 function useM(){
  let [,key]=mainM()
+ if(key==='fuel')return fuelInfo83()
  if(key==='return'){let p=players[me];yaw=Math.atan2(p.x,p.z-4);tilt=.36;dist=8;return note('已朝向站台 · 走到橙色列车旁上车')}
  pressM(key)
 }
 function auxM(){
  let p=players[me]
  if(p.land)return map5()
- if(p.x>=2.45&&world.throttle)return pressM('g')
- if(!world.d&&!world.speed&&!world.throttle)return pressM('q')
+ if(p.x>=4.18&&world.throttle)return pressM('g')
+ if(!busy85(world))return pressM('q')
  pressM('h')
 }
 function labelM(id,s){if($(id).textContent!==s)$(id).textContent=s}
@@ -3016,24 +3930,121 @@ function hudM(p){
  if(config9)return
  if(device9==='pc'){labelM('bagM',p.land?'背包':'仓库');return pcHud9(p)}
 
- let w=world,run=w.speed||w.d||w.throttle
+ let w=world,run=busy85(w)
  labelM('use',mainM()[0])
- labelM('aux',p.land?'地图':p.x>=2.45&&w.throttle?'调速':run?'视角':'下车')
+ labelM('aux',p.land?'地图':p.x>=4.18&&w.throttle?'调速':run?'视角':'下车')
  $('aux').style.visibility=!p.land&&mainM()[0]==='下车'||p.seat?'hidden':'visible'
  labelM('bagM',p.land?'背包':'仓库')
- labelM('touchTip',p.land?(nearestBox(p)>=0?'靠近物资箱 · 点搜箱':p.z<6.3?'上车自动入库':'距站台 '+Math.ceil(Math.hypot(Math.max(0,p.x-11,-11-7*trainLength()),Math.max(0,p.z-6.3)))+' m　·　背包 '+p.bag.length+'/'+capacity()):p.seat?'点起身或推动摇杆':p.x>=2.45?(w.throttle?'驾驶中 · 点调速切换档位':'驾驶室 · 全员上车后发车'):run?'车速 '+Math.round(w.speed*3.6)+' km/h　·　到车头驾驶':!w.armed?'左手移动 · 右手滑动转向':'前往车头发车')
+ labelM('touchTip',p.land?(nearestBox(p)>=0?'靠近物资箱 · 点搜箱':p.z<6.3&&p.x<=15&&p.x>=-15-10*trainLength()?'上车自动入库':'距站台 '+Math.ceil(Math.hypot(Math.max(0,p.x-15,-15-10*trainLength()-p.x),Math.max(0,p.z-6.3)))+' m　·　背包 '+p.bag.length+'/'+capacity()):p.seat?'点起身或推动摇杆':p.x>=4.18?(w.throttle?end85(w)+' · '+Math.ceil(remaining85(w))+' m · 点调速':'驾驶室 · 全员上车后发车'):run?'车速 '+Math.round(w.speed*3.6)+' km/h　·　到车头驾驶':!w.armed?'下车搜 01 号箱 · 点油量加油':'前往车头发车')
 }
+const gyro82={on:false,waiting:false,seq:0,act:0,seen:0,angle:0,t:0,x:0,y:0,dx:0,dy:0,cal:null,status:'默认关闭。只在本机处理转动数据。'}
+let tune82={speed:100,h:1,v:1}
+function resetGyro82(){
+ Object.assign(gyro82,{t:0,x:0,y:0})
+}
+function readGyro82(){
+ let s
+ try{s=JSON.parse(localStorage.getItem('northbound.gyro.'+device9))}catch{}
+ tune82={speed:Number.isFinite(s?.speed)?clamp(s.speed,25,250):100,h:s?.h===-1?-1:1,v:s?.v===-1?-1:1}
+}
+function tuneGyro82(k,val){
+ tune82[k]=val??-tune82[k]
+ try{localStorage.setItem('northbound.gyro.'+device9,JSON.stringify(tune82))}catch{}
+ gyroUi82()
+}
+function gyroUi82(){
+ let g=gyro82
+ if(!$('gyroToggle82'))return
+ labelM('gyroToggle82',g.waiting?'等待授权…':g.on?'关闭陀螺仪':'开启陀螺仪')
+ $('gyroToggle82').disabled=g.waiting
+ $('gyroCal82').disabled=!g.on||!!g.cal
+ labelM('gyroMsg82',g.status)
+ labelM('gyroVal82',tune82.speed+'%')
+ for(let k of ['h','v'])labelM('gyro'+k+'82',(k==='h'?'水平':'垂直')+' · '+(tune82[k]===1?'正常':'反转'))
+}
+function gyroMenu82(){
+ modal(`<div class="row between"><h2>陀螺仪转向</h2><button onclick="closeBox()">返回游戏</button></div>
+ <p style="margin:8px 0;color:#a1dece" id=gyroMsg82 role=status></p>
+ <div class=row><button class=red id=gyroToggle82 onclick="switchGyro82()"></button><button id=gyroCal82 onclick="calGyro82()">静止校准</button></div>
+ <label style="display:flex;gap:12px;align-items:center;white-space:nowrap">灵敏度<input aria-label="陀螺仪灵敏度" type=range min=25 max=250 step=5 value="${tune82.speed}" style="padding:0;height:40px;accent-color:#ffb25a;touch-action:none;min-width:0" oninput="tuneGyro82('speed',+this.value)"><output id=gyroVal82></output></label>
+ <div class=row><button id=gyroh82 onclick="tuneGyro82('h')"></button><button id=gyrov82 onclick="tuneGyro82('v')"></button></div>
+ <p style="font-size:13px;color:#cad8cf;margin:6px 0">返回游戏后，像拿相机一样转动设备看四周。可同时滑动屏幕。若视角自行漂移，把设备放稳后点静止校准。菜单、创造和观景时暂停转向。</p>`)
+ gyroUi82()
+}
+function stopGyro82(status='已关闭。'){
+ let g=gyro82
+ ++g.seq;clearTimeout(g.act);window.removeEventListener('devicemotion',motion82)
+ Object.assign(g,{on:false,waiting:false,cal:null,status,seen:0});resetGyro82();gyroUi82()
+}
+async function switchGyro82(){
+ const g=gyro82,D=window.DeviceMotionEvent
+ if(g.on)return stopGyro82()
+ if(g.waiting)return
+ if(!window.isSecureContext)return stopGyro82('请用 HTTPS 游戏网址打开，再启用陀螺仪。')
+ if(!D)return stopGyro82('浏览器不支持运动传感器，可继续滑动转向。')
+ let seq=++g.seq
+ g.waiting=true;g.status='请允许浏览器使用运动传感器。';gyroUi82()
+ try{
+ let result=typeof D.requestPermission==='function'?await D.requestPermission():'granted'
+ if(seq!==g.seq)return
+ if(result!=='granted')return stopGyro82('没有获得授权。请在浏览器中允许运动与方向访问。')
+ }catch{if(seq===g.seq)stopGyro82('无法获取权限，请用系统浏览器打开 HTTPS 游戏网址。');return}
+ Object.assign(g,{waiting:false,on:true,seen:0,status:'正在检测转动信号…'})
+ window.addEventListener('devicemotion',motion82)
+ g.act=setTimeout(()=>{if(g.on&&!g.seen)stopGyro82('未收到转动信号。请检查设备支持和浏览器权限，仍可滑动转向。')},4000)
+ gyroUi82()
+}
+function calGyro82(){
+ if(!gyro82.on)return
+ gyro82.cal={t:performance.now(),n:0,x:0,y:0,moved:false}
+ gyro82.status='请保持设备静止 1 秒…';gyroUi82()
+ clearTimeout(gyro82.act)
+ gyro82.act=setTimeout(()=>{
+ let g=gyro82,c=g.cal
+ if(!c)return
+ if(c.n<5||c.moved)g.status='校准未完成，请放稳设备后重试。'
+ else{g.dx=c.x/c.n;g.dy=c.y/c.n;g.status='校准完成，陀螺仪已开启。'}
+ g.cal=null;resetGyro82();gyroUi82()
+ },1100)
+}
+function motion82(e){
+ let g=gyro82,r=e.rotationRate
+ if(!g.on||!r||!Number.isFinite(r.beta)||!Number.isFinite(r.gamma))return
+ let now=performance.now()
+ if(!g.seen){g.status='已开启 · 返回游戏即可转动设备';gyroUi82()}
+ g.seen=now||1
+ if(g.cal){
+ let c=g.cal;c.x+=r.beta;c.y+=r.gamma;c.n++
+ if(Math.hypot(r.beta,r.gamma)>3)c.moved=true
+ return
+ }
+ if(!active||world.dead||cinema||editing||config9||device9==='pc'||!$('modal').hidden||!$('device').hidden||document.hidden){resetGyro82();return}
+ let angle=Number(screen.orientation?.angle??window.orientation??0)*pi/180
+ let dt=g.t?(now-g.t)/1000:0;g.t=now
+ if(dt<=0||dt>.16||angle!==g.angle){g.angle=angle;g.x=g.y=0;return}
+ let x=r.beta-g.dx,y=r.gamma-g.dy,c=Math.cos(angle),s=Math.sin(angle)
+ const dead=v=>Math.sign(v)*Math.max(0,Math.min(480,Math.abs(v))-.65)
+ g.x=dead(y*c+x*s)
+ g.y=dead(x*c-y*s)
+ let f=Math.min(.07,dt)*pi/180*tune82.speed/100
+ yaw-=g.x*f*tune82.h;tilt=clamp(tilt-g.y*f*tune82.v,eyes?-.56:.14,1.16)
+}
+window.addEventListener('resize',resetGyro82)
+document.addEventListener('visibilitychange',resetGyro82)
+
 function menuM(){
  let p=players[me],w=world
- let buttons=[['自定义键位','keys'],['列车升级','l'],['工坊','k'],['创造模式','u'],['路线图','m'],['左窗','left'],['右窗','right'],['车尾','j'],['列车外景','v'],['视角归位','c'],['打招呼','t'],['手册','help'],['存档','save'],['音量 '+$('vol5').textContent,'vol'],['切换设备','device'],['退出','exit']]
- if(device9!=='pc')buttons.splice(14,0,['陀螺仪：'+(gyroEnabled9?'开启':'关闭'),'gyro'])
+ let buttons=[['旅途手册','book87'],['自定义键位','keys'],['燃料站','fuel83'],['列车升级','l'],['工坊','k'],['创造模式','u'],['路线图','m'],['左窗','left'],['右窗','right'],['车尾','j'],['列车外景','v'],['视角归位','c'],['打招呼','t'],['手册','help'],['存档','save'],['音量 '+$('vol5').textContent,'vol'],['退出','exit']]
+ if(device9!=='pc')buttons.splice(1,0,[gyro82.on?'陀螺仪 · 开':'陀螺仪','gyro'])
  if(host)buttons.splice(9,0,['邀请好友','room'])
  modal('<div class="row between"><h2>行车菜单　<small>Lv.'+(1+trainLength())+' · '+Object.keys(players).length+' 人</small></h2><button onclick="closeBox()">返回</button></div><div class="touchMenu">'+buttons.map(([label,key])=>'<button data-m="'+key+'">'+label+'</button>').join('')+'</div><small>行李 '+w.score+'/3　·　物资点 '+w.credit+'　·　'+(host?$('autosave7').textContent:'由车主存档')+'</small>')
  $('card').querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{
  let k=b.dataset.m;closeBox()
+ if(k==='book87')return journal87()
+ if(k==='fuel83')return fuelInfo83()
  if(k==='keys')return customize9()
- if(k==='gyro')return gyroToggle9()
- if(k==='device'){$('device').hidden=false;return}
+ if(k==='gyro')return gyroMenu82()
+ 
  if(k==='left'||k==='right')return toggle5(k==='left'?1:2)
  if(k==='room')return room(true)
  if(k==='help')return guide()
@@ -3044,6 +4055,17 @@ function menuM(){
  pressM(k)
  })
 }
+let pendingJump82=0
+function requestJump82(){
+ if(jump<=0&&vy<=0){vy=players[me].land?5.45:3.05;pendingJump82=0}
+ else if(vy<0&&jump+vy*.125-7*.125*.125<=0)pendingJump82=.14
+}
+$('jump9').onpointerdown=e=>{
+ if(e.button!==0||config9||editing||cinema)return
+ e.preventDefault()
+ pressM(' ')
+}
+$('jump9').onclick=e=>{if(!e.detail&&!e.pointerType)pressM(' ')}
 function stickM(e){
  if(e.pointerId!==stickID)return
  let r=$('stick').getBoundingClientRect(),x=e.clientX-r.left-r.width/2,z=e.clientY-r.top-r.height/2,d=Math.hypot(x,z),rad=r.width*.36,t=Math.min(1,rad/(d||1))*$('stick').offsetWidth/r.width
@@ -3058,31 +4080,22 @@ $('stick').onpointerdown=e=>{
  stickID=e.pointerId;e.currentTarget.setPointerCapture(stickID);stickM(e)
 }
 $('stick').onpointermove=stickM
-$('stick').onlostpointercapture=e=>{
+$('stick').onpointerup=$('stick').onpointercancel=$('stick').onlostpointercapture=e=>{
  if(e.pointerId!==stickID)return
  stickID=null;mx=mz=0;sprintM=false;$('knob').style.transform='none';$('stick').classList.remove('fast')
 }
 function spanM(){let [a,b]=lookM.values();return b?Math.hypot(a.x-b.x,a.y-b.y):0}
 view.onpointerdown=e=>{
  if(config9||!active||cinema||world.dead||!$('modal').hidden)return
- view.setPointerCapture(e.pointerId)
- if(editing&&device9==='pc')return hitEdit(e);if(editing){if(buildID===null){buildID=e.pointerId;if(choice)aimAt(e);else hitEdit(e)}return}
- lookM.set(e.pointerId,{x:e.clientX,y:e.clientY})
+ if(editing)return hitEdit(e)
+ if(e.button===0)pcCapture()
 }
-view.onpointermove=e=>{
- if(editing&&device9==='pc')return aimAt(e);if(editing){if(e.pointerId===buildID&&choice)aimAt(e);return}
- let old=lookM.get(e.pointerId);if(!old)return
- let span=spanM(),x=e.clientX,y=e.clientY
- lookM.set(e.pointerId,{x,y})
- if(lookM.size===1)turn(device9==='pc'?x-old.x:old.x-x,device9==='pc'?y-old.y:old.y-y)
- else if(!eyes)dist=clamp(dist+(span-spanM())*.035,4,16)
-}
-view.onlostpointercapture=e=>{lookM.delete(e.pointerId);if(buildID===e.pointerId)buildID=null}
+view.onpointermove=e=>{if(editing)aimAt(e)}
 window.addEventListener('blur',stopM)
 window.addEventListener('resize',stopM)
 document.addEventListener('visibilitychange',stopM)
 
-const commands9={w:'前进',s:'后退',a:'左移',d:'右移',shift:'奔跑',' ':'跳跃',q:'上下车',e:'搜箱 / 尽量装入',f:'发车 / 刹车',g:'切换速度',z:'坐下 / 起身',t:'打招呼',b:'背包 / 仓库',l:'列车升级',k:'工坊',u:'创造模式',y:'选择线路',m:'路线图',h:'车内视角',v:'列车外景',c:'视角归位',n:'车窗观景',j:'车尾追踪',r:'旋转家具',x:'收回家具',enter:'确认放置',arrowleft:'上一节车厢',arrowright:'下一节车厢'}
+const commands9={i:'驾驶台 / 重货',w:'前进',s:'后退',a:'左移',d:'右移',shift:'奔跑',' ':'跳跃',q:'上下车',e:'搜箱 / 家具互动',f:'发车 / 刹车',g:'切换速度',z:'坐下 / 起身',t:'打招呼',b:'背包 / 仓库',l:'列车升级',k:'工坊',u:'创造模式',y:'选择线路',m:'路线图',h:'车内视角',v:'列车外景',c:'视角归位',n:'车窗观景',j:'车尾追踪',r:'旋转家具',x:'收回家具',enter:'确认放置',arrowleft:'上一节车厢',arrowright:'下一节车厢'}
 const names9={shift:'Shift',' ':'Space',arrowup:'↑',arrowdown:'↓',arrowleft:'←',arrowright:'→',enter:'Enter',backspace:'退格',delete:'Delete',tab:'Tab'}
 const default9=()=>Object.fromEntries(Object.keys(commands9).map(k=>[k,k]))
 const allowed9=k=>typeof k==='string'&&(/^[a-z0-9]$/.test(k)||Object.hasOwn(names9,k)||['-','=','[',']',',','.','/',';'].includes(k))
@@ -3091,7 +4104,7 @@ const show9=k=>names9[k]||k.toUpperCase()
 const pads9={stick:'移动摇杆',use:'主要互动',aux:'辅助操作',jump9:'跳跃',fork9:'选路',bagM:'背包 / 仓库',cam9:'视角',menu9:'菜单'}
 const ids9=Object.keys(pads9)
 const table9={},cache9={}
-let device9='phone',config9=false,bind9=null,draft9=null,current9='stick',gesture9=null,base9={},flip9=false
+let device9='pc',config9=false,bind9=null,draft9=null,current9='stick',gesture9=null,base9={},flip9=false
 const profile9=()=>device9==='pc'?'pc':device9+(innerWidth>=innerHeight?'-wide':'-tall')
 const storage9=key=>'northbound.controls.1.'+key
 const blank9=()=>({size:100,fade:0})
@@ -3101,6 +4114,10 @@ function saved9(key=profile9()){
  try{data=JSON.parse(localStorage.getItem(storage9(key)))}catch{}
  if(key==='pc'){
  let map=default9()
+ if(data&&typeof data==='object'&&!data.i){
+ let used=new Set(Object.values(data))
+ data.i=[...'ipofgdqwertyujklzxcvbnmash0123456789'].find(k=>!used.has(k))
+ }
  if(data&&Object.keys(map).every(k=>allowed9(data[k]))&&new Set(Object.keys(map).map(k=>data[k])).size===Object.keys(map).length)
  for(let k of Object.keys(map))map[k]=data[k]
  return cache9[key]=map
@@ -3114,8 +4131,8 @@ function saved9(key=profile9()){
 }
 const key9=k=>show9(saved9('pc')[k]||k)
 function pcHud9(p){
- let main=mainM(),key=main[1],action=key==='return'?'走回橙色站台':key9(key)+' '+main[0]
- let hint=action+'　'+(p.land?'距离站台 '+Math.ceil(Math.hypot(Math.max(0,p.x-11,-11-7*trainLength()),Math.max(0,p.z-6.3)))+' m':p.x>=2.45?key9('g')+' 调速':world.d?'前往车头驾驶':'走到车头发车')
+ let main=mainM(),key=main[1],action=key==='fuel'?'点左上角加油':key==='return'?'走回橙色站台':key9(key)+' '+main[0]
+ let hint=action+'　'+(p.land?'距离站台 '+Math.ceil(Math.hypot(Math.max(0,p.x-15,-15-10*trainLength()-p.x),Math.max(0,p.z-6.3)))+' m':p.x>=4.18?key9('g')+' 调速':world.d?'前往车头驾驶':'走到车头发车')
  let second=['w','a','s','d'].map(key9).join(' ')+' 移动　'+key9('shift')+' 跑　'+key9('b')+' 背包　'+key9('y')+' 选路　Esc 菜单'
  let value='<b>'+hint+'</b><br>'+second
  if($('touchTip').dataset.text!==value){$('touchTip').dataset.text=value;$('touchTip').innerHTML=value}
@@ -3157,7 +4174,13 @@ function mapping9(e){
  return Object.keys(map).find(a=>map[a]===key)
 }
 window.onkeydown=e=>{
+ if(!config9&&active&&(e.key==='Alt'||e.key==='Escape'&&pcWanted)){
+ e.preventDefault();pcRelease();return
+ }
  if(config9)return assign9(e)
+ if(active&&cinema&&!world.dead&&$('modal').hidden&&!e.metaKey&&!e.ctrlKey&&!e.altKey){
+ e.preventDefault();if(!e.repeat)exitView82();return
+ }
  if(!$('device').hidden||!active||e.metaKey||e.ctrlKey||e.altKey||e.isComposing||e.target?.matches?.('input,textarea,select,[contenteditable]'))return
  let k=mapping9(e);if(!k)return
  if(device9==='pc')e.preventDefault()
@@ -3266,7 +4289,7 @@ function fill9(){
 }
 function customize9(){
  if(config9||editing||active&&world.dead)return
- closeBox();stopM();keys={};velX=velZ=0;cinema=0;bind9=null;gesture9=null;drafts9={};config9=true
+ pcRelease();closeBox();stopM();keys={};velX=velZ=0;cinema=0;bind9=null;gesture9=null;drafts9={};config9=true
  let pc=device9==='pc'
  $('customLayer').hidden=false;$('customLayer').classList.toggle('touch',!pc)
  $('touchCard').hidden=pc;$('keyCard').hidden=!pc
@@ -3309,7 +4332,7 @@ for(const button of $('touchCard').querySelectorAll('button')){
  },{passive:false})
 }
 
-window.addEventListener('pagehide',()=>{if(active&&host)save()})
+window.addEventListener('pagehide',()=>{stopGyro82();if(active&&host)save()})
 window.addEventListener('pageshow',()=>{prev=performance.now();if(!active){loaded7=find7();title7()}})
 setInterval(()=>{if(active&&host&&!world.dead&&(!document.hidden||Object.keys(players).length>1))save()},3000)
 setInterval(()=>{if(document.hidden&&active){
@@ -3317,6 +4340,245 @@ setInterval(()=>{if(document.hidden&&active){
  if(host){if(Object.keys(players).length>1)chase5(world,Math.max(0,(now-prev)/1000));prev=now}
  netStep(now)
  }},220)
-loaded7=find7();title7()
+function new87(){return {title:'北辰号',plate:'NB-07',color:'#196767',trim:'#eba856',horn:0,orn:0,rack:false,sticker:-1,lights:true,keys:0,stamps:1,taken:0,open:false,owned:0,pet:-1,nick:['栗子','阿麦','团子'],album:0,sky:-1,fitted:false}}
+function verify87(w){
+ if(!w.trip87&&Array.isArray(w.bank)&&w.bank.length===47){w.trip87=new87();w.bank.push(0,0,0);w.trip87.stamps=1<<city8(w)}
+ let a=w.trip87
+ if(!a||!Array.isArray(a.nick)||a.nick.length!==3||![a.title,a.plate,...a.nick].every(t=>typeof t==='string'&&t.length<=24))return false
+ if(![a.color,a.trim].every(c=>typeof c==='string'&&/^#[a-f0-9]{6}$/i.test(c)))return false
+ for(let [k,l,h] of [['keys',0,63],['stamps',0,63],['taken',0,15],['pet',-1,2],['owned',0,7],['sticker',-1,5],['album',0,255],['sky',-1,7],['horn',0,2],['orn',0,2]])if(!Number.isInteger(a[k])||a[k]<l||a[k]>h)return false
+ return ['lights','rack','open','fitted'].every(k=>typeof a[k]==='boolean')
+}
+const esc87=s=>String(s).replace(/[&<>"']/g,k=>'&#'+k.charCodeAt(0)+';')
+function target87(p,w=world){
+ if(!p?.land||p.lift86)return null
+ let a=w.trip87,n=city8(w),pet=n%3
+ let spots=[[-29,45,'取驾驶室钥匙'],[-25,45,'抽取燃料'],[-16,45,'拆取零件和家具'],[22,46,'打开密室收藏箱'],[22,42,'使用'+key87[n]],[-22,42.5,'修复并挂车'],[5,10,'领养'+pets87[pet]]]
+ for(let [i,[x,z,title]] of spots.entries()){
+ if(i<4&&(a.taken>>i&1)||i===3&&!a.open||i===4&&a.open||i===5&&(a.fitted||w.tech[0]>=4)||i===6&&(a.owned>>pet&1))continue
+ if(Math.hypot(x-p.x,z-p.z)<(i===6?2.5:2.1)&&(i>=3||p.z>42.8&&p.z<47.3))return {i,title}
+ }
+}
+function send87(action,data){command83({op:'trip87',action,data,at:world.stop})}
+function interact87(){
+ let spot=target87(players[me])
+ if(!spot)return
+ if(spot.i!==5)return send87('find',spot.i)
+ let h='<h2>修复遗落号</h2><p>用钢板 ×2、螺栓 ×2 修复一节车厢，列车提升一级。每站限一次，最高五级。当前库存 '+world.bank[12]+' / '+world.bank[30]+'。</p><div class="grid87">'
+ themes83.forEach((t,i)=>h+='<button onclick="closeBox();send87(&quot;repair&quot;,'+i+')">'+t[0]+'</button>')
+ modal(h+'</div><button onclick="closeBox()">暂不修复</button>')
+}
+function handle87(id,c){
+ let w=world,p=players[id],a=w.trip87,n=city8(w),d=c.data,s=target87(p),text=''
+ if(!p||c.run!==w.run||c.at!==w.stop)return
+ if(c.action==='find'&&s&&s.i===d&&d!==5){
+ if(d<4)a.taken|=1<<d
+ if(d===0){a.keys|=1<<n;text='找到'+key87[n]+' · 向东前往'+room87[n]}
+ if(d===1){w.bank[46]+=2;text='已回收 50 L 燃料 · 2 罐入库'}
+ if(d===2){w.bank[12]+=2;w.bank[30]+=2;w.bank[8]++;w.bank[47]++;text='旧站钟、钢板 ×2、螺栓 ×2、齿轮入库 · 门口可修车'}
+ if(d===3){a.keys|=1<<((n+1)%6);w.bank[48]++;w.bank[extra5[n]]+=3;w.credit+=30;text='星轨灯、'+names[extra5[n]]+' ×3、30 物资点和'+key87[(n+1)%6]+' · 钥匙可跨站使用'}
+ if(d===4){
+ if(!(a.keys>>n&1))return msg(id,'需要'+key87[n]+' · 在西边遗落号驾驶室')
+ a.open=true;text=room87[n]+' 已打开'
+ }
+ if(d===6){a.pet=n%3;a.owned|=1<<a.pet;text=pets87[a.pet]+' 已上车 · 旅途手册里可以起名'}
+ }else if(c.action==='repair'&&s?.i===5&&Number.isInteger(d)&&themes83[d]&&!busy85(w)){
+ if(w.bank[12]<2||w.bank[30]<2)return msg(id,'缺少材料 · 去遗落号右侧拆取零件')
+ w.bank[12]-=2;w.bank[30]-=2;w.tech[1]=++w.tech[0];w.themes.push(d);a.fitted=true;text='挂接成功 · '+themes83[d][0]+' · Lv.'+(1+w.tech[0])
+ }else if(c.action==='paint'&&id===me&&d&&typeof d==='object'){
+ let style={}
+ for(let k of ['title','plate','color','trim','horn','orn','rack','lights','sticker'])style[k]=d[k]
+ if(!verify87({trip87:{...a,...style}})||style.sticker>=0&&!(a.stamps>>style.sticker&1))return
+ Object.assign(a,style);text='列车外观已更新'
+ }else if(c.action==='pet'&&d&&Number.isInteger(d.i)&&d.i>=-1&&d.i<3){
+ if(d.i>=0&&(!(a.owned>>d.i&1)||typeof d.name!=='string'||d.name.length>18))return
+ a.pet=d.i;if(d.i>=0)a.nick[d.i]=d.name.trim()||pets87[d.i];text=d.i<0?'伙伴在车里休息':a.nick[d.i]+' 正在同行'
+ }else if(c.action==='record'&&Number.isInteger(d)&&d>=0&&d<8&&d===event87(w)&&!p.land){
+ a.album|=1<<d;text='已记录 · '+views87[d]
+ }else return
+ save();for(let k in players)msg(k,text)
+}
+function event87(w){
+ if(!w.plan85||w.d<72||w.d>395)return -1
+ return w.trip87.sky
+}
+function roll87(w){
+ let j=(w.stop*5+2+Math.floor(w.stop/13)*3)%13
+ if(j>=8)return -1
+ let h=(16.4+(w.elapsed)/25)%24,night=h>=19||h<6
+ if([0,1,4].includes(j)&&!night)return [6,5,3][[0,1,4].indexOf(j)]
+ if([2,5,6].includes(j)&&night)return [0,1,4][[2,5,6].indexOf(j)]
+ return j
+}
+
+function go87(x,z){
+ let p=players[me];closeBox()
+ if(!p.land)return note('停稳下车后再定位')
+ yaw=Math.atan2(p.x-x,p.z-z);tilt=.46;dist=8;note('已面向目标 · 距离 '+Math.ceil(Math.hypot(x-p.x,z-p.z))+' m')
+}
+function action87(){
+ if(target87(players[me]))return interact87()
+ let i=event87(world)
+ if(i>=0&&!players[me].land){toggle5(1);send87('record',i);return}
+ journal87()
+}
+function paint87(){
+ let d={}
+ for(let k of ['title','plate','color','trim','horn','orn','sticker','rack','lights']){
+ let el=$('s87'+k);d[k]=el.type==='checkbox'?el.checked:el.tagName==='SELECT'?+el.value:el.value.trim()
+ }
+ if(!d.title||!d.plate)return note('请填写车名和车牌')
+ closeBox();send87('paint',d)
+ if(!players[me].land){eyes=false;outside=true;yaw=.55;tilt=.31}
+}
+function journal87(tab=0){
+ closeBox();cinema=0
+ let w=world,a=w.trip87,n=city8(w)
+ let h='<div class="row between"><h2>北线旅途　<small>'+esc87(a.title)+'</small></h2><button onclick="closeBox()">返回</button></div><div class="mode86">'+['探索','车身','伙伴','风景'].map((v,i)=>'<button style="'+(tab===i?'background:#ffbf72;color:#182926':'')+'" onclick="journal87('+i+')">'+v+'</button>').join('')+'</div>'
+ if(tab===0){
+ h+='<p>'+towns5[n]+' · 雷达上的蓝点是遗落号，紫点是密室。下车后点下方按钮朝向目标，靠近时按 E 或点互动。</p><div class="grid87">'
+ for(let [x,z,t,info] of [[-22,41,'西侧 · 遗落号','左侧驾驶室拿钥匙，中间抽油，右侧拆零件。回入口修复挂车。'],[22,41,'东侧 · '+room87[n],a.open?'已开门，进去取藏品':(a.keys>>n&1?'已持有':'需要')+key87[n]],[5,10,'站前 · '+pets87[n%3],a.owned>>(n%3)&1?'已领养':'靠近后可以领养']])h+='<button onclick="go87('+x+','+z+')">'+t+' ↗<small>'+info+'</small></button>'
+ h+='</div><h3>永久钥匙串</h3><p>'+key87.map((k,i)=>(a.keys>>i&1?'✓ ':'○ ')+k).join('　')+'</p>'
+ }else if(tab===1){
+ let field=(k,label,type='text')=>'<label>'+label+'<input id="s87'+k+'" type="'+type+'" maxlength="12" '+(type==='checkbox'?(a[k]?'checked':''):'value="'+esc87(a[k])+'"')+'></label>'
+ let select=(k,label,opts)=>'<label>'+label+'<select id="s87'+k+'">'+opts.map(([i,t])=>'<option value="'+i+'" '+(a[k]===i?'selected':'')+'>'+t+'</option>').join('')+'</select></label>'
+ h+='<p>每次停靠解锁当地贴纸。车主改装后全车同步。</p><div class="grid87">'+field('title','列车名称')+field('plate','前车牌')+field('color','车身喷漆','color')+field('trim','饰边与灯带','color')+select('orn','车头挂饰',[[0,'无'],[1,'飞翼'],[2,'北极星']])+select('horn','鸣笛',[[0,'经典'],[1,'低音'],[2,'清亮']])+select('sticker','旅行贴纸',[[-1,'无'],...towns5.map((v,i)=>[i,v]).filter(([i])=>a.stamps>>i&1)])+field('lights','霓虹灯带','checkbox')+field('rack','车顶行李架','checkbox')+'</div>'+(host?'<button class="red" onclick="paint87()">应用外观</button>':'仅车主可保存')
+ }else if(tab===2){
+ h+='<p>一只伙伴随车同行。牧羊犬下车寻找未搜过的箱子，其他伙伴优先在宠物窝和床上休息。</p><div class="grid87">'
+ pets87.forEach((v,i)=>{h+=a.owned>>i&1?'<label>'+v+(a.pet===i?' · 同行中':'')+'<input maxlength="9" id="pet87'+i+'" value="'+esc87(a.nick[i])+'"><button onclick="send87(&quot;pet&quot;,{i:'+i+',name:document.getElementById(&quot;pet87'+i+'&quot;).value});closeBox()">保存名字并带上</button></label>':'<label>'+v+' · 未领养<small>'+towns5[i]+' / '+towns5[i+3]+'</small></label>'})
+ h+='</div><button onclick="send87(&quot;pet&quot;,{i:-1});closeBox()">让伙伴休息</button> <button onclick="makeAt6(49)">制作宠物窝</button>'
+ }else{
+ h+='<p>行车时留意左上角提示。点景观名切到左窗，自动盖章。轻触画面返回。</p><div class="grid87">'+views87.map((v,i)=>'<label>'+(a.album>>i&1?'✦ '+v+' · 已记录':'○ '+v)+'</label>').join('')+'</div>'
+ }
+ modal(h)
+}
+
+function animal87(i){
+ let g=group(scene),body=group(g),tone=[0xe39a47,0x986343,0xd5a373][i]
+ b(body,tone,0,.36,0,.49,.49,.81,ball)
+ b(body,tone,0,.62,.32,.64,.55,.56,ball)
+ b(body,cream,0,.54,.53,.37,.26,.23,ball)
+ b(body,dark,0,.57,.66,.1,.07,.08,ball)
+ for(let s of [-1,1]){
+ b(body,dark,.139*s,.674,.554,.066,.084,.065,ball)
+ b(body,i===1?dark:tone,.195*s,.86,.29,.22,.3,.2,i===2?ball:cone)
+ b(body,cream,.16*s,.14,.21,.14,.27,.16)
+ b(body,tone,.16*s,.14,-.22,.14,.27,.16)
+ }
+ b(body,teal,0,.475,.26,.49,.072,.47,cyl)
+ batch(body)
+ g.tail=b(g,tone,.03,.52,-.403,.092,i===2?.1:.55,.11,cyl,.45)
+ g.scale.setScalar([.81,1.14,.51][i]);return g
+}
+const wild87=[0,1,2].map(animal87),team87=[0,1,2].map(animal87)
+let petTag87=sign(scene,'',0,0,0,1.16,.28)
+function repaint87(m,text){
+ if(m.userData.label===text)return
+ let t=m.material.map,c=t.image.getContext('2d')
+ c.fillStyle='#16292c';c.fillRect(0,0,512,128);c.fillStyle='#ffe3aa';c.textAlign='center';c.font='bold 70px sans-serif';c.fillText(text,256,90,480);t.needsUpdate=true;m.userData.label=text
+}
+const badges87=[],livery87=[],roof87=group(scene),wings87=group(scene),crest87=group(scene)
+let leds87=new T.MeshBasicMaterial({color:0xffd885})
+long83.traverse(o=>{
+ if(!o.isMesh)return
+ if(o.material===mats[bodyColor]||o.material===mats[teal]||o.material===mats[red]||o.material===mats[brass]){
+ let paint=o.material===mats[teal]||o.material===mats[bodyColor]
+ o.material=o.material.clone();livery87.push([o.material,paint])
+ }
+})
+for(let s of [-1,1]){
+ let q=sign(scene,'',7.15,2.27,2.18*s,2.64,.64),k=sign(scene,'',1.65,2.09,2.84*s,2.1,.52)
+ if(s<0)q.rotation.y=k.rotation.y=pi
+ badges87.push([q,k])
+ b(roof87,iron,0,5.38,s*1.5,6,.12,.12)
+ for(let j=-2;j<=2;j++)b(roof87,steel,j*1.27,5.25,0,.09,.11,3.1)
+ for(let j=0;j<3;j++)b(wings87,brass,15.88,2.55+j*.18,s*(.62+j*.14),.14,.13,.91,cube,s*.24)
+}
+for(let j=-2;j<=2;j++)b(roof87,j%2?wood:rust,j*1.13,5.7,0,1.03,.81,1.67)
+batch(roof87)
+for(let j=0;j<6;j++)b(crest87,brass,15.81,2.79,0,.1,1.84,.105,cube,j*pi/6)
+let plate87=sign(scene,'',15.93,1.7,0,1.47,.37);plate87.rotation.y=pi/2
+const strips87=Array.from({length:6},(_,j)=>[-1,1].map(s=>{let m=new T.Mesh(cube,leds87);m.position.set(-10*j,1.44,2.81*s);m.scale.set(9.33,.073,.048);scene.add(m);return m}))
+function effects87(){
+ const all=views87.map(()=>group(scene)),light=(g,c,x,y,z,w,h,d,geo=cube,alpha=1)=>{
+ let o=new T.Mesh(geo,new T.MeshBasicMaterial({color:c,transparent:true,opacity:alpha,depthWrite:false,fog:false}))
+ o.position.set(x,y,z);o.scale.set(w,h,d);g.add(o);return o
+ }
+ for(let j=0;j<48;j++){
+ let x=(j-24)*2.6
+ light(all[0],new T.Color().setHSL(.43+j*.005,.83,.65),x,22,-53+7*Math.sin(j*.3),3.3,17+7*Math.cos(j*.53),.18,cube,.32)
+ }
+ for(let i=0;i<16;i++)light(all[1],0xffecc2,0,0,-32-i,.089,5,.065).rotation.z=-.9
+ for(let i=0;i<7;i++){
+ let m=light(all[2],[0xbc95fe,0x8995fe,0x64b9f9,0x7ddca2,0xffee81,0xffbe6f,0xff8080][i],0,1,-48,1,1,1,new T.TorusGeometry(23+i*.75,.41,6,72,pi),.62)
+ }
+ let whale=all[3]
+ b(whale,0x365469,0,0,0,10,3.7,3.9,ball)
+ b(whale,0xb5d9dc,0,-.86,0,9.5,2.35,3.92,ball)
+ for(let s of [-1,1])b(whale,0x365469,-5.12,.64,s*1.07,3.22,.58,2.14,ball).rotation.y=s*.6
+ b(whale,dark,3.25,.04,1.44,.24,.24,.24,ball)
+ for(let i=0;i<11;i++)light(whale,0xddf7ff,1+Math.sin(i)*i*.16,2+i*.27,0,.16,.46,.15,ball,.76)
+ for(let j=0;j<90;j++){
+ light(all[4],0xffea73,0,0,-5-rand(j)*11,.07,.07,.07,ball)
+ light(all[6],j%2?0xffb4cb:0xffe8e8,0,0,-4-rand(2*j)*12,.13,.066,.1,cube)
+ }
+ for(let j=0;j<36;j++)light(all[5],0xf5eeeb,(j%12-6)*9,1+rand(j)*3,-15-8*Math.floor(j/12),19,5,14,ball,.7)
+ for(let j=0;j<5;j++){
+ let x=j*10
+ b(all[7],red,x,2,0,9.7,3.64,3.8);b(all[7],cream,x,3.85,0,9.8,.21,4)
+ for(let k=-3;k<=3;k++)b(all[7],0xffdb84,x+1.25*k,2.58,1.94,1,1,.09)
+ }
+ batch(all[7]);return all
+}
+const moments87=effects87()
+function animate87(k,w){
+ let g=moments87[k],u=(w.d-72)/323,t=time
+ if(k===0)g.children.forEach((m,j)=>m.position.y=21+5*Math.sin(t*.7+j*.19))
+ if(k===1)g.children.forEach((m,j)=>{let f=(t*.63+rand(j))%1;m.position.set(37-68*rand(j+3)-37*f,32-32*f,-35);m.material.opacity=Math.sin(pi*f)})
+ if(k===3){g.position.set(22-44*u,.58+1.23*Math.sin(t*1.7),-14);g.rotation.z=.17*Math.sin(t*1.7)}
+ if(k===4||k===6)g.children.forEach((m,j)=>{m.position.x=(((rand(j)+1)*40-t*(k===4?.63:1.37)-w.d*.3)%40+40)%40-20;m.position.y=k===4?3+2*Math.sin(j+t):10-(t*1.1+rand(j+6)*10)%10;m.rotation.y=t+j;m.material.opacity=k===4?.55+.44*Math.sin(3*t+j):1})
+ if(k===5)g.position.x=-u*8
+ if(k===7)g.position.set(49-143*u,0,-6.7)
+}
+let lastStyle87='',lastEvent87=-1
+function draw87(){
+ let on=active&&!world.dead&&!editing,p=on&&players[me],a=on&&world.trip87
+ for(let g of [...wild87,...team87,...moments87])g.visible=false
+ for(let [m,k] of badges87){m.visible=!!on;k.visible=!!on&&a.sticker>=0}
+ for(let [j,pair] of strips87.entries())for(let m of pair)m.visible=!!on&&a.lights&&j<world.tech[0]+2
+ petTag87.visible=roof87.visible=crest87.visible=wings87.visible=plate87.visible=false
+ if(!on)return
+ let n=city8(world),e=event87(world),site=sites87[sector],spot=target87(p)
+ if(site){
+ let at=p.land&&Math.abs(p.z-45)<3.39&&(Math.abs(p.x+22)<10||Math.abs(p.x-22)<6)
+ site.roof.visible=!at;site.wall.visible=!at||cam.position.z>45;site.rear.visible=!at||cam.position.z<=45;site.door.visible=!a.open
+ site.items.forEach((m,i)=>m.visible=!(a.taken>>i&1))
+ }
+ let style=[a.color,a.trim].join()
+ if(style!==lastStyle87){lastStyle87=style;for(let [m,paint] of livery87)m.color.set(paint?a.color:a.trim);leds87.color.set(a.trim)}
+ for(let [m,k] of badges87){repaint87(m,a.title);if(a.sticker>=0)repaint87(k,'✦ '+towns5[a.sticker])}
+ plate87.visible=true;repaint87(plate87,a.plate);roof87.visible=a.rack&&topShell.visible;wings87.visible=a.orn===1;crest87.visible=a.orn===2
+ let wild=wild87[n%3]
+ wild.visible=!busy85(world)&&!(a.owned>>(n%3)&1);wild.position.set(5,1.76,10);wild.rotation.y=pi+.37*Math.sin(time);wild.tail.rotation.z=Math.sin(time*4)
+ if(a.pet>=0){
+ let g=team87[a.pet],bed=world.goods.find(o=>o.type===49&&!o.by),home=bed||world.goods.find(o=>[16,1].includes(o.type)&&!occupied(o))
+ let dog=a.pet===1&&p.land,lead=dog&&plans[n].filter((q,i)=>!world.boxes[i].seen).sort((l,r)=>Math.hypot(l[0]-p.x,l[1]-p.z)-Math.hypot(r[0]-p.x,r[1]-p.z))[0]
+ let x=home?.x??-2.2,z=home?.z??1.21,y=home?(bed?1.92:2.39):1.73
+ if(dog){
+ let dir=lead?Math.atan2(lead[0]-p.x,lead[1]-p.z):p.r
+ x=p.x+1.2*Math.sin(dir);z=p.z+1.2*Math.cos(dir);if(!passable(x,z)){x=p.x;z=p.z}
+ g.rotation.y=dir;y=1.73+Math.abs(Math.sin(time*5))*.067
+ }else g.rotation.y=.76
+ g.visible=true;g.position.set(x,y,z);g.rotation.z=!dog&&home&&a.pet===0?1.11:0;g.tail.rotation.z=.65*Math.sin(time*3)
+ petTag87.visible=!cinema&&cam.position.distanceTo(g.position)<9;petTag87.position.set(x,y+1.37,z);petTag87.quaternion.copy(cam.quaternion)
+ repaint87(petTag87,a.nick[a.pet]+(lead?' · '+Math.ceil(Math.hypot(lead[0]-p.x,lead[1]-p.z))+'m':''))
+ }
+ if(e>=0){moments87[e].visible=true;animate87(e,world)}
+ if(e!==lastEvent87){lastEvent87=e;if(e>=0)note('左窗 · '+views87[e]+'　点击旅途按钮观赏')}
+ $('book87').hidden=!!cinema
+ labelM('book87',spot?spot.title:e>=0?'左窗 · '+views87[e]:'旅途手册')
+}
+
+deviceM('pc');loaded7=find7();title7()
 requestAnimationFrame(frame)
 </script></html>
